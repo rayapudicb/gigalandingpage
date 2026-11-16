@@ -2,7 +2,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "wouter";
 import {
   Activity, ArrowRight, BarChart3, Bot, Boxes, BriefcaseBusiness, Building2,
-  Check, ChevronDown, ChevronRight, ClipboardCheck, Cloud, Code2, Compass, Cpu, Database,
+  Check, ChevronDown, ChevronLeft, ChevronRight, ClipboardCheck, Cloud, Code2, Compass, Cpu, Database,
   Factory, FileCheck2, FileSignature, FlaskConical, HardHat, HeartPulse,
   Landmark, Layers3, Leaf, Mail, MapPin, Menu, MessageSquare,
   Pause, Play, Repeat2, ScanLine, Settings2, ShieldCheck, ShoppingBag, Smartphone, Sparkles,
@@ -14,11 +14,11 @@ import engineeringTeam from "@/assets/industry/engineering-team.jpg";
 import industrialEngineer from "@/assets/industry/industrial-engineer.jpg";
 import labScientist from "@/assets/industry/lab-scientist.jpg";
 import { applyMailto, openings } from "@/data/openings";
-import { careerHero, careerLife, consultingCapabilityPhotos, consultingPhoto, frontlinePhoto, photoByPath } from "@/data/solutionPhotos";
+import { careerHero, careerLife, consultingCapabilityPhotos, consultingPhoto, frontlineJourneyPhotos, photoByPath } from "@/data/solutionPhotos";
 import { digitalProducts, enterpriseProducts, industries, modules, products, solutionByPath, specialistModules, type Solution } from "@/data/solutions";
 import { SpeedExperience } from "./EnterpriseDemos";
 import { SceneCompany, SceneIndustry, SceneModule } from "./enterpriseIllustrations";
-import { HeroIndustryFilm } from "./HeroIndustryFilm";
+import { IndustryHeroFilm, industryHeroScenes, type IndustryHeroScene } from "./IndustryHeroFilm";
 import { WorkflowCarousel } from "./WorkflowCarousel";
 import "./EnterpriseSite.css";
 
@@ -218,6 +218,24 @@ function CatalogTile({ item }: { item: Solution }) {
   );
 }
 
+function JourneyTile({ item }: { item: (typeof frontlineCapabilities)[number] }) {
+  const Icon = item.icon;
+  return (
+    <Link href={item.href} className="es-tile es-tile-photo">
+      <span className="es-tile-media">
+        <img src={item.photo.src} alt={item.photo.alt} />
+        <span className="es-tile-icon"><Icon size={18} strokeWidth={1.5} /></span>
+      </span>
+      <strong>{item.title}</strong>
+      <p>{item.result}</p>
+      <div className="es-tile-foot">
+        <small>Frontline</small>
+        <ArrowRight size={16} strokeWidth={1.5} />
+      </div>
+    </Link>
+  );
+}
+
 function LeadPhoto({ src, alt, path }: { src: string; alt: string; path?: string }) {
   return (
     <div className="es-lead-photo">
@@ -267,19 +285,19 @@ const fieldModules: { icon: LucideIcon; title: string; copy: string; pos: string
   { icon: WifiOff, title: "Offline queue", copy: "Draft until receipt.", pos: "br" },
 ];
 
-const frontlineCapabilities: { title: string; copy: string; result: string; href: string; icon: LucideIcon }[] = [
-  { title: "Operator rounds", copy: "A completed route with readings at the checkpoint — not a paper tick that never hit the asset.", result: "A bad reading becomes a job with an owner.", href: "/gigaops/maintenance", icon: ClipboardCheck },
-  { title: "Work orders", copy: "The same job the planner opened: asset, tasks, parts and close-out on the device.", result: "The asset, the tasks, and the due work sit on one order.", href: "/gigaops/maintenance", icon: Wrench },
-  { title: "Assigned work", copy: "The live job on a named person — not a printed list they left in the cabin.", result: "The technician sees only the job assigned to them.", href: "/gigaops/workforce", icon: Users2 },
-  { title: "Punch on site", copy: "Hours on a named person, on the place. Time that payroll can export.", result: "Time is captured against that job.", href: "/gigaops/workforce", icon: MapPin },
-  { title: "Qualified to start", copy: "Skills on the person. The job will not start if they are not qualified to finish it.", result: "An expired or missing skill blocks the start.", href: "/gigaops/workforce", icon: ShieldCheck },
-  { title: "Stores issues", copy: "Issue reserved parts against the job — the bin movement the ledger will defend.", result: "The part leaves the bin against that work order.", href: "/gigaops/inventory", icon: Boxes },
-  { title: "Barcode identity", copy: "The right asset and the right part, scanned at the point of work.", result: "The scan opens the asset or the part, not a free-text name.", href: "/gigaops/inventory", icon: ScanLine },
-  { title: "Meter readings", copy: "A reading written to the meter. Condition that can start the next job.", result: "The reading stays on the asset.", href: "/gigaops/maintenance", icon: Activity },
-  { title: "Evidence on close-out", copy: "Photo, checklist and the place — attached to the work, not parked on a phone.", result: "Photos, checks, and notes stay on the order.", href: "/gigaops/documents", icon: FileCheck2 },
-  { title: "Digital sign-off", copy: "The job is accepted on the record. Close-out is not a clipboard at the gate.", result: "A second person accepts the asset back.", href: "/gigaops/documents", icon: FileSignature },
-  { title: "Raise a defect", copy: "A breakdown writes a work order from the floor, not a WhatsApp thread.", result: "The request is acknowledged and linked, not duplicated.", href: "/gigaops/maintenance", icon: Repeat2 },
-  { title: "Offline queue", copy: "If the plant has no signal, drafts wait until GigaOps accepts them.", result: "A draft waits until GigaOps accepts it. It does not pretend the plant already has it.", href: "/platform/mobile", icon: WifiOff },
+const frontlineCapabilities: { title: string; copy: string; result: string; href: string; icon: LucideIcon; photo: { src: string; alt: string } }[] = [
+  { title: "Operator rounds", copy: "A completed route with readings at the checkpoint — not a paper tick that never hit the asset.", result: "A bad reading becomes a job with an owner.", href: "/gigaops/maintenance", icon: ClipboardCheck, photo: frontlineJourneyPhotos["Operator rounds"] },
+  { title: "Work orders", copy: "The same job the planner opened: asset, tasks, parts and close-out on the device.", result: "The asset, the tasks, and the due work sit on one order.", href: "/gigaops/maintenance", icon: Wrench, photo: frontlineJourneyPhotos["Work orders"] },
+  { title: "Assigned work", copy: "The live job on a named person — not a printed list they left in the cabin.", result: "The technician sees only the job assigned to them.", href: "/gigaops/workforce", icon: Users2, photo: frontlineJourneyPhotos["Assigned work"] },
+  { title: "Punch on site", copy: "Hours on a named person, on the place. Time that payroll can export.", result: "Time is captured against that job.", href: "/gigaops/workforce", icon: MapPin, photo: frontlineJourneyPhotos["Punch on site"] },
+  { title: "Qualified to start", copy: "Skills on the person. The job will not start if they are not qualified to finish it.", result: "An expired or missing skill blocks the start.", href: "/gigaops/workforce", icon: ShieldCheck, photo: frontlineJourneyPhotos["Qualified to start"] },
+  { title: "Stores issues", copy: "Issue reserved parts against the job — the bin movement the ledger will defend.", result: "The part leaves the bin against that work order.", href: "/gigaops/inventory", icon: Boxes, photo: frontlineJourneyPhotos["Stores issues"] },
+  { title: "Barcode identity", copy: "The right asset and the right part, scanned at the point of work.", result: "The scan opens the asset or the part, not a free-text name.", href: "/gigaops/inventory", icon: ScanLine, photo: frontlineJourneyPhotos["Barcode identity"] },
+  { title: "Meter readings", copy: "A reading written to the meter. Condition that can start the next job.", result: "The reading stays on the asset.", href: "/gigaops/maintenance", icon: Activity, photo: frontlineJourneyPhotos["Meter readings"] },
+  { title: "Evidence on close-out", copy: "Photo, checklist and the place — attached to the work, not parked on a phone.", result: "Photos, checks, and notes stay on the order.", href: "/gigaops/documents", icon: FileCheck2, photo: frontlineJourneyPhotos["Evidence on close-out"] },
+  { title: "Digital sign-off", copy: "The job is accepted on the record. Close-out is not a clipboard at the gate.", result: "A second person accepts the asset back.", href: "/gigaops/documents", icon: FileSignature, photo: frontlineJourneyPhotos["Digital sign-off"] },
+  { title: "Raise a defect", copy: "A breakdown writes a work order from the floor, not a WhatsApp thread.", result: "The request is acknowledged and linked, not duplicated.", href: "/gigaops/maintenance", icon: Repeat2, photo: frontlineJourneyPhotos["Raise a defect"] },
+  { title: "Offline queue", copy: "If the plant has no signal, drafts wait until GigaOps accepts them.", result: "A draft waits until GigaOps accepts it. It does not pretend the plant already has it.", href: "/platform/mobile", icon: WifiOff, photo: frontlineJourneyPhotos["Offline queue"] },
 ];
 
 const writePersonas: { icon: LucideIcon; label: string }[] = [
@@ -382,7 +400,7 @@ function PageTabs({ links }: { links: [string, string][] }) {
 }
 
 function Leadspace({
-  breadcrumb, kicker, extra, title, copy, primary, secondary, visual, film, filmWorkflow,
+  breadcrumb, kicker, extra, title, copy, primary, secondary, visual, film, filmScene, filmReducedMotion, onHeroInteractionChange,
 }: {
   breadcrumb?: React.ReactNode;
   kicker?: React.ReactNode;
@@ -393,10 +411,20 @@ function Leadspace({
   secondary?: React.ReactNode;
   visual?: React.ReactNode;
   film?: boolean;
-  filmWorkflow?: string;
+  filmScene?: IndustryHeroScene;
+  filmReducedMotion?: boolean;
+  onHeroInteractionChange?: (interacting: boolean) => void;
 }) {
   return (
-    <section className={film ? "es-lead es-lead-film" : "es-lead"}>
+    <section
+      className={film ? "es-lead es-lead-film" : "es-lead"}
+      onMouseEnter={film ? () => onHeroInteractionChange?.(true) : undefined}
+      onMouseLeave={film ? () => onHeroInteractionChange?.(false) : undefined}
+      onFocusCapture={film ? () => onHeroInteractionChange?.(true) : undefined}
+      onBlurCapture={film ? (event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) onHeroInteractionChange?.(false);
+      } : undefined}
+    >
       <div className="es-container">
         {breadcrumb}
         <div className={film || visual ? "es-lead-grid" : undefined}>
@@ -409,7 +437,7 @@ function Leadspace({
           </div>
           {film ? (
             <div className="es-hero-well">
-              <HeroIndustryFilm workflow={filmWorkflow} />
+              {filmScene && <IndustryHeroFilm scene={filmScene} reducedMotion={Boolean(filmReducedMotion)} />}
             </div>
           ) : visual}
         </div>
@@ -591,63 +619,107 @@ const architecture = [
 ];
 
 export function EnterpriseHome() {
-  const [filmWorkflow, setFilmWorkflow] = useState("maintain");
-    useEffect(() => { document.title = "GigaOps | Operations software you configure per site"; }, []);
+  const [sceneIndex, setSceneIndex] = useState(0);
+  const [heroPaused, setHeroPaused] = useState(false);
+  const [heroInteracting, setHeroInteracting] = useState(false);
+  const [reducedMotion, setReducedMotion] = useState(false);
+  const [pageVisible, setPageVisible] = useState(true);
+  const scene = industryHeroScenes[sceneIndex];
+
+  useEffect(() => { document.title = "GigaOps | Modular operations SaaS"; }, []);
+  useEffect(() => {
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const update = () => setReducedMotion(media.matches);
+    update();
+    media.addEventListener("change", update);
+    return () => media.removeEventListener("change", update);
+  }, []);
+  useEffect(() => {
+    const update = () => setPageVisible(!document.hidden);
+    document.addEventListener("visibilitychange", update);
+    return () => document.removeEventListener("visibilitychange", update);
+  }, []);
+  useEffect(() => {
+    if (heroPaused || heroInteracting || reducedMotion || !pageVisible) return;
+    const timer = window.setTimeout(() => setSceneIndex((index) => (index + 1) % industryHeroScenes.length), 12000);
+    return () => window.clearTimeout(timer);
+  }, [sceneIndex, heroPaused, heroInteracting, reducedMotion, pageVisible]);
+
   return <EnterpriseShell>
     <div className="es-home-fold">
       <Leadspace
-        kicker={<span className="es-kicker">GigaOps</span>}
-        title="Close the operation as one record — not five systems."
-        copy="GigaOps is the operating platform for work, people, parts and evidence. You configure how a site runs. You do not rebuild the software for the next plant, depot, ward or field."
-        primary={<Link href="/gigaops" className="es-button es-button-blue">Explore GigaOps <ArrowRight size={16} strokeWidth={1.5} /></Link>}
-        secondary={<Link href="/contact" className="es-button es-button-outline">Talk about your operation</Link>}
-        visual={<WorkflowCarousel onFlowChange={setFilmWorkflow} />}
-        film
-        filmWorkflow={filmWorkflow}
-      />
-      <section className="es-frontline-punch" id="mobile">
-        <div className="es-container es-lead-grid">
-          <div>
-            <span className="es-overline">Frontline</span>
-            <h2>Tablet. Online completion. Offline queue.</h2>
-            <p>GigaOps mobile stores the workforce journeys — assigned work, punch and defects on the tablet. If the plant has no signal, drafts wait until GigaOps accepts them.</p>
+        kicker={<span className="es-kicker">GigaOps · Modular operations SaaS</span>}
+        title="Work, people and materials on one connected platform."
+        copy="Configure the capabilities around your sites and business needs. Keep the job, decision and evidence on a shared record."
+        primary={<a href="#overview" className="es-button es-button-blue">Explore what we solve <ArrowRight size={16} strokeWidth={1.5} /></a>}
+        secondary={<Link href="/gigaops" className="es-button es-button-outline">Explore GigaOps</Link>}
+        visual={<div className="es-industry-story" key={scene.industry}>
+          <div className="es-industry-story-top"><span className="es-overline">{scene.industry}</span><span>{String(sceneIndex + 1).padStart(2, "0")} / {String(industryHeroScenes.length).padStart(2, "0")}</span></div>
+          <h2>{scene.headline}</h2>
+          <p><strong>What we solve</strong> {scene.solves}</p>
+          <div className="es-industry-story-foot">
+            <Link href={scene.href}>Explore this industry <ArrowRight size={14} strokeWidth={1.5} /></Link>
+            <div className="es-industry-controls" aria-label="Industry stories">
+              <button type="button" onClick={() => setSceneIndex((index) => (index - 1 + industryHeroScenes.length) % industryHeroScenes.length)} aria-label="Previous industry"><ChevronLeft size={17} strokeWidth={1.6} /></button>
+              <button type="button" onClick={() => setHeroPaused((paused) => !paused)} aria-label={heroPaused ? "Play industry stories" : "Pause industry stories"} aria-pressed={heroPaused}>{heroPaused ? <Play size={15} strokeWidth={1.6} /> : <Pause size={15} strokeWidth={1.6} />}</button>
+              <button type="button" onClick={() => setSceneIndex((index) => (index + 1) % industryHeroScenes.length)} aria-label="Next industry"><ChevronRight size={17} strokeWidth={1.6} /></button>
+            </div>
           </div>
-          <SyncLifeFlow />
+        </div>}
+        film
+        filmScene={scene}
+        filmReducedMotion={reducedMotion}
+        onHeroInteractionChange={setHeroInteracting}
+      />
+      <section className="es-outcome-strip" aria-label="Business outcomes GigaOps is designed to support">
+        <div className="es-container es-outcome-strip-grid">
+          <div><span>01 / WORK</span><strong>Move work forward</strong><p>Follow a request through assignment, action and verified close.</p></div>
+          <div><span>02 / READINESS</span><strong>Protect capacity</strong><p>See the people and materials a job needs before it starts.</p></div>
+          <div><span>03 / CONTROL</span><strong>Keep decisions traceable</strong><p>Keep approvals and evidence with the work they explain.</p></div>
+          <div><span>04 / RESULTS</span><strong>Know what improved</strong><p>Track cycle time, delays and exceptions against a baseline.</p></div>
         </div>
       </section>
     </div>
-    <section className="es-section es-section-follow" id="journeys">
-      <div className="es-container">
-        <FeatureAnnounce
-          src={frontlinePhoto.src}
-          alt={frontlinePhoto.alt}
-          kicker="Frontline"
-          title="One app for the floor. The record stays in GigaOps."
-          href="/platform/mobile"
-          listLabel="Mobility journeys"
-          items={frontlineCapabilities.map((item) => ({ label: item.title, href: item.href, result: item.result }))}
-        />
-      </div>
-    </section>
     <section className="es-section" id="overview">
       <div className="es-container">
-        <SectionHeading label="What we solve" title="The jobs that currently live in the wrong tools." copy="Work with no owner. Hours that never bill. Stock that lies. A chemistry route that is still a paper pack." />
+        <SectionHeading label="What we solve" title="Start with the business problem." copy="Find the work that slows your team down, then explore the GigaOps modules that can bring it onto a connected record." />
         <div className="es-pictogram-grid">
-          <PictogramLink href="/gigaops/maintenance" icon={Wrench} title="Asset & Maintenance" copy="The asset is accepted back, with the tasks, permit, and signature on the order. Planned work and breakdowns share that record." />
-          <PictogramLink href="/gigaops/workforce" icon={Users2} title="Workforce" copy="A named, qualified person is assigned, and approved time is ready for the customer's payroll." />
-          <PictogramLink href="/gigaops/inventory" icon={Boxes} title="Inventory" copy="The spare on the order matches the bin. Issue and return are recorded on that job. A shortage stays visible." />
-          <PictogramLink href="/products/speed" icon={FlaskConical} title="SPEED" copy="A route is screened at the desk, with the hazard review and the decision on the dossier, before it moves toward the plant." />
+          <PictogramLink href="/gigaops/maintenance" icon={Wrench} title="Work gets stuck between tools" copy="Bring requests, owners, actions and close-out evidence onto one work record." />
+          <PictogramLink href="/gigaops/workforce" icon={Users2} title="People are hard to place" copy="Match demand with named, qualified people and keep approved time with the assignment." />
+          <PictogramLink href="/gigaops/inventory" icon={Boxes} title="Stock cannot back the promise" copy="See available quantity, reservations and issues before the work depends on a missing item." />
+          <PictogramLink href="/gigaops/documents" icon={FileCheck2} title="Decisions lose their evidence" copy="Keep documents, checks and sign-off with the work they explain." />
         </div>
       </div>
     </section>
     <section className="es-section es-section-soft" id="capabilities">
       <div className="es-container">
-        <SectionHeading label="How a day actually runs" title="From a broken asset to a number you can defend." copy="Same loop. Plant, depot, ward or field — the pack changes the words, not the modules." ink />
+        <SectionHeading label="How the modules work together" title="Follow one piece of work across the platform." copy="Choose a workflow below. The record can carry its owner, people, materials and evidence from one step to the next." ink />
+        <div className="es-workflow-showcase"><WorkflowCarousel /></div>
         <div className="es-pictogram-grid es-pictogram-grid-3">
           {architecture.map((item) => (
             <PictogramLink key={item.title} href={item.href} icon={item.icon} title={item.title} copy={item.copy} result={item.result} />
           ))}
         </div>
+      </div>
+    </section>
+    <section className="es-frontline-punch" id="mobile">
+      <div className="es-container es-lead-grid">
+        <div>
+          <span className="es-overline">Frontline</span>
+          <h2>Tablet. Online completion. Offline queue.</h2>
+          <p>GigaOps mobile stores the workforce journeys — assigned work, punch and defects on the tablet. If the plant has no signal, drafts wait until GigaOps accepts them.</p>
+        </div>
+        <SyncLifeFlow />
+      </div>
+    </section>
+    <section className="es-section es-section-follow" id="journeys">
+      <div className="es-container">
+        <SectionHeading
+          label="Frontline"
+          title="Mobility journeys"
+          copy="One app for the floor. The record stays in GigaOps."
+        />
+        <div className="es-tile-grid">{frontlineCapabilities.map((item) => <JourneyTile key={item.title} item={item} />)}</div>
       </div>
     </section>
     <section className="es-section" id="outcomes">
@@ -739,19 +811,7 @@ export function MobilePage() {
           copy="What a crew writes from the floor. One app — online receipt or queued until GigaOps accepts it."
           ink
         />
-        <div className="es-pictogram-grid">
-          {frontlineCapabilities.map((item) => {
-            const Icon = item.icon;
-            return (
-              <Link href={item.href} className="es-pictogram" key={item.title}>
-                <Icon size={40} strokeWidth={1.25} className="es-pic" />
-                <h3>{item.title}</h3>
-                <p>{item.copy}</p>
-                <span>Explore <ArrowRight size={16} strokeWidth={1.5} /></span>
-              </Link>
-            );
-          })}
-        </div>
+        <div className="es-tile-grid">{frontlineCapabilities.map((item) => <JourneyTile key={item.title} item={item} />)}</div>
       </div>
     </section>
     <section className="es-section" id="related">
@@ -1089,7 +1149,6 @@ export function CompanyPage({ page }: { page: "about" | "jobs" | "teams" | "cont
   const offices = [
     { entity: "Gigasys Technologies Inc", city: "Dover, Delaware", line1: "8 The Green, Suite B", line2: "Dover, DE 19901, USA" },
     { entity: "Gigasys Technologies Pvt Ltd", city: "Hyderabad, India", line1: "103, New Mark House, Patrika Nagar", line2: "HITEC City, Hyderabad, Telangana 500081, India" },
-    { entity: "Gigasys Technologies Pvt Ltd", city: "Ongole, India", line1: "05-E-Zone, Maruthi Nagar, Kurnool Road (O)", line2: "Prakasam District, Ongole, Andhra Pradesh 523002, India" },
   ];
   useEffect(() => { document.title = `${page[0].toUpperCase() + page.slice(1)} | GigaOps`; }, [page]);
   return <EnterpriseShell>
@@ -1101,7 +1160,7 @@ export function CompanyPage({ page }: { page: "about" | "jobs" | "teams" | "cont
       secondary={<Link href="/gigaops" className="es-button es-button-outline">Explore GigaOps</Link>}
       visual={<SceneCompany />}
     />
-    {page === "about" && <section className="es-section es-section-soft"><div className="es-container"><div className="es-facts"><div className="es-fact"><strong>3</strong><span>Offices in the US and India</span></div><div className="es-fact"><strong>1</strong><span>Operations platform — GigaOps</span></div><div className="es-fact"><strong>1st</strong><span>Industry solution: manufacturing</span></div></div></div></section>}
+    {page === "about" && <section className="es-section es-section-soft"><div className="es-container"><div className="es-facts"><div className="es-fact"><strong>2</strong><span>Offices in the US and India</span></div><div className="es-fact"><strong>1</strong><span>Operations platform — GigaOps</span></div><div className="es-fact"><strong>1st</strong><span>Industry solution: manufacturing</span></div></div></div></section>}
     <section className="es-section">
       <div className="es-container">
         <div className="es-pictogram-grid es-pictogram-grid-3">
@@ -1109,7 +1168,7 @@ export function CompanyPage({ page }: { page: "about" | "jobs" | "teams" | "cont
         </div>
       </div>
     </section>
-    {(page === "about" || page === "contact") && <section className="es-section es-section-soft"><div className="es-container"><SectionHeading label="Locations" title="Two companies. Three offices." copy="Gigasys Technologies Inc in the United States. Gigasys Technologies Pvt Ltd in India." ink /><div className="es-office-list">{offices.map((office) => <div className="es-office" key={office.city}><MapPin size={24} strokeWidth={1.5} color="#0f62fe" /><h3>{office.city}</h3><p>{office.line1}<br />{office.line2}</p><small>{office.entity}</small></div>)}</div><div className="es-direct-contact"><a href="mailto:connect@gigasystech.com"><Mail size={16} strokeWidth={1.5} /> connect@gigasystech.com</a><a href="tel:+916303162096">+91-6303162096</a></div></div></section>}
+    {(page === "about" || page === "contact") && <section className="es-section es-section-soft"><div className="es-container"><SectionHeading label="Locations" title="Two companies. Two offices." copy="Gigasys Technologies Inc in the United States. Gigasys Technologies Pvt Ltd in India." ink /><div className="es-office-list">{offices.map((office) => <div className="es-office" key={office.city}><MapPin size={24} strokeWidth={1.5} color="#0f62fe" /><h3>{office.city}</h3><p>{office.line1}<br />{office.line2}</p><small>{office.entity}</small></div>)}</div><div className="es-direct-contact"><a href="mailto:connect@gigasystech.com"><Mail size={16} strokeWidth={1.5} /> connect@gigasystech.com</a><a href="tel:+916303162096">+91-6303162096</a></div></div></section>}
     <ClosingCTA />
   </EnterpriseShell>;
 }

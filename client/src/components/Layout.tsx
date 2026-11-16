@@ -1316,13 +1316,6 @@ function Footer() {
                   HITEC City, Hyderabad, Telangana 500081, India
                 </p>
               </div>
-              <div className="flex items-start gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-[#FF7200] mt-1" />
-                <p className="leading-relaxed text-gray-400">
-                  05-E-Zone, Maruthi Nagar, Kurnool Road (O)<br />
-                  Prakasam District, Ongole, Andhra Pradesh 523002, India
-                </p>
-              </div>
             </div>
           </div>
         </div>

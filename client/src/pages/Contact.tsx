@@ -28,14 +28,6 @@ const offices = [
       "HITEC City, Hyderabad, Telangana 500081, India",
     ],
   },
-  {
-    city: "Ongole, India",
-    type: "Development Center",
-    address: [
-      "05-E-Zone, Maruthi Nagar, Kurnool Road (O)",
-      "Prakasam District, Ongole, Andhra Pradesh 523002, India",
-    ],
-  },
 ];
 
 export default function Contact() {

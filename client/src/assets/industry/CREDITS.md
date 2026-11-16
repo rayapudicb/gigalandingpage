@@ -20,3 +20,18 @@ Homepage photography uses free-to-use images from Pexels. The files are stored l
 - `agriculture-field.jpg` — Quang Nguyen Vinh: https://www.pexels.com/photo/2132250/
 - `venue-event.jpg` — Pixabay: https://www.pexels.com/photo/399187/
 - `retail-commerce.jpg` — Pixabay: https://www.pexels.com/photo/264636/
+
+Frontline mobility journeys (`client/src/assets/frontline/`):
+
+- `rounds.jpg` — Sergey Sergeev: https://www.pexels.com/photo/32845694/
+- `work-order.jpg` — ThisIsEngineering: https://www.pexels.com/photo/3862627/
+- `assigned.jpg` — Tiger Lily: https://www.pexels.com/photo/4484155/
+- `punch.jpg` — Mikael Blomkvist: https://www.pexels.com/photo/8961008/
+- `qualified.jpg` — Mikael Blomkvist: https://www.pexels.com/photo/8960944/
+- `stores.jpg` — Tiger Lily: https://www.pexels.com/photo/4484078/
+- `barcode.jpg` — Tiger Lily: https://www.pexels.com/photo/4483942/
+- `meter.jpg` — Connor Scott McManus: https://www.pexels.com/photo/11924298/
+- `evidence.jpg` — cottonbro studio: https://www.pexels.com/photo/7223922/
+- `signoff.jpg` — Sergey Sergeev: https://www.pexels.com/photo/32845690/
+- `defect.jpg` — Sinan KRIYA: https://www.pexels.com/photo/39839937/
+- `offline.jpg` — Andrea Piacquadio: https://www.pexels.com/photo/3856118/

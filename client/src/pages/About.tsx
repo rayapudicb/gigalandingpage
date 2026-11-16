@@ -24,9 +24,9 @@ const facts = [
     detail: "Each with a distinct audience, domain and product boundary",
   },
   {
-    value: "03",
+    value: "02",
     label: "Operating locations",
-    detail: "Dover, Hyderabad and Ongole",
+    detail: "Dover and Hyderabad",
   },
   {
     value: "02",
@@ -85,14 +85,6 @@ const offices = [
     lines: [
       "103, New Mark House, Patrika Nagar",
       "HITEC City, Hyderabad, Telangana 500081, India",
-    ],
-  },
-  {
-    city: "Ongole, India",
-    type: "Development Center",
-    lines: [
-      "05-E-Zone, Maruthi Nagar, Kurnool Road (O)",
-      "Prakasam District, Ongole, Andhra Pradesh 523002, India",
     ],
   },
 ];
@@ -182,7 +174,7 @@ export default function About() {
             </div>
             <Building2 className="h-10 w-10 text-[#ff7200]" />
           </div>
-          <div className="mt-10 grid gap-px border border-black/10 bg-black/10 lg:grid-cols-3">
+          <div className="mt-10 grid gap-px border border-black/10 bg-black/10 lg:grid-cols-2">
             {offices.map((office) => (
               <article key={office.city} className="bg-[#f8f7f3] p-7 sm:p-8">
                 <div className="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-[#e76500]">{office.type}</div>

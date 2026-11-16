@@ -14,6 +14,18 @@ import plantInstruments from "@/assets/industry/plant-instruments.jpg";
 import retailCommerce from "@/assets/industry/retail-commerce.jpg";
 import transportDepot from "@/assets/industry/transport-depot.jpg";
 import venueEvent from "@/assets/industry/venue-event.jpg";
+import journeyAssigned from "@/assets/frontline/assigned.jpg";
+import journeyBarcode from "@/assets/frontline/barcode.jpg";
+import journeyDefect from "@/assets/frontline/defect.jpg";
+import journeyEvidence from "@/assets/frontline/evidence.jpg";
+import journeyMeter from "@/assets/frontline/meter.jpg";
+import journeyOffline from "@/assets/frontline/offline.jpg";
+import journeyPunch from "@/assets/frontline/punch.jpg";
+import journeyQualified from "@/assets/frontline/qualified.jpg";
+import journeyRounds from "@/assets/frontline/rounds.jpg";
+import journeySignoff from "@/assets/frontline/signoff.jpg";
+import journeyStores from "@/assets/frontline/stores.jpg";
+import journeyWorkOrder from "@/assets/frontline/work-order.jpg";
 
 export type SolutionPhoto = { src: string; alt: string };
 
@@ -76,4 +88,19 @@ export const consultingCapabilityPhotos = {
 export const frontlinePhoto = {
   src: industrialEngineer,
   alt: "A technician on the plant floor writing to the operating record from a tablet",
+};
+
+export const frontlineJourneyPhotos: Record<string, SolutionPhoto> = {
+  "Operator rounds": { src: journeyRounds, alt: "A plant technician on a round, writing the checkpoint to a tablet" },
+  "Work orders": { src: journeyWorkOrder, alt: "Crew opening the work on the asset, with the tasks on the device" },
+  "Assigned work": { src: journeyAssigned, alt: "A named worker reading only the job assigned to them on a tablet" },
+  "Punch on site": { src: journeyPunch, alt: "A named person punching time on a tablet, on the site" },
+  "Qualified to start": { src: journeyQualified, alt: "Checking the skill on the tablet before the job is allowed to start" },
+  "Stores issues": { src: journeyStores, alt: "A stores person issuing a reserved part against the work order on a tablet" },
+  "Barcode identity": { src: journeyBarcode, alt: "A scan that opens the asset or the part — not a free-text name" },
+  "Meter readings": { src: journeyMeter, alt: "Meters on the asset — the reading stays there, not in a notebook" },
+  "Evidence on close-out": { src: journeyEvidence, alt: "A photo of the work taken on the device, kept on the order" },
+  "Digital sign-off": { src: journeySignoff, alt: "A second person accepting the asset back on the same tablet" },
+  "Raise a defect": { src: journeyDefect, alt: "A breakdown found on the machine, written as a linked work order" },
+  "Offline queue": { src: journeyOffline, alt: "A draft on the tablet while the plant has no signal" },
 };
