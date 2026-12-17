@@ -1,0 +1,533 @@
+{
+  "videos": {
+    "home-hero-ai": {
+      "src": "/media/videos/home-hero-ai.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/23218/23218-720.mp4",
+      "slug": "information technology specialist in data center",
+      "sha256": "be159a307cbc15231125647364d83a809e1be061e0bf7c7db740a685e4259d1a"
+    },
+    "home-chapter-digital": {
+      "src": "/media/videos/home-chapter-digital.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/9757/9757-720.mp4",
+      "slug": "computer code in the screen",
+      "sha256": "c3ea6c75ca4fa073989c5684f412341d238162dd4d7e6a9218efb3a8e1eb088d"
+    },
+    "home-chapter-robotics": {
+      "src": "/media/videos/home-chapter-robotics.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/14785/14785-720.mp4",
+      "slug": "electronics assembly line",
+      "sha256": "6d08107897df96d0f94a742f9da52a04c3d537eee12406da1e6ce173c7f709d1"
+    },
+    "home-chapter-manufacturing": {
+      "src": "/media/videos/home-chapter-manufacturing.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/14631/14631-720.mp4",
+      "slug": "industrial manufacturing factory from above",
+      "sha256": "854a7a496fc8a4eeb73d781ec6f57ce7ea71703f7fd250ecb205987495dce789"
+    },
+    "home-chapter-agriculture": {
+      "src": "/media/videos/home-chapter-agriculture.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/34035/34035-720.mp4",
+      "slug": "tractor in a wheat field at sunset done in cgi",
+      "sha256": "c9d42e8b483c3975fc407ed0e5cfd7619b30dcb1a29dedb3663a75573283e94e"
+    },
+    "home-chapter-energy": {
+      "src": "/media/videos/home-chapter-energy.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/45625/45625-720.mp4",
+      "slug": "wind turbine spinning creating clean green energy",
+      "sha256": "ae5ba9951d441cc5f8b359dd2a0b804fdbef0b8d074f4e2f08dabf3e7961797a"
+    },
+    "services-hero": {
+      "src": "/media/videos/services-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/49845/49845-720.mp4",
+      "slug": "aerial view of the glass corporate buildings of a big",
+      "sha256": "e6b71e60f60b21f42d9bed9da5b3dab6e3bb68255770ff2beb2beb10df6804f0"
+    },
+    "services-showcase": {
+      "src": "/media/videos/services-showcase.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/47050/47050-720.mp4",
+      "slug": "close up of fiber optics in a server room",
+      "sha256": "37ff3f5bb8f4a863e53ee42658ee40f5fce36fe3eed24cccaafaafcdcb809cd6"
+    },
+    "service-detail-ai": {
+      "src": "/media/videos/service-detail-ai.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/31590/31590-720.mp4",
+      "slug": "digital network representation",
+      "sha256": "20c61be39d54eef157279998df83d239d25abc79bb52e64cff1400376e042062"
+    },
+    "service-detail-digital": {
+      "src": "/media/videos/service-detail-digital.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/1728/1728-720.mp4",
+      "slug": "software developer working on code screen close up",
+      "sha256": "96519a18e27a26c6520bb3d4d8423b3f8fb0ce90400523cd66bbf79349e1ec81"
+    },
+    "service-detail-robotics": {
+      "src": "/media/videos/service-detail-robotics.mp4",
+      "sourceUrl": "gigalivesite:workforce-tablet.mp4",
+      "slug": "gigalivesite: engineer using mobile frontline tablet",
+      "sha256": "73d7d0d4666c1ff0b95ca1697800e7ef51e21132828e28a46e07103d2a904d87"
+    },
+    "service-detail-cloud": {
+      "src": "/media/videos/service-detail-cloud.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/20822/20822-720.mp4",
+      "slug": "large servers in a datacenter",
+      "sha256": "c3e7d1cc57c40d0756e0ced3cc3ad7bff251f75ecec84e8cd787a93f9628a0a2"
+    },
+    "service-detail-twins": {
+      "src": "/media/videos/service-detail-twins.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/35869/35869-720.mp4",
+      "slug": "flying over a cargo ship leaving a port",
+      "sha256": "f08b12a5172d642db0012290f2213e7d48ebf28ceefbf8b686e2642bf4ef6643"
+    },
+    "service-detail-cyber": {
+      "src": "/media/videos/service-detail-cyber.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/47321/47321-720.mp4",
+      "slug": "computer hacker logging a website with code",
+      "sha256": "bc98945b9bb7a13a3993ddb254d4fd471da8c7f960e03fcb8df8b0539d6e4823"
+    },
+    "industries-hero": {
+      "src": "/media/videos/industries-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/31011/31011-720.mp4",
+      "slug": "shanghai containerport and cranes working",
+      "sha256": "e1b1536b584fd3d99b2b1dfb7eef2de37bbf05d37cf43676ba2bfeb944e17e84"
+    },
+    "industries-showcase": {
+      "src": "/media/videos/industries-showcase.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/47258/47258-720.mp4",
+      "slug": "robot working in an electronics manufacturing facility",
+      "sha256": "123660ac0ba493e032a3dccda3c01bebeafcf3a93d7f3cc4e98c7dfacaf429b7"
+    },
+    "industry-detail-manufacturing": {
+      "src": "/media/videos/industry-detail-manufacturing.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/47755/47755-720.mp4",
+      "slug": "workers welding heavy metal in a factory",
+      "sha256": "cf12c1b0291c99779d377c761439e617747706f1a770de855d8e5b78f44c3464"
+    },
+    "industry-detail-agriculture": {
+      "src": "/media/videos/industry-detail-agriculture.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/47274/47274-720.mp4",
+      "slug": "worker in a greenhouse watering young plants with a hose",
+      "sha256": "a6bd5041909c6f681b003c88646a718390c613fed2778c4d98d0a56ade61f1ac"
+    },
+    "industry-detail-banking": {
+      "src": "/media/videos/industry-detail-banking.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/40654/40654-720.mp4",
+      "slug": "night panorama of the skyscrapers of a big city",
+      "sha256": "a3c820fd40f0599b7489525d69c92397736a9bc8175286aa4a41ba9379922cb4"
+    },
+    "industry-detail-logistics": {
+      "src": "/media/videos/industry-detail-logistics.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/23011/23011-720.mp4",
+      "slug": "freight truck arriving at the warehouse",
+      "sha256": "882898e5b00eabe12e6635a2ca9a3bb78787bd769491aba21e365afd1b81621a"
+    },
+    "industry-detail-energy": {
+      "src": "/media/videos/industry-detail-energy.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/23236/23236-720.mp4",
+      "slug": "three engineers working on a solar panel field",
+      "sha256": "63b11a391e364538618c663aa2db87e5531de6d772ff286d5c007292a72cae51"
+    },
+    "industry-detail-lifesciences": {
+      "src": "/media/videos/industry-detail-lifesciences.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/46748/46748-720.mp4",
+      "slug": "scientists researching samples in a lab",
+      "sha256": "cdf2b7de7f8fddde957c01cb72c2978057cdc2a545816d1dae4275db85a92fcc"
+    },
+    "work-hero": {
+      "src": "/media/videos/work-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/22032/22032-720.mp4",
+      "slug": "engineering staff working in a factory",
+      "sha256": "77d3d064329ec68330cf4072a9c948d428f1dddc395912ecc3fdc314cb6c4431"
+    },
+    "insights-hero": {
+      "src": "/media/videos/insights-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/23219/23219-720.mp4",
+      "slug": "long hallway in data center",
+      "sha256": "f259746a3420bfc183c7036d6ed035dd3a12019f0ff6b994aa62871513bbc230"
+    },
+    "about-hero": {
+      "src": "/media/videos/about-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/23158/23158-720.mp4",
+      "slug": "engineer team working in a server room",
+      "sha256": "0a8a89097252765c80557881cf7074e56ad2628c9150aeba2daf3975372770c6"
+    },
+    "about-footprint": {
+      "src": "/media/videos/about-footprint.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/1673/1673-720.mp4",
+      "slug": "aerial view of a factory at night time",
+      "sha256": "b706c37ca5a3ceac7455f493ce5d6e208b966cc77559a2480c7864db05d68ffd"
+    },
+    "contact-hero": {
+      "src": "/media/videos/contact-hero.mp4",
+      "sourceUrl": "https://assets.mixkit.co/videos/4170/4170-720.mp4",
+      "slug": "corporate and business buildings in the city",
+      "sha256": "f82306feac43fc167d7ccbbcd1a1938d21ea16ce640899d19edf976bae9311aa"
+    },
+    "products-hero": {
+      "src": "/media/videos/products-hero.mp4",
+      "sourceUrl": "gigalivesite:plant-aerial.mp4",
+      "slug": "gigalivesite: industrial plant aerial",
+      "sha256": "7f83cee9673c556ddcb7ea367759ae67ee431513b48ef5de0eabe5dee86a4a15"
+    },
+    "products-mobile": {
+      "src": "/media/videos/products-mobile.mp4",
+      "sourceUrl": "gigalivesite:warehouse-tablet.mp4",
+      "slug": "gigalivesite: frontline warehouse tablet workflow",
+      "sha256": "9f36301fbcb924a3b29962d166883065b42d7154796602c634b245bfeb918f13"
+    },
+    "products-maas": {
+      "src": "/media/videos/products-maas.mp4",
+      "sourceUrl": "gigalivesite:repair-equipment.mp4",
+      "slug": "gigalivesite: industrial maintenance and repair telemetry",
+      "sha256": "6e350f78a3ecb0e878832d390ac7b7106e84f1ee528ddb1335729ce20c83024d"
+    },
+    "products-speed": {
+      "src": "/media/videos/products-speed.mp4",
+      "sourceUrl": "gigalivesite:pharma-lab.mp4",
+      "slug": "gigalivesite: pharma lab safety screening",
+      "sha256": "717d907ee7bedf5afe0fcb705ee31ef0e1bf2fc39e8e13bab78aa0ef3fdad22a"
+    },
+    "careers-hero": {
+      "src": "/media/videos/careers-hero.mp4",
+      "sourceUrl": "gigalivesite:workforce-punch.mp4",
+      "slug": "gigalivesite: frontline safety & checklist operations",
+      "sha256": "c8618310a4dd59ca040fc89bdd1cbc0f7d619cea14e70e425597aea1e2d9552a"
+    },
+    "blog-hero": {
+      "src": "/media/videos/blog-hero.mp4",
+      "sourceUrl": "gigalivesite:metro.mp4",
+      "slug": "gigalivesite: high-throughput rail & industrial network",
+      "sha256": "988f97b2f48c12eb0729089ed76dbe6a01b49d2b38ff5bd37f675887e8dcb9bd"
+    }
+  },
+  "images": {
+    "home-dispatch-1": {
+      "src": "/media/images/home-dispatch-1.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "9dfa8cab217ec847dbe5abd6cf6cbf47022e11f4790ec2003385eb837dff3946"
+    },
+    "home-dispatch-2": {
+      "src": "/media/images/home-dispatch-2.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/20970/20970-thumb-720-0.jpg",
+      "slug": "robotic arm in a factory",
+      "sha256": "4ee0915b48c932af099f15f07d33fad16b3ab48b32e37c1e99a8a7b5a4e9d929"
+    },
+    "services-card-1": {
+      "src": "/media/images/services-card-1.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "d216808039e297e12ce4aecc17c0be4fb40c8cf4007b69ddfbf18b800c19735a"
+    },
+    "services-card-4": {
+      "src": "/media/images/services-card-4.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/7892/7892-thumb-720-0.jpg",
+      "slug": "slow shot of a server room",
+      "sha256": "aabc826c8bcd34b2a8adad34132afe0a62f39ab1dde57613a6a6f84c27bfb1b0"
+    },
+    "services-card-5": {
+      "src": "/media/images/services-card-5.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/46500/46500-thumb-720-0.jpg",
+      "slug": "large container ships with cranes in the commercial port novorossiysk",
+      "sha256": "d7aacdbea502dd0dd0ec39576542efa55c3af71c7226dbd394b6cc3af0bd2a5c"
+    },
+    "services-card-6": {
+      "src": "/media/images/services-card-6.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/23704/23704-thumb-720-0.jpg",
+      "slug": "thief blocks cctv camera and then hacks the server",
+      "sha256": "d9fb9c52217b962e7fdcf48d356815a6db69771d4adac73af8a757c4b090cd2c"
+    },
+    "service-detail-2": {
+      "src": "/media/images/service-detail-2.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "336b1524f45504b977edbbd5481fc11308a77bf771fc72db13dce904b32bbfd9"
+    },
+    "service-detail-3": {
+      "src": "/media/images/service-detail-3.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/45349/45349-thumb-720-0.jpg",
+      "slug": "welding sparks and flame by cutting metal",
+      "sha256": "7c0ef46b4374ffae876670f5ae4409623c88defadcb4c8aeed74e6bb576b5feb"
+    },
+    "service-detail-5": {
+      "src": "/media/images/service-detail-5.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/30979/30979-thumb-720-0.jpg",
+      "slug": "cargo ship arriving to container terminal",
+      "sha256": "6fbfc4ab2399b77f4f60b4392f2922fdd81c47e55b767f2a67040e0f8d5bfb32"
+    },
+    "industries-card-1": {
+      "src": "/media/images/industries-card-1.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/2238/2238-thumb-720-0.jpg",
+      "slug": "industrial metal machine",
+      "sha256": "0c2faad3551c639235277b7615b33a7547f64b530f6b2bd593409b8e71c1bd18"
+    },
+    "industries-card-2": {
+      "src": "/media/images/industries-card-2.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "96945a9e81610ca86295b6b237a25517943e80652d9980222001a09d33ca6bb9"
+    },
+    "industries-card-3": {
+      "src": "/media/images/industries-card-3.jpg",
+      "sourceUrl": "gigalivesite:retail-commerce.jpg",
+      "slug": "gigalivesite: Retail & Enterprise Commerce",
+      "sha256": "acc7251744213649dd2306f5332da3749a506c05865486f9aee963a9fd0d804e"
+    },
+    "industries-card-4": {
+      "src": "/media/images/industries-card-4.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "86b0fb117bfc506f04d2754309c6b5bc656fe58315686de800c2e259b180a0a5"
+    },
+    "industries-card-5": {
+      "src": "/media/images/industries-card-5.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "51d66fd21673f672b0cc4d5e5f3a17b44207e9b245022e3b769da89d656edd23"
+    },
+    "industries-card-6": {
+      "src": "/media/images/industries-card-6.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "341f742e15dddb5c198343751560f3ff5504a93510bb9f5c33bb8072eab26571"
+    },
+    "industry-detail-1": {
+      "src": "/media/images/industry-detail-1.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/2240/2240-thumb-720-0.jpg",
+      "slug": "robotic lathe calibration",
+      "sha256": "dfce06e4b1fb9bad6521da0cefd7fe004058fa9d4e2d10f2bd83b87d1818108e"
+    },
+    "industry-detail-2": {
+      "src": "/media/images/industry-detail-2.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/8297/8297-thumb-720-0.jpg",
+      "slug": "wheat field ready for harvesting",
+      "sha256": "0be497f6265d4e5276846586d669d8bce62bb388e6844d3a3fec07944861d258"
+    },
+    "industry-detail-4": {
+      "src": "/media/images/industry-detail-4.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "6ff82568ba1f6edda3aae709e7b7917b4576061162dc856bdf0d457d94fc4731"
+    },
+    "industry-detail-5": {
+      "src": "/media/images/industry-detail-5.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/4880/4880-thumb-720-0.jpg",
+      "slug": "woman standing in front of a solar panel",
+      "sha256": "bad85cded8d7fd57037dee9c8b144f2d6d3504cfd63d5ca1f4bc2356cbe8c19c"
+    },
+    "work-case-1": {
+      "src": "/media/images/work-case-1.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "a3966d850a4698bbb26f4e8c4fc9d9cafd962cdaa367090c87c229ba2b3a2355"
+    },
+    "work-case-2": {
+      "src": "/media/images/work-case-2.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "58adb44ad92e480079ecb6714da05356e3b5e19a23f025d10e117c6c07c31de7"
+    },
+    "work-case-4": {
+      "src": "/media/images/work-case-4.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "1ee2694022e1337a234ed2b9910383ec196fe43cad8be48004d9150c56cf1102"
+    },
+    "work-case-5": {
+      "src": "/media/images/work-case-5.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "582aedcba74fa9da7543d4f88431b0fccf2c74827d6f14a67f866241fd5397d5"
+    },
+    "work-case-6": {
+      "src": "/media/images/work-case-6.jpg",
+      "sourceUrl": "gigalivesite:work-order.jpg",
+      "slug": "gigalivesite: Maintenance & Mobile frontline execution",
+      "sha256": "33701ae27fed5ea3770814950a23e8cbe2b5f7dfef834445b0bbf608d5baf220"
+    },
+    "insights-paper-1": {
+      "src": "/media/images/insights-paper-1.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/99786/99786-thumb-720-0.jpg",
+      "slug": "animation of futuristic devices",
+      "sha256": "6e27ebe257a332c05631e0fff1ac30e1a200858022a829d071df0b436aad9671"
+    },
+    "insights-paper-2": {
+      "src": "/media/images/insights-paper-2.jpg",
+      "sourceUrl": "wikimedia/openverse",
+      "sha256": "e0cc51c4a441a7a40b95b42bd37f7378d14098284cb3178334fa5614ea3e7424"
+    },
+    "insights-paper-4": {
+      "src": "/media/images/insights-paper-4.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/9202/9202-thumb-720-0.jpg",
+      "slug": "woman harvesting vegetables in the greenhouse",
+      "sha256": "7813158cd61848363564436682284ad89ad53d56569468895b838f2058c7fa54"
+    },
+    "insights-paper-5": {
+      "src": "/media/images/insights-paper-5.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/47940/47940-thumb-720-0.jpg",
+      "slug": "view of multiple freight trains parked near a warehouse",
+      "sha256": "e8b413ed02598be96f8ffe77ac2aadf60ac7c3e978f217014c28195b88759832"
+    },
+    "about-campus-1": {
+      "src": "/media/images/about-campus-1.jpg",
+      "sourceUrl": "gigalivesite:colleagues-review.jpg",
+      "slug": "gigalivesite: Product & delivery operations team",
+      "sha256": "ca49df972fa01d87c757a0e8cfed6f6ae0d56c8bac0b418dce0fed1d3c5611b5"
+    },
+    "about-campus-2": {
+      "src": "/media/images/about-campus-2.jpg",
+      "sourceUrl": "gigalivesite:control-room.jpg",
+      "slug": "gigalivesite: MaaS remote monitoring control room",
+      "sha256": "e5552a045e3a11d70f3abf652fa02c2e2d6fba2df44d545e8d5de2c8c298e2d6"
+    },
+    "contact-hub-1": {
+      "src": "/media/images/contact-hub-1.jpg",
+      "sourceUrl": "gigalivesite:architecture-workshop.jpg",
+      "slug": "gigalivesite: US operations & engineering hub",
+      "sha256": "19d16b872ad50226f13c15e41e021d38e849baf17099303e8a760c5ac00ae903"
+    },
+    "contact-hub-2": {
+      "src": "/media/images/contact-hub-2.jpg",
+      "sourceUrl": "gigalivesite:engineering-team.jpg",
+      "slug": "gigalivesite: Hyderabad engineering center",
+      "sha256": "b703b2ace19f390ba21c422d1ee3faf54d445707e3fccedb195f35308585d63d"
+    },
+    "home-dispatch-3": {
+      "src": "/media/images/home-dispatch-3.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/16059/16059-thumb-720-0.jpg",
+      "slug": "metal furnace in the factory",
+      "sha256": "7dbac70be8f831241c67a0bbe9b2aca56a0a40995579df9c632d44ca8ecdcc75"
+    },
+    "home-dispatch-4": {
+      "src": "/media/images/home-dispatch-4.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/827/827-thumb-720-0.jpg",
+      "slug": "a road between a big green agriculture field",
+      "sha256": "84c7cbb87e4ac8a7710308afb72abf0a041b326ce804817464523d3f9a1dc7ac"
+    },
+    "services-card-2": {
+      "src": "/media/images/services-card-2.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/1730/1730-thumb-720-0.jpg",
+      "slug": "software developer working while drinks coffee",
+      "sha256": "6d5dc55dbc803bc00c5ecc8e2ef1e0e01dd0b7cb365f6e78b4534d32aeb4dceb"
+    },
+    "services-card-3": {
+      "src": "/media/images/services-card-3.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/20910/20910-thumb-720-0.jpg",
+      "slug": "welding in a metal factory",
+      "sha256": "2ff2d1658cfe0ce5dee5c3e40fc04f7dcf0696542b2987cb90ca8d6888b41820"
+    },
+    "service-detail-1": {
+      "src": "/media/images/service-detail-1.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/47051/47051-thumb-720-0.jpg",
+      "slug": "high tech circuit board with processor",
+      "sha256": "50809aeeeec518445442ec247820ce9aaf538c563b2f2dcd1610d31b3caa1a32"
+    },
+    "service-detail-4": {
+      "src": "/media/images/service-detail-4.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/23215/23215-thumb-720-0.jpg",
+      "slug": "close up of server racks lights",
+      "sha256": "4985da619510a00e59a4006587b95a61ecf3146386b01b3753fac7e3d59aad2f"
+    },
+    "service-detail-6": {
+      "src": "/media/images/service-detail-6.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/23216/23216-thumb-720-0.jpg",
+      "slug": "long server rack hallway",
+      "sha256": "160ef5d0924b88ae4a5aae793f3a66cb42d47b507ac08903b05cfa4e2d2b7857"
+    },
+    "industry-detail-3": {
+      "src": "/media/images/industry-detail-3.jpg",
+      "sourceUrl": "gigalivesite:stores.jpg",
+      "slug": "gigalivesite: Inventory stores & commerce fulfillment",
+      "sha256": "2a09c19f56845eece21a2239107c2974be4cca54beb877cf6206b61a553faf67"
+    },
+    "industry-detail-6": {
+      "src": "/media/images/industry-detail-6.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/4707/4707-thumb-720-0.jpg",
+      "slug": "scientist wearing masks and gloves in a laboratory",
+      "sha256": "95ffda85c3f11df7f75d10f45fd4faf3fb67b1b1fb5f1fd01440538cccefd66e"
+    },
+    "work-case-3": {
+      "src": "/media/images/work-case-3.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/4765/4765-thumb-720-0.jpg",
+      "slug": "scientist adjusting equipment in a laboratory",
+      "sha256": "1e142e7e31d3c5de22adc57c2b9b2f057a9e6d44994531fd9a4a2ffbce440af7"
+    },
+    "insights-paper-3": {
+      "src": "/media/images/insights-paper-3.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/7863/7863-thumb-720-0.jpg",
+      "slug": "server lights flickering",
+      "sha256": "c235151bbfea52acf515afd1ff0f17e761428ee3cb949f4b6e9085f91b25310e"
+    },
+    "insights-paper-6": {
+      "src": "/media/images/insights-paper-6.jpg",
+      "sourceUrl": "https://assets.mixkit.co/videos/41375/41375-thumb-720-0.jpg",
+      "slug": "tour high above a city at dusk",
+      "sha256": "260fde605f8d3fee918bba2552075e8f8f17e6f8631d2085324c66f33823a064"
+    },
+    "products-card-gigaops": {
+      "src": "/media/images/products-card-gigaops.jpg",
+      "sourceUrl": "gigalivesite:plant-instruments.jpg",
+      "slug": "gigalivesite: GigaOps Plant Operations Platform",
+      "sha256": "a114d87df8d7a4f6a859040e3678f48b75debd3c82fa9703f7da5b9bf96f6fc1"
+    },
+    "products-card-maas": {
+      "src": "/media/images/products-card-maas.jpg",
+      "sourceUrl": "gigalivesite:meter.jpg",
+      "slug": "gigalivesite: MaaS Remote Telemetry Monitoring",
+      "sha256": "285abe83b16cd73fb4815433c995fe67bff2a10306ff8c22d1c1529403e3a2f9"
+    },
+    "products-card-mobile": {
+      "src": "/media/images/products-card-mobile.jpg",
+      "sourceUrl": "gigalivesite:offline.jpg",
+      "slug": "gigalivesite: GigaOps Frontline Mobile Offline",
+      "sha256": "8a62b8dd2ade65ee15b255f1d8408e698b5b7c34f9d68f9fca383c2911164350"
+    },
+    "products-card-speed": {
+      "src": "/media/images/products-card-speed.jpg",
+      "sourceUrl": "gigalivesite:lab-scientist.jpg",
+      "slug": "gigalivesite: SPEED Pharma Process Safety",
+      "sha256": "1c5d03f9c1676649d28ba7aceb56635e6e4c7c3c1eab7f4a5db5ac6f7a507c0e"
+    },
+    "products-card-gigaai": {
+      "src": "/media/images/products-card-gigaai.jpg",
+      "sourceUrl": "gigalivesite:data-center.jpg",
+      "slug": "gigalivesite: Giga AI Enterprise Intelligence",
+      "sha256": "295c248884ff0fd011ffaf612e74756bcd868f9f6ee9c9a1ab5c7aab7d22a5b3"
+    },
+    "products-card-commerce": {
+      "src": "/media/images/products-card-commerce.jpg",
+      "sourceUrl": "gigalivesite:barcode.jpg",
+      "slug": "gigalivesite: GigaCommerce & Catalog Engine",
+      "sha256": "16285ac09bbd610c0265030834525c8cd5157d9b1fafa075ddd5875181f73f16"
+    },
+    "careers-life": {
+      "src": "/media/images/careers-life.jpg",
+      "sourceUrl": "gigalivesite:field-crew.jpg",
+      "slug": "gigalivesite: Gigasys field & plant collaboration",
+      "sha256": "7747a70d974ca0d3834ad6988ef7f6ad94c7d36bfb149f0027b23a174a6c05e8"
+    },
+    "blog-post-1": {
+      "src": "/media/images/blog-post-1.jpg",
+      "sourceUrl": "gigalivesite:rounds.jpg",
+      "slug": "gigalivesite: operator inspection rounds & MaaS",
+      "sha256": "1d16b68bf0079fcc5fb47ca2f7d49abd471639dc6007db4162c98dd232e69f07"
+    },
+    "blog-post-2": {
+      "src": "/media/images/blog-post-2.jpg",
+      "sourceUrl": "gigalivesite:qualified.jpg",
+      "slug": "gigalivesite: workforce skill-gating & safety",
+      "sha256": "cec08b6a7c4f3933b2fd7f489a510b92418672bc0863c17af03e5ff18ae18633"
+    },
+    "blog-post-3": {
+      "src": "/media/images/blog-post-3.jpg",
+      "sourceUrl": "gigalivesite:evidence.jpg",
+      "slug": "gigalivesite: digital close-out evidence",
+      "sha256": "dee735e9bbd7982bcac7f46dd3f281e7d48813ae54472bf1786002a01033a9c9"
+    },
+    "blog-post-4": {
+      "src": "/media/images/blog-post-4.jpg",
+      "sourceUrl": "gigalivesite:signoff.jpg",
+      "slug": "gigalivesite: four-eyes equipment handback",
+      "sha256": "454599ab4f65c9acb6482dc143b262d3a0ec64a796aa83c43c483888dfae9759"
+    },
+    "blog-post-5": {
+      "src": "/media/images/blog-post-5.jpg",
+      "sourceUrl": "gigalivesite:industrial-engineer.jpg",
+      "slug": "gigalivesite: discrete manufacturing line",
+      "sha256": "864f34aed5ab2704347ab38ffb6d0fd82808b404fee4c282252a94f7dbc11369"
+    },
+    "blog-post-6": {
+      "src": "/media/images/blog-post-6.jpg",
+      "sourceUrl": "gigalivesite:evidence-signoff.jpg",
+      "slug": "gigalivesite: enterprise governance & sign-off",
+      "sha256": "fa1c8175d0091012dfe49098e284f2450906b42e69dfcb75024c5ebfef2ed7a0"
+    }
+  }
+}

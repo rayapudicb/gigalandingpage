@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+:root,
+html[data-theme="dark"] {
+  --bg-canvas: #05070a;
+  --bg-elevated: #0b0f15;
+  --bg-surface-alt: #f4f5f7;
+  --bg-surface-alt-card: #ffffff;
+  --bg-ticker: #080b10;
+  --ink-primary: #f5f7fa;
+  --ink-secondary: rgba(245, 247, 250, 0.76);
+  --ink-muted: rgba(245, 247, 250, 0.56);
+  --ink-alt-primary: #1c2b33;
+  --ink-alt-secondary: #434d5b;
+  --ink-alt-muted: #525c6b;
+  --accent-primary: #0f62fe;
+  --accent-bright: #6ea8fe;
+  --accent-ice: #c7d8f8;
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-alt: rgba(11, 15, 21, 0.12);
+  --cta-solid-bg: #ffffff;
+  --cta-solid-text: #05070a;
+}
+
+html[data-theme="light"] {
+  --bg-canvas: #ffffff;
+  --bg-elevated: #f4f5f7;
+  --bg-surface-alt: #f4f5f7;
+  --bg-surface-alt-card: #ffffff;
+  --bg-ticker: #f4f5f7;
+  --ink-primary: #1c2b33;
+  --ink-secondary: #353e4a;
+  --ink-muted: #525c6b;
+  --ink-alt-primary: #1c2b33;
+  --ink-alt-secondary: #434d5b;
+  --ink-alt-muted: #525c6b;
+  --accent-primary: #0f62fe;
+  --accent-bright: #0f62fe;
+  --accent-ice: #0f62fe;
+  --border-subtle: rgba(11, 15, 21, 0.12);
+  --border-alt: rgba(11, 15, 21, 0.12);
+  --cta-solid-bg: #1c2b33;
+  --cta-solid-text: #ffffff;
+}
+
+@layer base {
+  html {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    letter-spacing: 0.002em;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  ::selection {
+    background-color: #0f62fe;
+    color: #ffffff;
+  }
+}
+
+/* Meta Optimistic-inspired proportions: open, natural glyph spacing */
+.font-display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-sans-body {
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: 0.002em;
+}
+
+.font-editorial {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  letter-spacing: -0.004em;
+}
+
+.tabular-metrics {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+/* Theme-aware section helpers */
+.giga-surface {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+.giga-surface-card {
+  background-color: var(--bg-elevated);
+  border-color: var(--border-subtle);
+  color: var(--ink-primary);
+}
+
+.giga-surface-alt {
+  background-color: var(--bg-surface-alt);
+  color: var(--ink-alt-primary);
+  border-color: var(--border-alt);
+}
+
+.giga-surface-ticker {
+  background-color: var(--bg-ticker);
+  color: var(--ink-secondary);
+  border-color: var(--border-subtle);
+}
+
+.giga-ink {
+  color: var(--ink-primary);
+}
+
+.giga-ink-secondary {
+  color: var(--ink-secondary);
+}
+
+.giga-ink-muted {
+  color: var(--ink-muted);
+}
+
+.giga-accent {
+  color: var(--accent-bright);
+}
+
+.giga-border {
+  border-color: var(--border-subtle);
+}
+
+.giga-cta-solid {
+  background-color: var(--cta-solid-bg);
+  color: var(--cta-solid-text);
+}
+
+.giga-cta-solid:hover {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+/* Smooth Lenis baseline */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+
+/* Mask container for kinetic headline line reveals — padded so descenders never clip */
+.reveal-line-mask {
+  overflow: hidden;
+  display: block;
+  padding-top: 0.04em;
+  padding-bottom: 0.16em;
+  margin-bottom: -0.14em;
+}
+
+.reveal-line-inner {
+  display: block;
+  will-change: transform, opacity;
+}
+
+/* Classic subtle hover motion on documentary imagery */
+.editorial-photo {
+  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s ease;
+}
+
+.group:hover .editorial-photo {
+  transform: scale(1.03);
+}
+
+/* Clean horizontal strip ticker */
+@keyframes gigaTicker {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-giga-ticker {
+  display: flex;
+  width: max-content;
+  animation: gigaTicker 46s linear infinite;
+}
+
+.animate-giga-ticker:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-giga-ticker {
+    animation: none;
+  }
+}
