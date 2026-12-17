@@ -5,6 +5,7 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight, Pause, Play } from "lucide-react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -33,6 +34,7 @@ export function FullBleedVideoChapter({
   expandOnScroll = true,
   align = "left",
 }: FullBleedVideoChapterProps) {
+  const { t } = useLanguage();
   const sectionRef = useRef<HTMLElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -139,7 +141,7 @@ export function FullBleedVideoChapter({
           <button
             type="button"
             onClick={togglePlayback}
-            aria-label={isPlaying ? "Pause ambient video" : "Play ambient video"}
+            aria-label={isPlaying ? t.heroControls.pauseAmbient : t.heroControls.playAmbient}
             className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/45 text-white backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#05070A]"
           >
             {isPlaying ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
@@ -156,7 +158,7 @@ export function FullBleedVideoChapter({
             <div className="lg:col-span-8">
               <h2 className="chapter-animate font-display text-[clamp(2.5rem,5vw,5rem)] font-medium leading-[1.08] tracking-[-0.012em] text-white">
                 {headline.map((line, i) => (
-                  <span key={`${chapterCode}-${i}`} className="block">
+                  <span key={i} className="block">
                     {line}
                   </span>
                 ))}

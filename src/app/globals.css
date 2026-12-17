@@ -47,7 +47,7 @@ html[data-theme="light"] {
   html {
     background-color: var(--bg-canvas);
     color: var(--ink-primary);
-    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic", "PingFang SC", "Microsoft YaHei", sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
@@ -70,17 +70,17 @@ html[data-theme="light"] {
 
 /* Meta Optimistic-inspired proportions: open, natural glyph spacing */
 .font-display {
-  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   letter-spacing: -0.01em;
 }
 
 .font-sans-body {
-  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   letter-spacing: 0.002em;
 }
 
 .font-editorial {
-  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
   letter-spacing: -0.004em;
 }
 

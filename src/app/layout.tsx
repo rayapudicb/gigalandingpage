@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { LanguageProvider } from "@/components/LanguageProvider";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
 import { Navbar } from "@/components/Navbar";
 import { GlobalClientsSection } from "@/components/GlobalClientsSection";
@@ -45,13 +46,15 @@ export default function RootLayout({
     >
       <body className="giga-surface font-sans-body min-h-screen antialiased">
         <ThemeProvider>
-          <SmoothScrollProvider>
-            <ScrollProgressRail />
-            <Navbar />
-            <main>{children}</main>
-            <GlobalClientsSection />
-            <Footer />
-          </SmoothScrollProvider>
+          <LanguageProvider>
+            <SmoothScrollProvider>
+              <ScrollProgressRail />
+              <Navbar />
+              <main>{children}</main>
+              <GlobalClientsSection />
+              <Footer />
+            </SmoothScrollProvider>
+          </LanguageProvider>
         </ThemeProvider>
       </body>
     </html>

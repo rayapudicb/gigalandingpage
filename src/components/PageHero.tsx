@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import gsap from "gsap";
 import { ArrowUpRight, Pause, Play } from "lucide-react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 interface PageHeroProps {
   videoSrc: string;
@@ -24,6 +25,7 @@ export function PageHero({
   ctaLabel,
   rightStats,
 }: PageHeroProps) {
+  const { t } = useLanguage();
   const rootRef = useRef<HTMLElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const [playing, setPlaying] = useState(true);
@@ -105,7 +107,7 @@ export function PageHero({
           <button
             type="button"
             onClick={togglePlay}
-            aria-label={playing ? "Pause hero video" : "Play hero video"}
+            aria-label={playing ? t.heroControls.pauseHero : t.heroControls.playHero}
             className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/45 text-white backdrop-blur-md transition hover:bg-white hover:text-[#05070A]"
           >
             {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}

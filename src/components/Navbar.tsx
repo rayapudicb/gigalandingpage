@@ -1,131 +1,60 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ArrowUpRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react";
+import {
+  ArrowUpRight,
+  Check,
+  ChevronDown,
+  Globe,
+  Menu,
+  Moon,
+  Sun,
+  X,
+} from "lucide-react";
 import { GigasysLogo } from "@/components/GigasysLogo";
 import { useTheme } from "@/components/ThemeProvider";
+import { useLanguage } from "@/components/LanguageProvider";
 
-const PRODUCT_LINKS = [
-  {
-    title: "GigaOps Operations Platform",
-    href: "/products#gigaops",
-    tag: "Core Platform",
-    summary: "Unified asset maintenance, workforce scheduling, inventory, manufacturing, and operational finance.",
-  },
-  {
-    title: "MaaS Remote Monitoring",
-    href: "/products#maas",
-    tag: "Flagship Capability",
-    summary: "Continuous equipment telemetry, automated fault correlation, and 24/7 portfolio dispatch.",
-  },
-  {
-    title: "Frontline Mobile Execution",
-    href: "/products#mobile",
-    tag: "Field App",
-    summary: "Offline-resilient rounds, work orders, barcode stores issues, and four-eyes digital sign-off.",
-  },
-  {
-    title: "SPEED Process Safety",
-    href: "/products#speed",
-    tag: "Life Sciences",
-    summary: "Early synthesis route hazard and thermal risk screening before plant scale-up.",
-  },
-  {
-    title: "Giga AI & Voice Agents",
-    href: "/products#digital-suite",
-    tag: "Assisted AI",
-    summary: "Sub-500ms grounded voice assistance with live call supervision and human approval gates.",
-  },
-  {
-    title: "GigaCommerce & CRM Suite",
-    href: "/products#digital-suite",
-    tag: "Digital Products",
-    summary: "Catalog pricing, order fulfillment, revenue operations, and omnichannel communications.",
-  },
+const PRODUCT_HREFS = [
+  "/products#gigaops",
+  "/products#maas",
+  "/products#mobile",
+  "/products#speed",
+  "/products#digital-suite",
+  "/products#digital-suite",
 ];
 
-const SERVICE_LINKS = [
-  {
-    title: "MaaS & Remote Operations",
-    href: "/services/cloud-sovereign-infrastructure",
-    tag: "MaaS Capability",
-    summary: "Standalone remote asset monitoring or full integration into maintenance and crew scheduling.",
-  },
-  {
-    title: "Giga AI & Assisted Intelligence",
-    href: "/services/ai-cognitive-engineering",
-    tag: "Enterprise AI",
-    summary: "Private operational retrieval and sub-500ms voice triage anchored strictly on verified SOPs.",
-  },
-  {
-    title: "Enterprise Core & Integration",
-    href: "/services/digital-core-modernization",
-    tag: "Unified Core",
-    summary: "Configurable industry deployments connected cleanly to trusted corporate systems of record.",
-  },
-  {
-    title: "Asset Maintenance & Frontline Mobile",
-    href: "/services/industrial-robotics-automation",
-    tag: "Plant & Field",
-    summary: "Preventive schedules, safety permits, LOTO controls, QR fault intake, and mobile crew workflows.",
-  },
-  {
-    title: "Inventory, MRP & Fulfillment",
-    href: "/services/supply-chain-digital-twins",
-    tag: "Supply Chain",
-    summary: "Real-time ATP reservations, multi-site transfers, production planning, and dispatch confirmation.",
-  },
-  {
-    title: "Safety, Compliance & Assurance",
-    href: "/services/cyber-assurance-governance",
-    tag: "Governance",
-    summary: "SPEED chemistry safety checks, geofenced controls, e-signatures, and tamper-evident audit logs.",
-  },
+const SERVICE_HREFS = [
+  "/services/cloud-sovereign-infrastructure",
+  "/services/ai-cognitive-engineering",
+  "/services/digital-core-modernization",
+  "/services/industrial-robotics-automation",
+  "/services/supply-chain-digital-twins",
+  "/services/cyber-assurance-governance",
 ];
 
-const INDUSTRY_LINKS = [
-  {
-    title: "Discrete & Process Manufacturing",
-    href: "/industries/smart-manufacturing",
-    tag: "Flagship Pack",
-  },
-  {
-    title: "Precision Agriculture & Agri-Tech",
-    href: "/industries/precision-agriculture",
-    tag: "Distributed Fields",
-  },
-  {
-    title: "E-Commerce & Multi-Site Retail",
-    href: "/industries/financial-core-banking",
-    tag: "Store & DC Ops",
-  },
-  {
-    title: "Transport, Fleet & Cold Chain",
-    href: "/industries/autonomous-logistics",
-    tag: "Fleet & Depots",
-  },
-  {
-    title: "Energy & Distributed Utilities",
-    href: "/industries/clean-energy-utilities",
-    tag: "Grid & MaaS",
-  },
-  {
-    title: "Pharmaceuticals & Life Sciences",
-    href: "/industries/life-sciences-clinical",
-    tag: "SPEED & Quality",
-  },
+const INDUSTRY_HREFS = [
+  "/industries/smart-manufacturing",
+  "/industries/precision-agriculture",
+  "/industries/financial-core-banking",
+  "/industries/autonomous-logistics",
+  "/industries/clean-energy-utilities",
+  "/industries/life-sciences-clinical",
 ];
 
 export function Navbar() {
   const pathname = usePathname();
   const { theme, toggleTheme } = useTheme();
+  const { locale, setLocale, t, locales } = useLanguage();
   const [scrolled, setScrolled] = useState(false);
   const [activeMega, setActiveMega] = useState<
     "products" | "services" | "industries" | null
   >(null);
+  const [langOpen, setLangOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const langMenuRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
@@ -137,14 +66,39 @@ export function Navbar() {
   useEffect(() => {
     setActiveMega(null);
     setMobileOpen(false);
+    setLangOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!langOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (
+        langMenuRef.current &&
+        !langMenuRef.current.contains(e.target as Node)
+      ) {
+        setLangOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setLangOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [langOpen]);
+
+  const activeLocaleOption =
+    locales.find((item) => item.code === locale) || locales[0];
 
   const isLight = theme === "light";
   const isSolid = scrolled || activeMega !== null || mobileOpen;
   const lightHeader = isLight && isSolid;
 
   const navLinkClass = (active: boolean) =>
-    `inline-flex items-center gap-1 rounded-full px-3 py-2 text-[14px] font-medium transition ${
+    `inline-flex items-center gap-1 whitespace-nowrap rounded-full px-3 py-2 text-[14px] font-medium transition ${
       lightHeader
         ? active
           ? "bg-[#1C2B33]/10 text-[#1C2B33]"
@@ -175,11 +129,11 @@ export function Navbar() {
             <GigasysLogo size={28} />
           </span>
           <span
-            className={`font-display text-[18px] font-semibold tracking-[-0.01em] ${
+            className={`font-display whitespace-nowrap text-[18px] font-semibold tracking-[-0.01em] ${
               lightHeader ? "text-[#1C2B33]" : "text-white"
             }`}
           >
-            Gigasys Technologies
+            {t.nav.brandName}
           </span>
         </Link>
 
@@ -188,12 +142,18 @@ export function Navbar() {
           className="hidden items-center gap-0.5 lg:flex"
           aria-label="Primary"
         >
-          <div onMouseEnter={() => setActiveMega("products")} className="relative">
+          <div
+            onMouseEnter={() => {
+              setActiveMega("products");
+              setLangOpen(false);
+            }}
+            className="relative"
+          >
             <Link
               href="/products"
               className={navLinkClass(pathname.startsWith("/products"))}
             >
-              <span>Products</span>
+              <span>{t.nav.links.products}</span>
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform duration-300 ${
                   activeMega === "products" ? "rotate-180" : ""
@@ -202,12 +162,18 @@ export function Navbar() {
             </Link>
           </div>
 
-          <div onMouseEnter={() => setActiveMega("services")} className="relative">
+          <div
+            onMouseEnter={() => {
+              setActiveMega("services");
+              setLangOpen(false);
+            }}
+            className="relative"
+          >
             <Link
               href="/services"
               className={navLinkClass(pathname.startsWith("/services"))}
             >
-              <span>Services</span>
+              <span>{t.nav.links.services}</span>
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform duration-300 ${
                   activeMega === "services" ? "rotate-180" : ""
@@ -216,12 +182,18 @@ export function Navbar() {
             </Link>
           </div>
 
-          <div onMouseEnter={() => setActiveMega("industries")} className="relative">
+          <div
+            onMouseEnter={() => {
+              setActiveMega("industries");
+              setLangOpen(false);
+            }}
+            className="relative"
+          >
             <Link
               href="/industries"
               className={navLinkClass(pathname.startsWith("/industries"))}
             >
-              <span>Industries</span>
+              <span>{t.nav.links.industries}</span>
               <ChevronDown
                 className={`h-3.5 w-3.5 transition-transform duration-300 ${
                   activeMega === "industries" ? "rotate-180" : ""
@@ -235,7 +207,7 @@ export function Navbar() {
             onMouseEnter={() => setActiveMega(null)}
             className={navLinkClass(pathname.startsWith("/work"))}
           >
-            Solutions
+            {t.nav.links.solutions}
           </Link>
 
           <Link
@@ -243,7 +215,7 @@ export function Navbar() {
             onMouseEnter={() => setActiveMega(null)}
             className={navLinkClass(pathname.startsWith("/blog"))}
           >
-            Blog
+            {t.nav.links.blog}
           </Link>
 
           <Link
@@ -251,7 +223,7 @@ export function Navbar() {
             onMouseEnter={() => setActiveMega(null)}
             className={navLinkClass(pathname.startsWith("/careers"))}
           >
-            Careers
+            {t.nav.links.careers}
           </Link>
 
           <Link
@@ -259,22 +231,111 @@ export function Navbar() {
             onMouseEnter={() => setActiveMega(null)}
             className={navLinkClass(pathname.startsWith("/about"))}
           >
-            About
+            {t.nav.links.about}
           </Link>
         </nav>
 
-        {/* Right Theme Switcher + CTA */}
-        <div className="flex items-center gap-2.5">
+        {/* Right Language Switcher + Theme Switcher + CTA */}
+        <div className="flex items-center gap-2 sm:gap-2.5">
+          {/* Multi-lingual Selector */}
+          <div ref={langMenuRef} className="relative">
+            <button
+              type="button"
+              onClick={() => {
+                setLangOpen((v) => !v);
+                setActiveMega(null);
+              }}
+              aria-label={t.nav.languageAria}
+              aria-expanded={langOpen}
+              aria-haspopup="listbox"
+              title={t.nav.languageAria}
+              className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-2 text-xs font-medium transition ${
+                lightHeader
+                  ? "border-[#1C2B33]/20 bg-[#F4F5F7] text-[#1C2B33] hover:border-[#1C2B33]"
+                  : "border-white/25 bg-white/[0.08] text-white hover:bg-white/16"
+              }`}
+            >
+              <Globe
+                className={`h-3.5 w-3.5 ${
+                  lightHeader ? "text-[#0F62FE]" : "text-[#9CC2FF]"
+                }`}
+              />
+              <span>{activeLocaleOption.shortLabel}</span>
+              <ChevronDown
+                className={`h-3 w-3 opacity-70 transition-transform duration-200 ${
+                  langOpen ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {langOpen && (
+              <div
+                role="listbox"
+                aria-label={t.nav.languageAria}
+                className={`absolute right-0 mt-2 w-48 overflow-hidden rounded-2xl border p-1.5 shadow-2xl backdrop-blur-2xl ${
+                  isLight
+                    ? "border-[#0B0F15]/12 bg-white/98 text-[#1C2B33]"
+                    : "border-white/15 bg-[#070A10]/96 text-white"
+                }`}
+              >
+                {locales.map((item) => {
+                  const selected = item.code === locale;
+                  return (
+                    <button
+                      key={item.code}
+                      type="button"
+                      role="option"
+                      aria-selected={selected}
+                      onClick={() => {
+                        setLocale(item.code);
+                        setLangOpen(false);
+                      }}
+                      className={`flex w-full items-center justify-between rounded-xl px-3 py-2 text-left text-xs font-medium transition ${
+                        selected
+                          ? isLight
+                            ? "bg-[#0F62FE]/10 text-[#0F62FE]"
+                            : "bg-white/14 text-white"
+                          : isLight
+                          ? "text-[#353E4A] hover:bg-[#F4F5F7]"
+                          : "text-white/80 hover:bg-white/[0.08] hover:text-white"
+                      }`}
+                    >
+                      <span className="flex items-center gap-2.5">
+                        <span
+                          className={`inline-flex min-w-[34px] items-center justify-center rounded-md px-1.5 py-0.5 text-[10px] font-semibold ${
+                            isLight
+                              ? "bg-[#1C2B33]/8 text-[#1C2B33]"
+                              : "bg-white/10 text-white/90"
+                          }`}
+                        >
+                          {item.shortLabel}
+                        </span>
+                        <span>{item.nativeName}</span>
+                      </span>
+                      {selected && (
+                        <Check className="h-3.5 w-3.5 text-[#0F62FE]" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            )}
+          </div>
+
           <button
             type="button"
             onClick={toggleTheme}
             aria-label={
-              theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
+              theme === "dark"
+                ? t.nav.theme.switchToLight
+                : t.nav.theme.switchToDark
             }
             title={
-              theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"
+              theme === "dark"
+                ? t.nav.theme.switchToLight
+                : t.nav.theme.switchToDark
             }
-            className={`hidden items-center gap-1.5 rounded-full border px-3.5 py-2 text-xs font-medium transition sm:inline-flex ${
+            className={`hidden items-center gap-1.5 whitespace-nowrap rounded-full border px-3.5 py-2 text-xs font-medium transition sm:inline-flex ${
               lightHeader
                 ? "border-[#1C2B33]/20 bg-[#F4F5F7] text-[#1C2B33] hover:border-[#1C2B33]"
                 : "border-white/25 bg-white/[0.08] text-white hover:bg-white/16"
@@ -283,39 +344,43 @@ export function Navbar() {
             {theme === "dark" ? (
               <>
                 <Sun className="h-3.5 w-3.5 text-[#FCD34D]" />
-                <span>Light</span>
+                <span>{t.nav.theme.light}</span>
               </>
             ) : (
               <>
                 <Moon className="h-3.5 w-3.5 text-[#0F62FE]" />
-                <span>Dark</span>
+                <span>{t.nav.theme.dark}</span>
               </>
             )}
           </button>
 
           <Link
             href="/contact"
-            className={`group hidden items-center gap-2 rounded-full bg-[#0F62FE] px-5 py-2.5 text-[14px] font-medium text-white transition duration-300 sm:inline-flex ${
+            className={`group hidden items-center gap-2 whitespace-nowrap rounded-full bg-[#0F62FE] px-5 py-2.5 text-[14px] font-medium text-white transition duration-300 sm:inline-flex ${
               theme === "dark"
                 ? "hover:bg-white hover:text-[#05070A]"
                 : "hover:bg-[#1C2B33] hover:text-white"
             }`}
           >
-            <span>Contact</span>
+            <span>{t.nav.links.contact}</span>
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </Link>
 
           <button
             type="button"
             onClick={() => setMobileOpen((v) => !v)}
-            aria-label="Toggle navigation menu"
+            aria-label={t.nav.menuAria}
             className={`inline-flex h-10 w-10 items-center justify-center rounded-full border lg:hidden ${
               lightHeader
                 ? "border-[#1C2B33]/25 text-[#1C2B33]"
                 : "border-white/25 text-white"
             }`}
           >
-            {mobileOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            {mobileOpen ? (
+              <X className="h-4 w-4" />
+            ) : (
+              <Menu className="h-4 w-4" />
+            )}
           </button>
         </div>
       </div>
@@ -338,32 +403,31 @@ export function Navbar() {
                   }`}
                 >
                   <div className="text-sm font-medium text-[#0F62FE]">
-                    Operations Platform &amp; MaaS
+                    {t.nav.mega.productsEyebrow}
                   </div>
                   <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
-                    Delivering unified reliability across plants, assets, and crews.
+                    {t.nav.mega.productsHeadline}
                   </h3>
                   <p
                     className={`mt-4 text-sm leading-relaxed ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
-                    Integrated operations software paired with continuous MaaS monitoring,
-                    offline mobile execution, and chemistry safety.
+                    {t.nav.mega.productsSummary}
                   </p>
                   <Link
                     href="/products"
                     className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#0F62FE] hover:underline"
                   >
-                    <span>Explore all products</span>
+                    <span>{t.nav.mega.productsCta}</span>
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
                 <div className="col-span-8 grid grid-cols-2 gap-4">
-                  {PRODUCT_LINKS.map((item) => (
+                  {t.nav.mega.productItems.map((item, idx) => (
                     <Link
-                      key={item.title}
-                      href={item.href}
+                      key={idx}
+                      href={PRODUCT_HREFS[idx] || "/products"}
                       className={`group rounded-xl border p-5 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
@@ -398,32 +462,31 @@ export function Navbar() {
                   }`}
                 >
                   <div className="text-sm font-medium text-[#0F62FE]">
-                    Value Delivery &amp; MaaS
+                    {t.nav.mega.servicesEyebrow}
                   </div>
                   <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
-                    Configure faster. Monitor continuously. Deliver measurable uptime.
+                    {t.nav.mega.servicesHeadline}
                   </h3>
                   <p
                     className={`mt-4 text-sm leading-relaxed ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
-                    Enterprise discovery, multi-site configuration, managed remote asset
-                    monitoring, and seamless integration into existing systems.
+                    {t.nav.mega.servicesSummary}
                   </p>
                   <Link
                     href="/services"
                     className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#0F62FE] hover:underline"
                   >
-                    <span>Explore all services</span>
+                    <span>{t.nav.mega.servicesCta}</span>
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
                 <div className="col-span-8 grid grid-cols-2 gap-4">
-                  {SERVICE_LINKS.map((item) => (
+                  {t.nav.mega.serviceItems.map((item, idx) => (
                     <Link
-                      key={item.href}
-                      href={item.href}
+                      key={idx}
+                      href={SERVICE_HREFS[idx] || "/services"}
                       className={`group rounded-xl border p-5 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
@@ -458,32 +521,31 @@ export function Navbar() {
                   }`}
                 >
                   <div className="text-sm font-medium text-[#0F62FE]">
-                    Industry Solutions
+                    {t.nav.mega.industriesEyebrow}
                   </div>
                   <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
-                    Purpose-configured for industrial sites and essential sectors.
+                    {t.nav.mega.industriesHeadline}
                   </h3>
                   <p
                     className={`mt-4 text-sm leading-relaxed ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
-                    Manufacturing, agriculture, utilities, logistics, retail distribution,
-                    and life sciences running on one cohesive enterprise core.
+                    {t.nav.mega.industriesSummary}
                   </p>
                   <Link
                     href="/industries"
                     className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-[#0F62FE] hover:underline"
                   >
-                    <span>View all industries</span>
+                    <span>{t.nav.mega.industriesCta}</span>
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
                 <div className="col-span-8 grid grid-cols-3 gap-4">
-                  {INDUSTRY_LINKS.map((item) => (
+                  {t.nav.mega.industryItems.map((item, idx) => (
                     <Link
-                      key={item.href}
-                      href={item.href}
+                      key={idx}
+                      href={INDUSTRY_HREFS[idx] || "/industries"}
                       className={`group flex flex-col justify-between rounded-xl border p-5 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
@@ -523,26 +585,59 @@ export function Navbar() {
         >
           <div className="flex flex-col space-y-4">
             <Link href="/products" className="font-display text-2xl">
-              Products &amp; MaaS
+              {t.nav.mobileProductsLabel}
             </Link>
             <Link href="/services" className="font-display text-2xl">
-              Services
+              {t.nav.links.services}
             </Link>
             <Link href="/industries" className="font-display text-2xl">
-              Industries
+              {t.nav.links.industries}
             </Link>
             <Link href="/work" className="font-display text-2xl">
-              Solutions
+              {t.nav.links.solutions}
             </Link>
             <Link href="/blog" className="font-display text-2xl">
-              Blog
+              {t.nav.links.blog}
             </Link>
             <Link href="/careers" className="font-display text-2xl">
-              Careers
+              {t.nav.links.careers}
             </Link>
             <Link href="/about" className="font-display text-2xl">
-              About
+              {t.nav.links.about}
             </Link>
+
+            {/* Mobile Language Selector Strip */}
+            <div className="pt-2">
+              <div
+                className={`mb-2.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider ${
+                  isLight ? "text-[#525C6B]" : "text-white/60"
+                }`}
+              >
+                <Globe className="h-3.5 w-3.5" />
+                <span>{t.nav.languageAria}</span>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {locales.map((item) => {
+                  const selected = item.code === locale;
+                  return (
+                    <button
+                      key={item.code}
+                      type="button"
+                      onClick={() => setLocale(item.code)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-medium transition ${
+                        selected
+                          ? "border-[#0F62FE] bg-[#0F62FE] text-white"
+                          : isLight
+                          ? "border-[#1C2B33]/20 bg-[#F4F5F7] text-[#1C2B33]"
+                          : "border-white/25 bg-white/10 text-white/90"
+                      }`}
+                    >
+                      <span>{item.nativeName}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
 
             <div className="flex flex-wrap items-center gap-3 pt-3">
               <button
@@ -557,12 +652,12 @@ export function Navbar() {
                 {theme === "dark" ? (
                   <>
                     <Sun className="h-4 w-4 text-[#FCD34D]" />
-                    <span>Light Theme</span>
+                    <span>{t.nav.theme.lightTheme}</span>
                   </>
                 ) : (
                   <>
                     <Moon className="h-4 w-4 text-[#0F62FE]" />
-                    <span>Dark Theme</span>
+                    <span>{t.nav.theme.darkTheme}</span>
                   </>
                 )}
               </button>
@@ -571,7 +666,7 @@ export function Navbar() {
                 href="/contact"
                 className="inline-flex items-center gap-2 rounded-full bg-[#0F62FE] px-6 py-2.5 text-sm font-medium text-white"
               >
-                <span>Contact Us</span>
+                <span>{t.nav.contactUsCta}</span>
                 <ArrowUpRight className="h-4 w-4" />
               </Link>
             </div>

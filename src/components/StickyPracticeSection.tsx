@@ -5,6 +5,7 @@ import Link from "next/link";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight } from "lucide-react";
+import { useLanguage } from "@/components/LanguageProvider";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -24,6 +25,7 @@ export function StickyPracticeSection({
 }: {
   items: StickyPracticeItem[];
 }) {
+  const { t } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -66,8 +68,7 @@ export function StickyPracticeSection({
                 {current.pillar}
               </h2>
               <p className="mt-5 text-[17px] leading-[1.6] text-[#434D5B]">
-                Delivering measurable operational value across remote MaaS monitoring,
-                asset reliability, frontline mobile workflows, and enterprise integration.
+                {t.home.stickySectionSubtitle}
               </p>
 
               <div className="mt-8 border-t border-[#1C2B33]/15 pt-7">
@@ -82,7 +83,7 @@ export function StickyPracticeSection({
               <div className="mt-9 flex flex-wrap gap-2">
                 {items.map((it, idx) => (
                   <button
-                    key={it.code}
+                    key={idx}
                     type="button"
                     onClick={() => {
                       const target = containerRef.current?.querySelectorAll(
@@ -109,7 +110,7 @@ export function StickyPracticeSection({
               const isActive = idx === activeIndex;
               return (
                 <article
-                  key={item.code}
+                  key={idx}
                   className={`practice-step-card rounded-2xl border p-8 transition-all duration-500 md:p-11 ${
                     isActive
                       ? "border-[#1C2B33] bg-white shadow-[0_24px_64px_-24px_rgba(28,43,51,0.12)]"
@@ -124,7 +125,7 @@ export function StickyPracticeSection({
                       href={item.href}
                       className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F62FE] hover:text-[#1C2B33]"
                     >
-                      <span>Inspect Capability</span>
+                      <span>{t.home.stickyInspectCta}</span>
                       <ArrowUpRight className="h-4 w-4" />
                     </Link>
                   </div>

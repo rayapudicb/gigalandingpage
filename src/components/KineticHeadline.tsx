@@ -69,7 +69,7 @@ export function KineticHeadline({
   return (
     <Tag ref={containerRef} className={`font-display ${className}`}>
       {lines.map((line, idx) => (
-        <span key={`${line}-${idx}`} className="reveal-line-mask">
+        <span key={idx} className="reveal-line-mask">
           <span className="reveal-line-inner">{line}</span>
         </span>
       ))}
@@ -143,7 +143,7 @@ export function DynamicTitleSwitcher({
     return () => ctx.revert();
   }, [index]);
 
-  const active = phrases[index];
+  const active = phrases[index] || phrases[0];
 
   return (
     <div ref={blockRef} className="max-w-6xl">
@@ -169,10 +169,10 @@ export function DynamicTitleSwitcher({
       <div className="mt-7 flex items-center gap-2.5">
         {phrases.map((p, i) => (
           <button
-            key={p.eyebrow}
+            key={i}
             type="button"
             onClick={() => setIndex(i)}
-            aria-label={`Select mandate ${i + 1}: ${p.eyebrow}`}
+            aria-label={p.eyebrow}
             className="group relative h-6 px-1 py-2.5 focus:outline-none"
           >
             <span

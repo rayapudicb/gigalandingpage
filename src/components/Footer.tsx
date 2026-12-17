@@ -1,38 +1,26 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { GigasysLogo } from "@/components/GigasysLogo";
+import { useLanguage } from "@/components/LanguageProvider";
 
-const FOOTER_COLUMNS = [
-  {
-    heading: "Platform & Products",
-    links: [
-      { label: "GigaOps Operations Platform", href: "/products#gigaops" },
-      { label: "MaaS Remote Monitoring", href: "/products#maas" },
-      { label: "Frontline Mobile App", href: "/products#mobile" },
-      { label: "SPEED Process Safety", href: "/products#speed" },
-      { label: "Giga AI & Digital Suite", href: "/products#digital-suite" },
-    ],
-  },
-  {
-    heading: "Capabilities & Sectors",
-    links: [
-      { label: "Monitoring-as-a-Service (MaaS)", href: "/services/cloud-sovereign-infrastructure" },
-      { label: "Enterprise Core & Connectors", href: "/services/digital-core-modernization" },
-      { label: "Asset Maintenance & Mobile", href: "/services/industrial-robotics-automation" },
-      { label: "Smart Manufacturing", href: "/industries/smart-manufacturing" },
-      { label: "Life Sciences & Pharma", href: "/industries/life-sciences-clinical" },
-    ],
-  },
-  {
-    heading: "Company",
-    links: [
-      { label: "About Gigasys", href: "/about" },
-      { label: "Solutions", href: "/work" },
-      { label: "Blog", href: "/blog" },
-      { label: "Careers", href: "/careers" },
-      { label: "Contact", href: "/contact" },
-    ],
-  },
+const COLUMN_HREFS = [
+  [
+    "/products#gigaops",
+    "/products#maas",
+    "/products#mobile",
+    "/products#speed",
+    "/products#digital-suite",
+  ],
+  [
+    "/services/cloud-sovereign-infrastructure",
+    "/services/digital-core-modernization",
+    "/services/industrial-robotics-automation",
+    "/industries/smart-manufacturing",
+    "/industries/life-sciences-clinical",
+  ],
+  ["/about", "/work", "/blog", "/careers", "/contact"],
 ];
 
 const SOCIAL_LINKS = [
@@ -84,28 +72,29 @@ const SOCIAL_LINKS = [
 ];
 
 export function Footer() {
+  const { t } = useLanguage();
+
   return (
     <footer className="giga-surface border-t giga-border">
       <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-20 lg:px-10">
         <div className="grid grid-cols-1 gap-10 border-b giga-border pb-14 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <div className="text-sm font-medium giga-accent">
-              Gigasys Technologies
+              {t.footer.eyebrow}
             </div>
             <h2 className="font-display mt-3 text-[clamp(2.2rem,4.2vw,3.9rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink">
-              Operational visibility, MaaS telemetry, and connected enterprise delivery.
+              {t.footer.headline}
             </h2>
           </div>
           <div className="flex flex-col justify-between lg:col-span-5 lg:items-end">
             <p className="max-w-xl text-[16px] leading-relaxed giga-ink-secondary lg:text-right">
-              Delivering scalable asset monitoring, mobile execution, safety screening,
-              and unified operations software across global sites.
+              {t.footer.description}
             </p>
             <Link
               href="/contact"
               className="giga-cta-solid group mt-7 inline-flex w-fit items-center gap-3 rounded-full px-7 py-3.5 text-[15px] font-medium transition"
             >
-              <span>Schedule Executive Briefing</span>
+              <span>{t.footer.cta}</span>
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </Link>
           </div>
@@ -118,7 +107,7 @@ export function Footer() {
                 <GigasysLogo size={26} />
               </span>
               <span className="font-display text-2xl font-semibold giga-ink">
-                Gigasys Technologies
+                {t.footer.brandName}
               </span>
             </div>
 
@@ -144,15 +133,19 @@ export function Footer() {
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0F62FE]" />
                 <div>
-                  <span className="font-semibold giga-ink">United States — Gigasys Technologies Inc</span>
-                  <div>8 The Green, Suite B, Dover, DE 19901, USA</div>
+                  <span className="font-semibold giga-ink">
+                    {t.footer.usEntity}
+                  </span>
+                  <div>{t.footer.usAddress}</div>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0F62FE]" />
                 <div>
-                  <span className="font-semibold giga-ink">India — Gigasys Technologies Pvt Ltd</span>
-                  <div>103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India</div>
+                  <span className="font-semibold giga-ink">
+                    {t.footer.inEntity}
+                  </span>
+                  <div>{t.footer.inAddress}</div>
                 </div>
               </div>
             </div>
@@ -160,7 +153,7 @@ export function Footer() {
             {/* Follow us on */}
             <div className="mt-7">
               <div className="text-xs font-semibold uppercase tracking-wider giga-ink-muted">
-                Follow us on
+                {t.footer.followUs}
               </div>
               <div className="mt-3 flex flex-wrap items-center gap-2.5">
                 {SOCIAL_LINKS.map((social) => (
@@ -169,7 +162,7 @@ export function Footer() {
                     href={social.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label={`Follow Gigasys Technologies on ${social.name}`}
+                    aria-label={`${t.footer.brandName} ${social.name}`}
                     title={social.name}
                     className="giga-surface-card inline-flex h-9 w-9 items-center justify-center rounded-full border giga-ink-secondary transition hover:border-[#0F62FE] hover:text-[#0F62FE]"
                   >
@@ -181,17 +174,19 @@ export function Footer() {
           </div>
 
           <div className="grid grid-cols-1 gap-10 sm:grid-cols-3 lg:col-span-7">
-            {FOOTER_COLUMNS.map((col) => (
-              <div key={col.heading}>
-                <h3 className="text-sm font-medium giga-ink-muted">{col.heading}</h3>
+            {t.footer.columns.map((col, colIdx) => (
+              <div key={colIdx}>
+                <h3 className="text-sm font-medium giga-ink-muted">
+                  {col.heading}
+                </h3>
                 <ul className="mt-5 space-y-3">
-                  {col.links.map((link) => (
-                    <li key={link.label}>
+                  {col.links.map((label, linkIdx) => (
+                    <li key={linkIdx}>
                       <Link
-                        href={link.href}
+                        href={COLUMN_HREFS[colIdx]?.[linkIdx] || "/"}
                         className="text-sm giga-ink-secondary transition hover:text-[#0F62FE]"
                       >
-                        {link.label}
+                        {label}
                       </Link>
                     </li>
                   ))}
@@ -203,11 +198,11 @@ export function Footer() {
 
         <div className="flex flex-col justify-between gap-4 border-t giga-border pt-7 text-xs giga-ink-muted sm:flex-row sm:items-center">
           <div>
-            © {new Date().getFullYear()} Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. All rights reserved.
+            © {new Date().getFullYear()} {t.footer.copyright}
           </div>
           <div className="flex gap-6">
-            <span>99.99% Availability SLA</span>
-            <span>Enterprise Security &amp; Governance</span>
+            <span>{t.footer.slaBadge}</span>
+            <span>{t.footer.securityBadge}</span>
           </div>
         </div>
       </div>

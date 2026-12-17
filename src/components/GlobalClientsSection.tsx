@@ -1,5 +1,7 @@
 "use client";
 
+import { useLanguage } from "@/components/LanguageProvider";
+
 interface ClientItem {
   name: string;
   region: "United States" | "Japan" | "China";
@@ -25,6 +27,7 @@ const GLOBAL_CLIENTS: ClientItem[] = [
 ];
 
 export function GlobalClientsSection() {
+  const { t } = useLanguage();
   const regions: ("United States" | "Japan" | "China")[] = [
     "United States",
     "Japan",
@@ -33,22 +36,21 @@ export function GlobalClientsSection() {
 
   return (
     <section
-      aria-label="Global Enterprise Clients Across United States, Japan, and China"
+      aria-label={t.clients.ariaLabel}
       className="giga-surface-alt border-t border-[#0B0F15]/10"
     >
       <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-20 lg:px-10">
         <div className="flex flex-col justify-between gap-4 border-b border-[#0B0F15]/10 pb-8 lg:flex-row lg:items-end">
           <div>
             <div className="text-sm font-medium text-[#0F62FE]">
-              Global Client Footprint · United States · Japan · China
+              {t.clients.eyebrow}
             </div>
             <h2 className="font-display mt-2 text-[clamp(1.9rem,3.4vw,3rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]">
-              Built for global industrial and enterprise leaders.
+              {t.clients.headline}
             </h2>
           </div>
           <p className="max-w-lg text-[15px] leading-relaxed text-[#434D5B] lg:text-right">
-            Trusted architectures aligned for high-uptime production, energy, and multi-site
-            industrial corridors worldwide.
+            {t.clients.subcopy}
           </p>
         </div>
 
@@ -58,7 +60,7 @@ export function GlobalClientsSection() {
             return (
               <div key={region}>
                 <div className="mb-3.5 text-xs font-semibold uppercase tracking-wider text-[#525C6B]">
-                  {region}
+                  {t.clients.regions[region]}
                 </div>
                 <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
                   {list.map((client) => (
