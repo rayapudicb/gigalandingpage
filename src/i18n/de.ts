@@ -150,6 +150,7 @@ export const de: TranslationBundle = {
     inEntity: "Indien — Gigasys Technologies Pvt Ltd",
     inAddress:
       "103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
+    inCin: "CIN: U62011AP2025PTC122251",
     columns: [
       {
         heading: "Plattform & Produkte",
@@ -179,6 +180,14 @@ export const de: TranslationBundle = {
     copyright:
       "Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. Alle Rechte vorbehalten.",
     securityBadge: "Unternehmenssicherheit & Governance",
+  },
+  recognition: {
+    eyebrow: "Registrierungen & Anerkennungen",
+    entityLabel: "Gigasys Technologies Pvt Ltd · Indien",
+    startupIndiaTitle: "Startup India",
+    startupIndiaSubtitle: "DPIIT-anerkanntes Startup",
+    msmeTitle: "MSME",
+    msmeSubtitle: "Udyam-registriertes Unternehmen",
   },
   heroControls: {
     pauseHero: "Video anhalten",

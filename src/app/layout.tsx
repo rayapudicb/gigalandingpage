@@ -5,6 +5,7 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
 import { Navbar } from "@/components/Navbar";
+import { RecognitionStrip } from "@/components/RecognitionStrip";
 import { Footer } from "@/components/Footer";
 import { ScrollProgressRail } from "@/components/ScrollProgressRail";
 
@@ -50,6 +51,7 @@ export default function RootLayout({
               <ScrollProgressRail />
               <Navbar />
               <main>{children}</main>
+              <RecognitionStrip />
               <Footer />
             </SmoothScrollProvider>
           </LanguageProvider>

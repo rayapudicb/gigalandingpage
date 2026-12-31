@@ -21,7 +21,19 @@ export const ABOUT_TEAMS = [
   },
 ];
 
-export const ABOUT_CAMPUS_HUBS = [
+export const INDIA_REGISTRATION = {
+  cin: "U62011AP2025PTC122251",
+  dipp: "DIPP302102",
+  udyam: "UDYAM-AP-13-0104729",
+};
+
+export const ABOUT_CAMPUS_HUBS: {
+  title: string;
+  location: string;
+  focus: string;
+  image: string;
+  isIndiaEntity?: boolean;
+}[] = [
   {
     title: "Dover Corporate Headquarters",
     location: "United States · Gigasys Technologies Inc",
@@ -33,10 +45,20 @@ export const ABOUT_CAMPUS_HUBS = [
     location: "India · Gigasys Technologies Pvt Ltd",
     focus: "GigaOps platform engineering, MaaS telemetry software, frontline mobile, and SPEED safety systems.",
     image: "/media/images/about-campus-2.jpg",
+    isIndiaEntity: true,
   },
 ];
 
-export const CONTACT_HUBS = [
+export const CONTACT_HUBS: {
+  region: string;
+  city: string;
+  entity: string;
+  address: string;
+  phone: string;
+  email: string;
+  image: string;
+  isIndiaEntity?: boolean;
+}[] = [
   {
     region: "United States Headquarters",
     city: "Dover, Delaware",
@@ -54,5 +76,6 @@ export const CONTACT_HUBS = [
     phone: "+91-6303162096",
     email: "connect@gigasystech.com",
     image: "/media/images/contact-hub-2.jpg",
+    isIndiaEntity: true,
   },
 ];

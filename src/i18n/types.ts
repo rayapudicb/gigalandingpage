@@ -115,12 +115,21 @@ export interface TranslationBundle {
     usAddress: string;
     inEntity: string;
     inAddress: string;
+    inCin: string;
     columns: {
       heading: string;
       links: string[];
     }[];
     copyright: string;
     securityBadge: string;
+  };
+  recognition: {
+    eyebrow: string;
+    entityLabel: string;
+    startupIndiaTitle: string;
+    startupIndiaSubtitle: string;
+    msmeTitle: string;
+    msmeSubtitle: string;
   };
   heroControls: {
     pauseHero: string;

@@ -9,6 +9,7 @@ import {
   ABOUT_CAMPUS_HUBS,
   ABOUT_TEAMS,
   CONTACT_HUBS,
+  INDIA_REGISTRATION,
 } from "@/data/aboutData";
 import {
   HOME_FIELD_DISPATCHES,
@@ -188,6 +189,7 @@ export const en: TranslationBundle = {
     inEntity: "India — Gigasys Technologies Pvt Ltd",
     inAddress:
       "103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
+    inCin: `CIN: ${INDIA_REGISTRATION.cin}`,
     columns: [
       {
         heading: "Platform & Products",
@@ -217,6 +219,14 @@ export const en: TranslationBundle = {
     copyright:
       "Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. All rights reserved.",
     securityBadge: "Enterprise Security & Governance",
+  },
+  recognition: {
+    eyebrow: "Registrations & Recognitions",
+    entityLabel: "Gigasys Technologies Pvt Ltd · India",
+    startupIndiaTitle: "Startup India",
+    startupIndiaSubtitle: "DPIIT Recognized Startup",
+    msmeTitle: "MSME",
+    msmeSubtitle: "Udyam Registered Enterprise",
   },
   heroControls: {
     pauseHero: "Pause hero video",

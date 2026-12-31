@@ -95,6 +95,9 @@ export function Footer() {
                     {t.footer.inEntity}
                   </span>
                   <div>{t.footer.inAddress}</div>
+                  <div className="mt-1 tabular-nums giga-ink-muted">
+                    {t.footer.inCin}
+                  </div>
                 </div>
               </div>
             </div>

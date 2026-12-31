@@ -150,6 +150,7 @@ export const ja: TranslationBundle = {
     inEntity: "インド法人 — Gigasys Technologies Pvt Ltd",
     inAddress:
       "103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
+    inCin: "CIN: U62011AP2025PTC122251",
     columns: [
       {
         heading: "製品・基盤",
@@ -179,6 +180,14 @@ export const ja: TranslationBundle = {
     copyright:
       "Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. All rights reserved.",
     securityBadge: "エンタープライズ セキュリティ・ガバナンス",
+  },
+  recognition: {
+    eyebrow: "登録・認定",
+    entityLabel: "Gigasys Technologies Pvt Ltd · インド",
+    startupIndiaTitle: "Startup India",
+    startupIndiaSubtitle: "DPIIT 認定スタートアップ",
+    msmeTitle: "MSME",
+    msmeSubtitle: "Udyam 登録企業",
   },
   heroControls: {
     pauseHero: "動画を一時停止",

@@ -6,7 +6,8 @@ import { PageHero } from "@/components/PageHero";
 import { KineticHeadline } from "@/components/KineticHeadline";
 import { FullBleedVideoChapter } from "@/components/FullBleedVideo";
 import { useLanguage } from "@/components/LanguageProvider";
-import { ABOUT_CAMPUS_HUBS } from "@/data/aboutData";
+import { RecognitionBadgeLockup } from "@/components/RecognitionMarks";
+import { ABOUT_CAMPUS_HUBS, INDIA_REGISTRATION } from "@/data/aboutData";
 
 interface AboutClientProps {
   heroVideoSrc: string;
@@ -77,6 +78,31 @@ export function AboutClient({
                     <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                       {loc.focus}
                     </p>
+                    {hub.isIndiaEntity && (
+                      <div className="mt-5 border-t border-[#0B0F15]/10 pt-4">
+                        <div className="type-meta tabular-nums text-[#5A6472]">
+                          {t.footer.inCin}
+                        </div>
+                        <div className="mt-3 flex flex-wrap gap-2.5">
+                          <RecognitionBadgeLockup
+                            kind="startupIndia"
+                            title={t.recognition.startupIndiaTitle}
+                            subtitle={t.recognition.startupIndiaSubtitle}
+                            regNumber={INDIA_REGISTRATION.dipp}
+                            surface="light"
+                            compact
+                          />
+                          <RecognitionBadgeLockup
+                            kind="msme"
+                            title={t.recognition.msmeTitle}
+                            subtitle={t.recognition.msmeSubtitle}
+                            regNumber={INDIA_REGISTRATION.udyam}
+                            surface="light"
+                            compact
+                          />
+                        </div>
+                      </div>
+                    )}
                   </div>
                 </div>
               );

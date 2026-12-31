@@ -4,7 +4,8 @@ import { FormEvent, useState } from "react";
 import { CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/components/LanguageProvider";
-import { CONTACT_HUBS } from "@/data/aboutData";
+import { RecognitionBadgeLockup } from "@/components/RecognitionMarks";
+import { CONTACT_HUBS, INDIA_REGISTRATION } from "@/data/aboutData";
 
 export default function ContactPage() {
   const { t } = useLanguage();
@@ -243,6 +244,31 @@ export default function ContactPage() {
                             </a>
                           </div>
                         </div>
+                        {hub.isIndiaEntity && (
+                          <div className="mt-4 border-t border-[#0B0F15]/10 pt-3">
+                            <div className="text-xs tabular-nums text-[#5A6472]">
+                              {t.footer.inCin}
+                            </div>
+                            <div className="mt-2.5 flex flex-wrap gap-2">
+                              <RecognitionBadgeLockup
+                                kind="startupIndia"
+                                title={t.recognition.startupIndiaTitle}
+                                subtitle={t.recognition.startupIndiaSubtitle}
+                                regNumber={INDIA_REGISTRATION.dipp}
+                                surface="light"
+                                compact
+                              />
+                              <RecognitionBadgeLockup
+                                kind="msme"
+                                title={t.recognition.msmeTitle}
+                                subtitle={t.recognition.msmeSubtitle}
+                                regNumber={INDIA_REGISTRATION.udyam}
+                                surface="light"
+                                compact
+                              />
+                            </div>
+                          </div>
+                        )}
                       </div>
                     </div>
                   </div>
