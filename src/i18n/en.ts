@@ -536,10 +536,10 @@ export const en: TranslationBundle = {
   },
   blogPage: {
     hero: {
-      eyebrow: "Notes & Perspectives",
-      headline: ["Engineering notes on", "physical operations."],
+      eyebrow: "Industry Radar & Engineering Notes",
+      headline: ["Live industry signals.", "Operational perspective."],
       subtitle:
-        "Concise articles covering MaaS telemetry, frontline offline discipline, qualification gates, and synthesis safety.",
+        "Curated articles, public talks, and standards across manufacturing, AI, energy, telecom, aerospace, pharma, food, agriculture, and venues—mapped honestly to GigaOps.",
       ctaLabel: "Explore MaaS",
     },
     eyebrow: "Perspectives",
@@ -566,6 +566,42 @@ export const en: TranslationBundle = {
         keyTakeaways: p.keyTakeaways,
       })
     ),
+    radar: {
+      tabRadar: "Industry Radar",
+      tabNotes: "Engineering Notes",
+      eyebrow: "Curated Signals",
+      headline: "What's happening across physical industries.",
+      subcopy:
+        "External reports, standards, and public talks linked directly to their original sources—paired with an honest note on where GigaOps, MaaS, Frontline Mobile, SPEED, or Giga AI fits.",
+      allSectorsLabel: "All Sectors",
+      sectorLabels: {
+        Manufacturing: "Manufacturing",
+        "Applied AI": "Applied AI",
+        "Pharma & Food": "Pharma & Food",
+        "Infra & Energy": "Infra & Energy",
+        Telecom: "Telecom",
+        Aerospace: "Aerospace",
+        Agriculture: "Agriculture",
+        "Venues & Events": "Venues & Events",
+      },
+      formatLabels: {
+        all: "All Formats",
+        read: "Articles & Reports",
+        video: "Talks & Video",
+        standard: "Standards & Programs",
+      },
+      whyItMattersLabel: "Why it matters",
+      gigaopsAngleLabel: "GigaOps angle",
+      openSourceLabel: "Open Source",
+      watchInlineLabel: "Watch Talk",
+      hideVideoLabel: "Hide Video",
+      relatedPrefix: "Related:",
+      emptyLabel: "No items match this sector and format filter yet.",
+      disclaimer:
+        "External items link out to original publishers and public talks. Gigasys shares brief operational commentary only and does not republish third-party content.",
+      pipelineHint:
+        "Candidate links are reviewed by Gigasys engineering for operational relevance before appearing here.",
+    },
   },
   insightsPage: {
     hero: {

@@ -406,6 +406,30 @@ export interface TranslationBundle {
         keyTakeaways: string[];
       }
     >;
+    radar: {
+      tabRadar: string;
+      tabNotes: string;
+      eyebrow: string;
+      headline: string;
+      subcopy: string;
+      allSectorsLabel: string;
+      sectorLabels: Record<string, string>;
+      formatLabels: {
+        all: string;
+        read: string;
+        video: string;
+        standard: string;
+      };
+      whyItMattersLabel: string;
+      gigaopsAngleLabel: string;
+      openSourceLabel: string;
+      watchInlineLabel: string;
+      hideVideoLabel: string;
+      relatedPrefix: string;
+      emptyLabel: string;
+      disclaimer: string;
+      pipelineHint: string;
+    };
   };
   insightsPage: {
     hero: {

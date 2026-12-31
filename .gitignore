@@ -5,3 +5,4 @@ out
 *.tsbuildinfo
 *.tar.gz
 .env*.local
+src/data/radar-drafts.json

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "verify:media": "node scripts/verify-media-uniqueness.mjs"
+    "verify:media": "node scripts/verify-media-uniqueness.mjs",
+    "radar:fetch": "node scripts/fetch-radar-drafts.mjs"
   },
   "dependencies": {
     "gsap": "^3.12.7",

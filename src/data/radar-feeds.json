@@ -1,0 +1,66 @@
+{
+  "keywords": [
+    "maintenance",
+    "reliability",
+    "manufacturing",
+    "factory",
+    "telemetry",
+    "sensor",
+    "grid",
+    "substation",
+    "cold chain",
+    "pharma",
+    "calibration",
+    "telecom tower",
+    "battery",
+    "generator",
+    "ground system",
+    "satellite",
+    "irrigation",
+    "agriculture",
+    "stadium",
+    "hvac",
+    "supply chain",
+    "safety",
+    "industrial ai",
+    "predictive"
+  ],
+  "feeds": [
+    {
+      "name": "NASA Breaking News",
+      "sector": "Aerospace",
+      "formatGroup": "read",
+      "url": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "name": "MIT News — Manufacturing",
+      "sector": "Manufacturing",
+      "formatGroup": "read",
+      "url": "https://news.mit.edu/topic/mitmanufacturing-rss.xml"
+    },
+    {
+      "name": "MIT News — Artificial Intelligence",
+      "sector": "Applied AI",
+      "formatGroup": "read",
+      "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml"
+    },
+    {
+      "name": "ESA Space Science",
+      "sector": "Aerospace",
+      "formatGroup": "read",
+      "url": "https://www.esa.int/rssfeed/Our_Activities/Space_Science"
+    },
+    {
+      "name": "U.S. FDA Recalls & Market Withdrawals",
+      "sector": "Pharma & Food",
+      "formatGroup": "standard",
+      "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml"
+    },
+    {
+      "name": "TEDx Talks (YouTube)",
+      "sector": "Applied AI",
+      "formatGroup": "video",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsT0YIqwnpJCM-mx7-gSA4Q"
+    }
+  ]
+}

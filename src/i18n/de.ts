@@ -1350,6 +1350,42 @@ export const de: TranslationBundle = {
         ],
       },
     },
+    radar: {
+      tabRadar: "Branchen-Radar",
+      tabNotes: "Engineering-Notizen",
+      eyebrow: "Kuratierte Impulse",
+      headline: "Aktuelle Entwicklungen in physischen Industrien.",
+      subcopy:
+        "Externe Berichte, Standards und Vorträge mit direktem Quelllink – ergänzt um eine ehrliche Einordnung für GigaOps, MaaS, Frontline Mobile, SPEED und Giga AI. Originalquellen sind auf Englisch.",
+      allSectorsLabel: "Alle Branchen",
+      sectorLabels: {
+        Manufacturing: "Fertigung",
+        "Applied AI": "Angewandte KI",
+        "Pharma & Food": "Pharma & Lebensmittel",
+        "Infra & Energy": "Infra & Energie",
+        Telecom: "Telekom",
+        Aerospace: "Raumfahrt",
+        Agriculture: "Landwirtschaft",
+        "Venues & Events": "Stadien & Events",
+      },
+      formatLabels: {
+        all: "Alle Formate",
+        read: "Artikel & Berichte",
+        video: "Vorträge & Video",
+        standard: "Standards & Programme",
+      },
+      whyItMattersLabel: "Warum es zählt",
+      gigaopsAngleLabel: "GigaOps-Bezug",
+      openSourceLabel: "Quelle öffnen",
+      watchInlineLabel: "Vortrag ansehen",
+      hideVideoLabel: "Video schließen",
+      relatedPrefix: "Passend:",
+      emptyLabel: "Für diese Kombination liegen derzeit keine Einträge vor.",
+      disclaimer:
+        "Externe Einträge verlinken direkt auf die Originalquellen. Gigasys veröffentlicht keine Fremdinhalte vollständig, sondern ergänzt kurze operative Einordnungen.",
+      pipelineHint:
+        "Neue Quellvorschläge werden vor der Veröffentlichung von Gigasys Engineering auf operative Relevanz geprüft.",
+    },
   },
   insightsPage: {
     hero: {
