@@ -2,10 +2,10 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/components/LanguageProvider";
-import { CASE_STUDIES } from "@/data/workData";
+import { WORKFLOW_BLUEPRINTS } from "@/data/workData";
 import type { CaseStudyId } from "@/i18n";
 
 const SECTOR_KEYS = [
@@ -23,8 +23,8 @@ export default function WorkPage() {
 
   const filtered =
     selectedSector === "All Sectors"
-      ? CASE_STUDIES
-      : CASE_STUDIES.filter((cs) => cs.sector === selectedSector);
+      ? WORKFLOW_BLUEPRINTS
+      : WORKFLOW_BLUEPRINTS.filter((cs) => cs.sector === selectedSector);
 
   return (
     <div className="giga-surface">
@@ -35,18 +35,17 @@ export default function WorkPage() {
         subtitle={t.workPage.hero.subtitle}
         ctaHref="/contact"
         ctaLabel={t.workPage.hero.ctaLabel}
-        rightStats={t.workPage.hero.stats}
       />
 
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           {/* Interactive Sector Filter Bar */}
           <div className="flex flex-wrap items-center justify-between gap-6 border-b border-[#0B0F15]/12 pb-9">
             <div>
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.workPage.filterEyebrow}
               </div>
-              <h2 className="font-display mt-2 text-3xl font-medium text-[#1C2B33] md:text-4xl">
+              <h2 className="type-section mt-2 text-[#1C2B33]">
                 {t.workPage.filterHeadline}
               </h2>
             </div>
@@ -75,44 +74,39 @@ export default function WorkPage() {
             </div>
           </div>
 
-          <div className="mt-12 space-y-10">
+          <div className="mt-12 space-y-8">
             {filtered.map((cs) => {
-              const loc = t.workPage.caseStudies[cs.id as CaseStudyId] || cs;
+              const loc = t.workPage.workflows[cs.id as CaseStudyId] || cs;
               const sectorLabel = t.workPage.sectorLabels[cs.sector] || cs.sector;
               return (
                 <article
                   key={cs.id}
                   className="group grid grid-cols-1 overflow-hidden rounded-2xl border border-[#0B0F15]/12 bg-white transition duration-500 hover:border-[#0F62FE] lg:grid-cols-12"
                 >
-                  <div className="relative min-h-[280px] overflow-hidden bg-[#101621] lg:col-span-5">
+                  <div className="relative min-h-[260px] overflow-hidden bg-[#101621] lg:col-span-5">
                     <img
                       src={cs.image}
                       alt={loc.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-5 top-5 rounded-full bg-[#05070A]/85 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
-                      {loc.code} · {loc.region}
+                    <span className="absolute left-5 top-5 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                      {loc.code}
                     </span>
                   </div>
 
-                  <div className="flex flex-col justify-between p-7 md:p-10 lg:col-span-7">
+                  <div className="flex flex-col justify-between p-7 md:p-9 lg:col-span-7">
                     <div>
-                      <div className="flex flex-wrap items-center justify-between gap-3">
-                        <span className="text-xs font-medium text-[#0F62FE]">
-                          {sectorLabel} — {loc.clientProfile}
-                        </span>
-                        <span className="text-xs font-medium text-[#525C6B]">
-                          {loc.duration}
-                        </span>
-                      </div>
+                      <span className="type-eyebrow text-[#0F62FE]">
+                        {sectorLabel}
+                      </span>
 
-                      <h3 className="font-display mt-3 text-2xl font-medium leading-snug text-[#1C2B33] md:text-3xl">
+                      <h3 className="type-title mt-2.5 text-[#1C2B33]">
                         {loc.title}
                       </h3>
 
                       <div className="mt-6 grid grid-cols-1 gap-5 border-t border-[#0B0F15]/10 pt-5 md:grid-cols-2">
                         <div>
-                          <div className="text-xs font-semibold text-[#525C6B]">
+                          <div className="type-meta font-semibold text-[#5A6472]">
                             {t.workPage.frictionLabel}
                           </div>
                           <p className="mt-2 text-sm leading-relaxed text-[#434D5B]">
@@ -120,7 +114,7 @@ export default function WorkPage() {
                           </p>
                         </div>
                         <div>
-                          <div className="text-xs font-semibold text-[#525C6B]">
+                          <div className="type-meta font-semibold text-[#5A6472]">
                             {t.workPage.workflowLabel}
                           </div>
                           <p className="mt-2 text-sm leading-relaxed text-[#434D5B]">
@@ -130,15 +124,14 @@ export default function WorkPage() {
                       </div>
                     </div>
 
-                    <div className="mt-7 grid grid-cols-1 gap-4 border-t border-[#0B0F15]/10 pt-6 sm:grid-cols-3">
-                      {loc.outcomes.map((o, idx) => (
-                        <div key={idx}>
-                          <div className="font-display tabular-metrics text-2xl font-semibold text-[#0F62FE]">
-                            {o.value}
-                          </div>
-                          <div className="mt-1 text-xs leading-snug text-[#525C6B]">
-                            {o.label}
-                          </div>
+                    <div className="mt-6 grid grid-cols-1 gap-3 border-t border-[#0B0F15]/10 pt-5 sm:grid-cols-3">
+                      {loc.controls.map((c, idx) => (
+                        <div
+                          key={idx}
+                          className="flex items-start gap-2 text-xs font-medium text-[#1C2B33]"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0F62FE]" />
+                          <span>{c}</span>
                         </div>
                       ))}
                     </div>
@@ -148,12 +141,12 @@ export default function WorkPage() {
             })}
           </div>
 
-          <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0B0F15]/12 bg-white p-8 md:flex-row md:items-center md:p-10">
+          <div className="mt-12 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0B0F15]/12 bg-white p-8 md:flex-row md:items-center md:p-10">
             <div>
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.workPage.bottomEyebrow}
               </div>
-              <h3 className="font-display mt-2 text-2xl font-medium text-[#1C2B33]">
+              <h3 className="type-title mt-2 text-[#1C2B33]">
                 {t.workPage.bottomHeadline}
               </h3>
             </div>

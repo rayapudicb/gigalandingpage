@@ -36,17 +36,16 @@ export default function InsightsPage() {
         subtitle={t.insightsPage.hero.subtitle}
         ctaHref="/products"
         ctaLabel={t.insightsPage.hero.ctaLabel}
-        rightStats={t.insightsPage.hero.stats}
       />
 
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-wrap items-center justify-between gap-6 border-b border-[#0B0F15]/12 pb-9">
             <div>
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.insightsPage.eyebrow}
               </div>
-              <h2 className="font-display mt-2 text-3xl font-medium text-[#1C2B33] md:text-4xl">
+              <h2 className="type-section mt-2 text-[#1C2B33]">
                 {t.insightsPage.headline}
               </h2>
             </div>
@@ -93,29 +92,26 @@ export default function InsightsPage() {
                       alt={loc.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-5 top-5 rounded-full bg-[#05070A]/85 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <span className="absolute left-5 top-5 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {loc.issueCode}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7 md:p-8">
                     <div>
-                      <div className="flex items-center justify-between text-xs font-medium text-[#525C6B]">
-                        <span className="text-[#0F62FE]">{catLabel}</span>
-                        <span>
-                          {loc.publishedDate} · {loc.readTime}
-                        </span>
+                      <div className="type-meta font-medium text-[#0F62FE]">
+                        {catLabel}
                       </div>
 
-                      <h3 className="font-display mt-3 text-2xl font-medium leading-snug text-[#1C2B33]">
+                      <h3 className="type-title mt-2.5 text-[#1C2B33]">
                         {loc.title}
                       </h3>
 
-                      <blockquote className="font-editorial mt-4 border-l-2 border-[#0F62FE] pl-4 text-lg leading-relaxed text-[#2C3542]">
+                      <blockquote className="font-editorial mt-4 border-l-2 border-[#0F62FE] pl-4 text-base leading-relaxed text-[#2C3542]">
                         “{loc.thesisQuote}”
                       </blockquote>
 
-                      <p className="mt-4 text-[15px] leading-relaxed text-[#434D5B]">
+                      <p className="mt-4 text-[15px] leading-[1.55] text-[#434D5B]">
                         {loc.abstract}
                       </p>
 
@@ -136,10 +132,7 @@ export default function InsightsPage() {
                       )}
                     </div>
 
-                    <div className="mt-7 flex items-center justify-between border-t border-[#0B0F15]/10 pt-5">
-                      <span className="text-xs text-[#525C6B]">
-                        {loc.authors}
-                      </span>
+                    <div className="mt-6 flex items-center justify-end border-t border-[#0B0F15]/10 pt-4">
                       <button
                         type="button"
                         onClick={() => setExpandedId(isOpen ? "" : paper.id)}
@@ -161,10 +154,10 @@ export default function InsightsPage() {
 
           <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0B0F15]/12 bg-[#1C2B33] p-8 text-white md:flex-row md:items-center md:p-10">
             <div>
-              <div className="text-sm font-medium text-[#9CC2FF]">
+              <div className="type-eyebrow text-[#9CC2FF]">
                 {t.insightsPage.bottomEyebrow}
               </div>
-              <h3 className="font-display mt-2 text-2xl font-medium">
+              <h3 className="type-title mt-2">
                 {t.insightsPage.bottomHeadline}
               </h3>
             </div>

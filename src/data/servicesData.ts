@@ -6,15 +6,11 @@ export interface ServicePractice {
   heroHeadline: string[];
   heroSubtitle: string;
   overview: string;
-  architecturalApproach: string;
   cardImage: string;
   detailVideo: string;
   detailImage: string;
-  slaHighlight: string;
-  slaLabel: string;
   engagementPhases: {
     phase: string;
-    duration: string;
     summary: string;
   }[];
   capabilities: {
@@ -30,389 +26,305 @@ export const SERVICE_PRACTICES: ServicePractice[] = [
     code: "Giga AI",
     title: "Applied AI & Assisted Intelligence",
     shortTitle: "Applied AI",
-    heroHeadline: ["Bounded intelligence", "grounded on approved records."],
+    heroHeadline: ["Assisted intelligence", "under human control."],
     heroSubtitle:
-      "We deploy streaming voice agents, SOP retrieval assistants, and guided triage directly atop your operational data—with human accountability at every decision step.",
+      "Voice assistants and knowledge retrieval grounded in approved SOPs with explicit approval gates.",
     overview:
-      "Generic enterprise bots invent answers or modify critical state unchecked. Gigasys Technologies embeds bounded AI capabilities that assist technicians, schedulers, and service desks by retrieving verified technical procedures, classifying intake faults, and drafting workflow handoffs under explicit human approval.",
-    architecturalApproach:
-      "Giga AI connects enterprise telephony, operational knowledge bases, and permitted tool actions into sub-500ms voice and chat workflows—featuring real-time supervisor monitoring, live whisper coaching, and instant human escalation without ever allowing unsupervised autonomous system writes.",
+      "Giga AI assists operators and service desks by retrieving verified engineering procedures, classifying incoming fault reports, and preparing draft actions—requiring human authorization before committing critical operational changes.",
     cardImage: "/media/images/services-card-1.jpg",
     detailVideo: "/media/videos/service-detail-ai.mp4",
     detailImage: "/media/images/service-detail-1.jpg",
-    slaHighlight: "< 500 ms",
-    slaLabel: "Natural streaming speech synthesis & retrieval latency for live operational desks",
     engagementPhases: [
       {
-        phase: "Phase 1: Knowledge & Permission Scoping",
-        duration: "Discovery",
-        summary:
-          "Catalog approved SOP manuals, equipment catalogs, and read-only vs. approval-gated action scopes before deployment.",
+        phase: "01 · Knowledge Scoping",
+        summary: "Select approved manuals, equipment catalogs, and strict read vs. approval-gated action permissions.",
       },
       {
-        phase: "Phase 2: Voice & Assisted Tool Wiring",
-        duration: "Configuration",
-        summary:
-          "Configure telephony handoffs, intake fault classification, and supervisor transcript monitoring on isolated tenant data.",
+        phase: "02 · Assistant Wiring",
+        summary: "Connect telephony routing, fault classification, and supervisor transcript monitoring.",
       },
       {
-        phase: "Phase 3: Bounded Production Governance",
-        duration: "Operations",
-        summary:
-          "Continuous hallucination auditing, human escalation SLAs, and immutable logs of every prompt and retrieved source.",
+        phase: "03 · Governed Operation",
+        summary: "Maintain cited source logs, live supervisor escalation, and tenant data isolation.",
       },
     ],
     capabilities: [
       {
-        name: "Sub-500ms Streaming Voice Agents",
-        detail:
-          "Natural conversational telephony checking stock, rescheduling field appointments, and creating fault records.",
+        name: "Streaming Voice Assistants",
+        detail: "Conversational intake checking parts availability, scheduling windows, and opening fault tickets.",
       },
       {
-        name: "Enterprise Knowledge Grounding",
-        detail:
-          "Retrieval anchored strictly in your engineering manuals, asset histories, and standard operating procedures.",
+        name: "Approved SOP Retrieval",
+        detail: "Responses anchored strictly in technical manuals, checklists, and asset repair histories.",
       },
       {
-        name: "Supervisor Whisper & Escalation",
-        detail:
-          "Real-time audio transcripts, live supervisor guidance, and zero-friction transfer to human specialists.",
+        name: "Live Supervisor Escalation",
+        detail: "Real-time call monitoring and clean transfer to human engineering specialists.",
       },
       {
-        name: "Human-Approved Execution Gates",
-        detail:
-          "AI drafts work requests and classifications while authorized personnel approve changes to plant or financial state.",
+        name: "Approval-Gated Actions",
+        detail: "AI drafts work requests and summaries while authorized leads approve execution.",
       },
     ],
     governanceStandards: [
-      "Zero unsupervised AI writes to production asset or ledger records",
-      "Strict tenant data isolation with no training leakage across accounts",
-      "Full source citation and audit history retained on every interaction",
+      "No unsupervised autonomous writes to asset or financial records",
+      "Strict tenant data isolation across environments",
+      "Source citations and interaction history preserved per session",
     ],
   },
   {
     slug: "digital-core-modernization",
     code: "Unified Core",
-    title: "Unified ERP Core & Connector Integration",
-    shortTitle: "Unified Core",
-    heroHeadline: ["Configure the operation.", "Integrate what you keep."],
+    title: "Operations Core & ERP Integration",
+    shortTitle: "Operations Core",
+    heroHeadline: ["Configure operations.", "Integrate trusted ledgers."],
     heroSubtitle:
-      "Unify maintenance, workforce, supply chain, projects, and financial governance while connecting cleanly to corporate ERPs.",
+      "Unify maintenance, workforce, inventory, and site approvals while synchronizing cleanly with existing finance systems.",
     overview:
-      "Expanding to new plants should never multiply fragmented tools. Gigasys Technologies delivers one cohesive operating model configured per site—keeping local asset execution aligned with corporate financial systems.",
-    architecturalApproach:
-      "Through our governed Connector Hub, organizations configure outbound and inbound integrations (web APIs, scheduled file exchanges, webhook streams, and secure local plant agents) with full message journals and replay recovery—eliminating duplicate manual entry.",
+      "Gigasys replaces fragmented plant trackers with a configurable core linked cleanly to corporate accounting and payroll systems through governed API, file, webhook, and on-site integration workflows.",
     cardImage: "/media/images/services-card-2.jpg",
     detailVideo: "/media/videos/service-detail-digital.mp4",
     detailImage: "/media/images/service-detail-2.jpg",
-    slaHighlight: "99.99% SLA",
-    slaLabel: "Unified multi-site operational platform with strict tenant isolation",
     engagementPhases: [
       {
-        phase: "Phase 1: Operational Discovery & System Map",
-        duration: "Discovery",
-        summary:
-          "Map active work orders, roster systems, stores, and financial ledgers—identifying which legacy tools retire versus stay connected.",
+        phase: "01 · Operational Discovery",
+        summary: "Map active workflows, stores, rosters, and accounting boundaries across existing facilities.",
       },
       {
-        phase: "Phase 2: Industry Pack & Connector Setup",
-        duration: "Configuration",
-        summary:
-          "Configure site hierarchy, roles, approval chains, and mapped integration flows with live preview validation.",
+        phase: "02 · Site & Connector Setup",
+        summary: "Configure hierarchies, approval paths, and mapped integration links with preview validation.",
       },
       {
-        phase: "Phase 3: Verified Cutover & Operations",
-        duration: "Go-Live",
-        summary:
-          "Commit real operational records with append-only financial/inventory controls and managed 99.99% uptime continuity.",
+        phase: "03 · Verified Cutover",
+        summary: "Transition live records with append-only audit trails and full message replay support.",
       },
     ],
     capabilities: [
       {
-        name: "Self-Service Governed Connectors",
-        detail:
-          "Managed API, batch file, webhook, and on-premises agent connectivity with encrypted credentials and message replay.",
+        name: "Self-Service Connector Hub",
+        detail: "API, batch file, webhook, and outbound local agent links with failed-message replay.",
       },
       {
-        name: "Configurable Site Rules",
-        detail:
-          "Tailor fields, rules, terminology, and approval routes per site or division on one governed platform.",
+        name: "Site-Level Configuration",
+        detail: "Adapt site rules, fields, and approval chains cleanly without cloning software instances.",
       },
       {
-        name: "Double-Entry Operational Finance",
-        detail:
-          "Direct job-costing, multi-currency journals, accounts receivable aging, spend control, and period close discipline.",
+        name: "Operational Costing & Ledgers",
+        detail: "Align direct labor, spares consumption, vendor invoices, and period controls.",
       },
       {
-        name: "Approval & Exception Routing",
-        detail:
-          "Human-in-the-loop review queues holding quarantined inventory or high-value purchases until sign-off.",
+        name: "Approval & Exception Queues",
+        detail: "Hold quarantined stock or capital purchases cleanly until authorized release.",
       },
     ],
     governanceStandards: [
-      "Write-once credential security and outbound network allowlists",
-      "Immutable financial, stock, and audit ledgers with reversing entries",
-      "99.99% platform uptime target across multi-site deployments",
+      "Scoped integration credentials and outbound allowlists",
+      "Append-only financial and inventory adjustment history",
+      "Unified master records spanning plants and corporate finance",
     ],
   },
   {
     slug: "industrial-robotics-automation",
     code: "Maintenance & Mobile",
-    title: "Asset Maintenance, EAM & Frontline Mobile",
+    title: "Asset Maintenance, EAM & Mobile",
     shortTitle: "Maintenance & Mobile",
-    heroHeadline: ["From floor defect to", "four-eyes verified close-out."],
+    heroHeadline: ["Structured execution from", "fault to sign-off."],
     heroSubtitle:
-      "End-to-end maintenance management, LOTO safety permits, preventive PM schedules, and offline-ready mobile workflows.",
+      "Preventive maintenance, safety permits, spare parts control, and offline mobile workflows on one platform.",
     overview:
-      "Equipment reliability stalls when breakdowns run through informal messaging apps and paper trackers. Gigasys Technologies equips planners and technicians with structured EAM and a single Frontline mobile app where rounds, stores issues, skill checks, and digital sign-offs happen in one thread.",
-    architecturalApproach:
-      "Every corrective work order ties directly to asset lineage, qualified workforce bookings, reserved warehouse spares, meter readings, and documented close-out evidence—queueing safely offline across zero-signal areas until synchronized with server confirmation.",
+      "Every maintenance task links equipment history, worker certifications, LOTO safety checks, spare part reservations, meter baselines, and dual close-out signatures—functioning online or offline on mobile.",
     cardImage: "/media/images/services-card-3.jpg",
     detailVideo: "/media/videos/service-detail-robotics.mp4",
     detailImage: "/media/images/service-detail-3.jpg",
-    slaHighlight: "Offline Ready",
-    slaLabel: "Native mobile execution engineered for online and disconnected plant floors",
     engagementPhases: [
       {
-        phase: "Phase 1: Asset & Spares Taxonomy",
-        duration: "Onboarding",
-        summary:
-          "Bulk import plant equipment trees, meter triggers, preventive templates, and storeroom bill of materials.",
+        phase: "01 · Asset & Spares Taxonomy",
+        summary: "Structure equipment trees, meter triggers, preventive plans, and storeroom parts lists.",
       },
       {
-        phase: "Phase 2: Permit, LOTO & Mobile Rollout",
-        duration: "Activation",
-        summary:
-          "Configure safety isolation checklists, skill-gated assignments, QR fault tags, and tablet offline queues.",
+        phase: "02 · Safety & Mobile Rollout",
+        summary: "Activate permit checks, skill enforcement, QR fault intake, and offline mobile queues.",
       },
       {
-        phase: "Phase 3: Reliability & Cost Optimization",
-        duration: "Continuous",
-        summary:
-          "Track downtime causes, MTTR/MTBF trends, waiting-on-parts delays, and true asset lifecycle maintenance costs.",
+        phase: "03 · Reliability Discipline",
+        summary: "Review breakdown causes, waiting-on-parts delays, and true job lifecycle cost.",
       },
     ],
     capabilities: [
       {
-        name: "Work Orders, PM & Calibration",
-        detail:
-          "Time- and meter-driven schedules with guided checklists, printable job cards, and automatic corrective escalation.",
+        name: "Preventive & Corrective Orders",
+        detail: "Time- and meter-based schedules alongside prioritized repair workflows.",
       },
       {
-        name: "Safety Permits, LOTO & Contractor Gates",
-        detail:
-          "Digital lockout/tagout verification, stop-work hazard logging, shift logbooks, and contractor gate pass controls.",
+        name: "Safety Permits & LOTO",
+        detail: "Digital isolation checklists, contractor gate checks, and shift handover records.",
       },
       {
-        name: "Frontline Mobile & Offline Queue",
-        detail:
-          "Barcode/QR asset lookup, checkpoint rounds, geofenced punch, photo close-out, and resilient local sync.",
+        name: "Offline Frontline Mobile",
+        detail: "Barcode/QR asset lookup, guided rounds, photo capture, and local queue sync.",
       },
       {
-        name: "Integrated MRO Stores & Workforce",
-        detail:
-          "Reserve spares onto active orders, block unqualified task starts, and export pay-ready technician hours.",
+        name: "Spares & Crew Readiness",
+        detail: "Verify worker certifications and reserve warehouse spares before dispatch.",
       },
     ],
     governanceStandards: [
-      "Loginless QR fault intake with duplicate triage protection",
-      "Mandatory skill & certification enforcement before hazardous dispatch",
-      "Four-eyes digital signature close-out prior to asset restart",
+      "QR defect reporting tied cleanly to duplicate check triage",
+      "Expired or missing safety credentials block hazardous start",
+      "Four-eyes close-out signature recorded prior to restart",
     ],
   },
   {
     slug: "cloud-sovereign-infrastructure",
     code: "MaaS Telemetry",
-    title: "Monitoring-as-a-Service (MaaS) & Edge Telemetry",
-    shortTitle: "MaaS & Telemetry",
-    heroHeadline: ["Monitor every asset.", "Separate signal from noise."],
+    title: "Monitoring-as-a-Service (MaaS)",
+    shortTitle: "MaaS Telemetry",
+    heroHeadline: ["Hardware-agnostic telemetry.", "Zero control interference."],
     heroSubtitle:
-      "Hardware-agnostic Monitoring-as-a-Service with resilient edge buffering, correlated incident detection, and Remote Operations Center oversight.",
+      "Remote equipment visibility separating signal outages from true degradation across distributed facilities.",
     overview:
-      "Industrial leaders often need multi-site condition visibility immediately—before committing to a full core ERP migration. Gigasys MaaS delivers standalone monitoring-as-a-service across heterogeneous plant equipment, fleets, and utilities, with an optional bridge directly into maintenance execution.",
-    architecturalApproach:
-      "Read-only edge collectors buffer high-frequency streams locally to prevent data loss during network outages, evaluate state-duration and multi-signal rules deterministically, clearly distinguish stale signals from healthy equipment, and expose delegated multi-site operations views under strict SLA clocks.",
+      "Deploy MaaS standalone or connected directly into maintenance dispatch. Read-only collectors buffer remote outages cleanly, evaluate sustained signal rules, and keep local safety controllers untouched.",
     cardImage: "/media/images/services-card-4.jpg",
     detailVideo: "/media/videos/service-detail-cloud.mp4",
     detailImage: "/media/images/service-detail-4.jpg",
-    slaHighlight: "24/7 ROC",
-    slaLabel: "Remote operations monitoring isolating asset condition from telemetry freshness",
     engagementPhases: [
       {
-        phase: "Phase 1: Signal & Asset Mapping",
-        duration: "Onboarding",
-        summary:
-          "Catalog site hierarchies, physical unit contracts, and read-only equipment connectivity without touching safety PLCs.",
+        phase: "01 · Signal Mapping",
+        summary: "Catalog site equipment and establish read-only telemetry adapters without PLC writes.",
       },
       {
-        phase: "Phase 2: Rule & Incident Calibration",
-        duration: "Commissioning",
-        summary:
-          "Configure deadbands, sustained state durations, alert cooldowns, and correlated multi-signal incident playbooks.",
+        phase: "02 · Rule Calibration",
+        summary: "Configure deadbands, sustained condition logic, and correlated fault triggers.",
       },
       {
-        phase: "Phase 3: Managed MaaS & SLA Operations",
-        duration: "Managed SLA",
-        summary:
-          "Continuous Remote Operations Center triage, gateway health tracking, and automated work order escalation.",
+        phase: "03 · Operational Visibility",
+        summary: "Monitor multi-site status and automate maintenance work orders on confirmed alerts.",
       },
     ],
     capabilities: [
       {
-        name: "Hardware-Agnostic Edge Collection",
-        detail:
-          "Encrypted store-and-forward ingestion with out-of-order replay, deduplication, and zero write intrusion on local controllers.",
+        name: "Read-Only Edge Buffering",
+        detail: "Encrypted local store-and-forward ingestion preserving trace evidence during WAN drops.",
       },
       {
-        name: "State-Duration & Correlated Rules",
-        detail:
-          "Multi-signal rules capturing transient drift, hysteresis, and root-cause grouping while suppressing alarm storms.",
+        name: "Correlated Signal Rules",
+        detail: "Distinguish silent links from machine faults while grouping related alerts.",
       },
       {
-        name: "Portfolio Remote Operations Center",
-        detail:
-          "Cross-site status boards ordered by criticality with explicit customer-provider delegation boundaries.",
+        name: "Multi-Site Operations Views",
+        detail: "Inspect asset health across locations under isolated tenant boundaries.",
       },
       {
-        name: "Standalone or Execution-Linked Modes",
-        detail:
-          "Operate strictly as a clean visibility and SLA portal, or trigger maintenance tickets and spares reservations on verified faults.",
+        name: "Standalone or Linked Dispatch",
+        detail: "Use strictly as a monitoring portal or trigger repair tasks and parts reservations.",
       },
     ],
     governanceStandards: [
-      "Local site control hardware always retains emergency interlock authority",
-      "Strict separation between stale/disconnected streams and healthy equipment states",
-      "Explicit customer authorization governing every cross-tenant ROC session",
+      "Local control hardware retains autonomous emergency stop authority",
+      "Explicit stale-link state prevented from reading as healthy",
+      "Role-scoped visibility across sites and external teams",
     ],
   },
   {
     slug: "supply-chain-digital-twins",
     code: "Supply & MRP",
-    title: "Inventory, Manufacturing MRP & Fulfillment",
+    title: "Inventory, MRP & Fulfillment",
     shortTitle: "Supply & MRP",
-    heroHeadline: ["Reserve what exists.", "Promise what ships."],
+    heroHeadline: ["Reserve real stock.", "Align fulfillment with capacity."],
     heroSubtitle:
-      "Real-time stock balances, multi-level MRP netting, cut-shop scheduling, procurement matching, and end-to-end fulfillment control.",
+      "Unified warehouse tracking, Available-to-Promise reservations, MRP planning, and procurement control.",
     overview:
-      "Broken stock promises halt assembly lines and frustrate customers. Gigasys Technologies unites product masters, warehouse bin transfers, Available-to-Promise (ATP) checks, purchase requisitioning, and discrete manufacturing scheduling so planning, stores, and production work from identical numbers.",
-    architecturalApproach:
-      "From sales intake through cut jobs, machine-capacity checks against maintenance schedules, shipping confirmation, and invoicing, every material movement posts through an immutable ledger eliminating phantom inventory.",
+      "GigaOps links customer ordering directly to warehouse bin counts, cut-shop schedules, machine maintenance availability, three-way purchasing verification, and reverse returns.",
     cardImage: "/media/images/services-card-5.jpg",
     detailVideo: "/media/videos/service-detail-twins.mp4",
     detailImage: "/media/images/service-detail-5.jpg",
-    slaHighlight: "ATP Sync",
-    slaLabel: "Discrete and process manufacturing depth aligned with inventory and maintenance",
     engagementPhases: [
       {
-        phase: "Phase 1: Master Item & Warehouse Setup",
-        duration: "Foundation",
-        summary:
-          "Establish unit-of-measure conversions, storage locators, vendor price lists, and min-max replenishment baselines.",
+        phase: "01 · Item & Bin Foundation",
+        summary: "Configure units of measure, storage locations, and replenishment thresholds.",
       },
       {
-        phase: "Phase 2: BOM, MRP & Purchasing Sync",
-        duration: "Integration",
-        summary:
-          "Connect production bills of material with reservation checks, three-way invoice verification, and landed costing.",
+        phase: "02 · MRP & Purchasing Sync",
+        summary: "Connect bills of material with reservation checks and three-way receipt matching.",
       },
       {
-        phase: "Phase 3: Full Fulfillment & Cycle Control",
-        duration: "Operations",
-        summary:
-          "Operate weighbridge grading, scrap rollup, continuous cycle counts, and reverse RMA returns on one trail.",
+        phase: "03 · Unified Fulfillment",
+        summary: "Track whole-unit orders, cut jobs, cycle counts, and reverse returns together.",
       },
     ],
     capabilities: [
       {
-        name: "Real-Time Stock & ATP Engine",
-        detail:
-          "Prevent over-promising with hard bin reservations separating physical on-hand counts from allocated jobs.",
+        name: "Real-Time ATP & Reservations",
+        detail: "Separate physical bin counts cleanly from job-allocated stock.",
       },
       {
-        name: "Multi-Level Manufacturing & MRP",
-        detail:
-          "Detect component shortages before production release while validating workcenter availability against maintenance calendars.",
+        name: "Production & Cut Scheduling",
+        detail: "Verify material components and machine maintenance status before release.",
       },
       {
-        name: "Source-to-Pay & 3-Way Match",
-        detail:
-          "Requisition approvals, purchase orders, goods receipt verification, landed costs, and supplier discrepancy holds.",
+        name: "Purchasing & 3-Way Match",
+        detail: "Tie requisitions, POs, goods receipts, and vendor billing into one control trail.",
       },
       {
-        name: "Omnichannel Orders & Reverse RMA",
-        detail:
-          "Whole-unit and custom cut-size commerce fulfillment alongside inspected warehouse returns workflows.",
+        name: "Custom Cut & RMA Returns",
+        detail: "Handle cut-to-size fabrication and inspected warehouse returns seamlessly.",
       },
     ],
     governanceStandards: [
-      "Quarantined goods released strictly after formal review sign-off",
-      "Append-only stock ledger corrected strictly via counter-documents",
-      "Unified item costing connecting purchase receipt, WIP scrap, and billing",
+      "Quarantined receipts held until QA release confirmation",
+      "Append-only stock ledger protecting balance integrity",
+      "Unified landed cost and WIP valuation",
     ],
   },
   {
     slug: "cyber-assurance-governance",
     code: "Safety & Governance",
-    title: "Process Safety, Compliance & Audit Assurance",
+    title: "Process Safety & Audit Assurance",
     shortTitle: "Safety & Governance",
-    heroHeadline: ["Evidence by design.", "Safety before scale-up."],
+    heroHeadline: ["Compliance built into", "daily site workflows."],
     heroSubtitle:
-      "SPEED pharma route hazard screening, multi-site geospatial enforcement, role-scoped permissions, and tamper-evident close-out trails.",
+      "SPEED chemical route screening, geospatial zone checks, and tamper-evident digital signatures.",
     overview:
-      "Safety documentation and regulatory readiness fail when assembled weeks after an event. Gigasys Technologies weaves safety gates, chemical hazard screening, geofenced identity validation, and signed checklists directly into everyday operational workflows.",
-    architecturalApproach:
-      "Every inspection, route screening calculation, permission change, and asset handback writes atomically with its timestamp, spatial coordinates, and user authority—delivering audit-ready proof on demand across distributed regulated estates.",
+      "Operational governance works when captured inside normal work rather than reconstructed weeks later. Gigasys integrates hazard screening, geofenced checks, and four-eyes signatures directly into execution.",
     cardImage: "/media/images/services-card-6.jpg",
     detailVideo: "/media/videos/service-detail-cyber.mp4",
     detailImage: "/media/images/service-detail-6.jpg",
-    slaHighlight: "99.99%",
-    slaLabel: "Target platform availability SLA engineered for critical industrial & pharma operations",
     engagementPhases: [
       {
-        phase: "Phase 1: Risk, Scope & Role Modeling",
-        duration: "Governance",
-        summary:
-          "Define organization hierarchy boundaries, spatial zones, mandatory training prerequisites, and segregation-of-duties rules.",
+        phase: "01 · Scope & Role Rules",
+        summary: "Define facility hierarchies, spatial zones, and qualification prerequisites.",
       },
       {
-        phase: "Phase 2: Workflow & SPEED Enforcement",
-        duration: "Activation",
-        summary:
-          "Wire four-eyes approvals, stop-work authority, and desk-stage synthesis hazard checks prior to plant execution.",
+        phase: "02 · Workflow & SPEED Gates",
+        summary: "Activate synthesis hazard screening and four-eyes close-out controls.",
       },
       {
-        phase: "Phase 3: Continuous Audit & Evidence Export",
-        duration: "Ongoing SLA",
-        summary:
-          "Real-time compliance calendars, read-and-understood training sign-offs, and cryptographically signed workspace archives.",
+        phase: "03 · Continuous Readiness",
+        summary: "Maintain signed dossiers, calibration calendars, and exportable audit logs.",
       },
     ],
     capabilities: [
       {
-        name: "SPEED Chemical Route Screening",
-        detail:
-          "Identify exothermic, thermal, and stoichiometric risks at the research desk before manufacturing commitment.",
+        name: "SPEED Route Screening",
+        detail: "Evaluate chemical thermal and energetic risks prior to kilo-lab or pilot transfer.",
       },
       {
-        name: "Geospatial Zones & Geofenced Access",
-        detail:
-          "Validate attendance, crew punch-in, hazardous area qualifications, and inspection locations against site geometry.",
+        name: "Geofenced Access & Attendance",
+        detail: "Validate crew punch-ins and inspection checkpoints against physical zones.",
       },
       {
-        name: "Documents & E-Signature Envelopes",
-        detail:
-          "Keep photos, checklists, contractor permits, and digital acceptance signatures permanently bound to the work record.",
+        name: "Evidence & e-Signatures",
+        detail: "Bind checklists, photos, permits, and dual sign-offs directly to each work record.",
       },
       {
-        name: "Signed Workspace Governance",
-        detail:
-          "Organization-scoped authorization and tamper-evident audit logs spanning every action and escalation.",
+        name: "Organization Audit Logs",
+        detail: "Tenant-isolated permissions and immutable history across every state transition.",
       },
     ],
     governanceStandards: [
-      "Deterministic permission boundaries scoped by organization and physical place",
-      "Tamper-evident audit records linking people, assets, spares, and approvals",
-      "Signed data exportability ensuring full institutional data portability",
+      "Scoped authorization by tenant, facility, and physical zone",
+      "Tamper-evident record linking operator, asset, and parts",
+      "Structured dossier and data exportability",
     ],
   },
 ];

@@ -8,11 +8,11 @@ html[data-theme="dark"] {
   --bg-surface-alt-card: #ffffff;
   --bg-ticker: #080b10;
   --ink-primary: #f5f7fa;
-  --ink-secondary: rgba(245, 247, 250, 0.76);
+  --ink-secondary: rgba(245, 247, 250, 0.78);
   --ink-muted: rgba(245, 247, 250, 0.56);
   --ink-alt-primary: #1c2b33;
   --ink-alt-secondary: #434d5b;
-  --ink-alt-muted: #525c6b;
+  --ink-alt-muted: #5a6472;
   --accent-primary: #0f62fe;
   --accent-bright: #6ea8fe;
   --accent-ice: #c7d8f8;
@@ -30,10 +30,10 @@ html[data-theme="light"] {
   --bg-ticker: #f4f5f7;
   --ink-primary: #1c2b33;
   --ink-secondary: #353e4a;
-  --ink-muted: #525c6b;
+  --ink-muted: #5a6472;
   --ink-alt-primary: #1c2b33;
   --ink-alt-secondary: #434d5b;
-  --ink-alt-muted: #525c6b;
+  --ink-alt-muted: #5a6472;
   --accent-primary: #0f62fe;
   --accent-bright: #0f62fe;
   --accent-ice: #0f62fe;
@@ -48,10 +48,10 @@ html[data-theme="light"] {
     background-color: var(--bg-canvas);
     color: var(--ink-primary);
     font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic", "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 16px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
-    letter-spacing: 0.002em;
     transition: background-color 0.25s ease, color 0.25s ease;
   }
 
@@ -68,25 +68,102 @@ html[data-theme="light"] {
   }
 }
 
-/* Meta Optimistic-inspired proportions: open, natural glyph spacing */
 .font-display {
   font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
-  letter-spacing: -0.01em;
 }
 
 .font-sans-body {
-  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
-  letter-spacing: 0.002em;
+  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic", "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
 .font-editorial {
   font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
-  letter-spacing: -0.004em;
 }
 
-.tabular-metrics {
-  font-variant-numeric: tabular-nums;
-  letter-spacing: -0.01em;
+/* Golden Ratio (φ = 1.618, √φ = 1.272) Apple-inspired Type Scale */
+.type-eyebrow {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.type-meta {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  letter-spacing: 0.005em;
+}
+
+.type-body {
+  font-size: 1.0625rem;
+  line-height: 1.53;
+  letter-spacing: -0.003em;
+}
+
+.type-lead {
+  font-size: clamp(1.125rem, 1.35vw, 1.3125rem);
+  line-height: 1.45;
+  letter-spacing: -0.006em;
+}
+
+.type-title {
+  font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(1.375rem, 1.85vw, 1.75rem);
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+.type-section {
+  font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(2.125rem, 3.6vw, 2.75rem);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.type-hero {
+  font-family: var(--font-display), var(--font-sans), "Hiragino Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: clamp(2.75rem, 5.2vw, 4.5rem);
+  line-height: 1.04;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+/* Unified Golden Container & Section Breathing */
+.giga-container {
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  max-width: 1440px;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .giga-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .giga-container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+.giga-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .giga-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
 }
 
 /* Theme-aware section helpers */
@@ -161,13 +238,13 @@ html.lenis body {
   overflow: clip;
 }
 
-/* Mask container for kinetic headline line reveals — padded so descenders never clip */
+/* Mask container for kinetic headline line reveals */
 .reveal-line-mask {
   overflow: hidden;
   display: block;
   padding-top: 0.04em;
-  padding-bottom: 0.16em;
-  margin-bottom: -0.14em;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.12em;
 }
 
 .reveal-line-inner {
@@ -175,13 +252,13 @@ html.lenis body {
   will-change: transform, opacity;
 }
 
-/* Classic subtle hover motion on documentary imagery */
+/* Subtle editorial motion on imagery */
 .editorial-photo {
-  transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s ease;
+  transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1), filter 0.65s ease;
 }
 
 .group:hover .editorial-photo {
-  transform: scale(1.03);
+  transform: scale(1.025);
 }
 
 /* Clean horizontal strip ticker */

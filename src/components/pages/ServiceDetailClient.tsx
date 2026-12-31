@@ -22,18 +22,18 @@ export function ServiceDetailClient({ slug }: { slug: string }) {
         headline={service.heroHeadline}
         subtitle={service.heroSubtitle}
         ctaHref="/contact"
-        ctaLabel={t.servicesPage.detail.discussCtaTemplate.replace("{name}", service.shortTitle)}
-        rightStats={[
-          { value: service.slaHighlight, label: service.slaLabel },
-        ]}
+        ctaLabel={t.servicesPage.detail.discussCtaTemplate.replace(
+          "{name}",
+          service.shortTitle
+        )}
       />
 
-      {/* Editorial Brief & Dedicated Visual */}
+      {/* Practice Scope & Controls */}
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 text-sm font-medium text-[#525C6B] hover:text-[#1C2B33]"
+            className="inline-flex items-center gap-2 text-sm font-medium text-[#5A6472] hover:text-[#1C2B33]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>{t.servicesPage.detail.backLink}</span>
@@ -41,21 +41,18 @@ export function ServiceDetailClient({ slug }: { slug: string }) {
 
           <div className="mt-10 grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.servicesPage.detail.scopeEyebrow}
               </div>
-              <h2 className="font-display mt-3 text-[clamp(2rem,3.5vw,3.3rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]">
+              <h2 className="type-section mt-3 text-[#1C2B33]">
                 {t.servicesPage.detail.scopeHeadline}
               </h2>
-              <p className="mt-6 text-[17.5px] leading-[1.68] text-[#353E4A]">
+              <p className="type-body mt-5 max-w-[52ch] text-[#353E4A]">
                 {service.overview}
               </p>
-              <p className="mt-5 text-[17px] leading-[1.68] text-[#434D5B]">
-                {service.architecturalApproach}
-              </p>
 
-              <div className="mt-8 space-y-3 border-t border-[#0B0F15]/12 pt-7">
-                <div className="text-xs font-semibold text-[#525C6B]">
+              <div className="mt-8 space-y-3 border-t border-[#0B0F15]/12 pt-6">
+                <div className="type-meta font-semibold text-[#5A6472]">
                   {t.servicesPage.detail.governanceHeading}
                 </div>
                 {service.governanceStandards.map((g, idx) => (
@@ -83,15 +80,15 @@ export function ServiceDetailClient({ slug }: { slug: string }) {
         </div>
       </section>
 
-      {/* Capabilities & Phase Timeline (Theme-Aware) */}
+      {/* Capabilities & Activation Path */}
       <section className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="giga-container giga-section">
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-7">
-              <div className="text-sm font-medium giga-accent">
+              <div className="type-eyebrow giga-accent">
                 {t.servicesPage.detail.capabilitiesEyebrow}
               </div>
-              <h2 className="font-display mt-3 text-3xl font-medium giga-ink md:text-4xl">
+              <h2 className="type-section mt-3 giga-ink">
                 {t.servicesPage.detail.capabilitiesHeadline}
               </h2>
               <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2">
@@ -112,25 +109,20 @@ export function ServiceDetailClient({ slug }: { slug: string }) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="text-sm font-medium giga-accent">
+              <div className="type-eyebrow giga-accent">
                 {t.servicesPage.detail.activationEyebrow}
               </div>
-              <h2 className="font-display mt-3 text-3xl font-medium giga-ink md:text-4xl">
+              <h2 className="type-section mt-3 giga-ink">
                 {t.servicesPage.detail.activationHeadline}
               </h2>
-              <div className="mt-10 space-y-5">
+              <div className="mt-10 space-y-4">
                 {service.engagementPhases.map((ep, idx) => (
                   <div
                     key={idx}
                     className="giga-surface-card rounded-2xl border p-6"
                   >
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-semibold giga-accent">
-                        {ep.phase}
-                      </span>
-                      <span className="text-xs giga-ink-muted">{ep.duration}</span>
-                    </div>
-                    <p className="mt-3 text-[15px] leading-relaxed giga-ink-secondary">
+                    <span className="type-eyebrow giga-accent">{ep.phase}</span>
+                    <p className="mt-2.5 text-sm leading-relaxed giga-ink-secondary">
                       {ep.summary}
                     </p>
                   </div>
@@ -142,7 +134,10 @@ export function ServiceDetailClient({ slug }: { slug: string }) {
                 className="group mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#0F62FE] px-7 py-4 text-[15px] font-medium text-white transition hover:bg-[#1C2B33]"
               >
                 <span>
-                  {t.servicesPage.detail.scheduleCtaTemplate.replace("{name}", service.shortTitle)}
+                  {t.servicesPage.detail.scheduleCtaTemplate.replace(
+                    "{name}",
+                    service.shortTitle
+                  )}
                 </span>
                 <ArrowUpRight className="h-4 w-4" />
               </Link>

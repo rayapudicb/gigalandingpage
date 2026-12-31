@@ -119,17 +119,17 @@ export function Navbar() {
           : "border-b border-transparent bg-gradient-to-b from-[#05070A]/75 to-transparent text-white"
       }`}
     >
-      <div className="mx-auto flex h-[76px] w-full max-w-[1920px] items-center justify-between px-4 sm:px-6 lg:px-10">
+      <div className="giga-container flex h-[76px] items-center justify-between">
         {/* Official Gigasys Technologies Logo */}
         <Link
           href="/"
           className="group flex shrink-0 items-center gap-3 focus:outline-none"
         >
-          <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-white p-0.5 shadow-sm transition-transform duration-300 group-hover:scale-105">
-            <GigasysLogo size={28} />
+          <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center transition-transform duration-300 group-hover:scale-105">
+            <GigasysLogo size={36} />
           </span>
           <span
-            className={`font-display whitespace-nowrap text-[18px] font-semibold tracking-[-0.01em] ${
+            className={`font-display whitespace-nowrap text-[17px] font-semibold tracking-[-0.015em] ${
               lightHeader ? "text-[#1C2B33]" : "text-white"
             }`}
           >
@@ -394,22 +394,22 @@ export function Navbar() {
               : "border-white/10 bg-[#070A10]/96 text-white"
           }`}
         >
-          <div className="mx-auto w-full max-w-[1920px] px-4 py-10 sm:px-6 lg:px-10">
+          <div className="giga-container py-10">
             {activeMega === "products" ? (
-              <div className="grid grid-cols-12 gap-8">
+              <div className="grid grid-cols-12 gap-10">
                 <div
-                  className={`col-span-4 border-r pr-8 ${
+                  className={`col-span-5 border-r pr-8 ${
                     isLight ? "border-[#0B0F15]/10" : "border-white/10"
                   }`}
                 >
-                  <div className="text-sm font-medium text-[#0F62FE]">
+                  <div className="type-eyebrow text-[#0F62FE]">
                     {t.nav.mega.productsEyebrow}
                   </div>
-                  <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
+                  <h3 className="type-title mt-3">
                     {t.nav.mega.productsHeadline}
                   </h3>
                   <p
-                    className={`mt-4 text-sm leading-relaxed ${
+                    className={`type-meta mt-3 max-w-[40ch] ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
@@ -423,28 +423,28 @@ export function Navbar() {
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
-                <div className="col-span-8 grid grid-cols-2 gap-4">
+                <div className="col-span-7 grid grid-cols-2 gap-3.5">
                   {t.nav.mega.productItems.map((item, idx) => (
                     <Link
                       key={idx}
                       href={PRODUCT_HREFS[idx] || "/products"}
-                      className={`group rounded-xl border p-5 transition ${
+                      className={`group rounded-xl border p-4 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
                           : "border-white/10 bg-white/[0.03] hover:border-white/30 hover:bg-white/[0.06]"
                       }`}
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-semibold text-[#0F62FE]">
+                        <span className="text-xs font-medium text-[#0F62FE]">
                           {item.tag}
                         </span>
                         <ArrowUpRight className="h-4 w-4 opacity-45 transition group-hover:opacity-100" />
                       </div>
-                      <div className="font-display mt-2 text-lg font-medium">
+                      <div className="font-display mt-1.5 text-[16px] font-medium">
                         {item.title}
                       </div>
                       <p
-                        className={`mt-1.5 text-xs leading-relaxed ${
+                        className={`mt-1 text-xs leading-relaxed ${
                           isLight ? "text-[#525C6B]" : "text-white/65"
                         }`}
                       >
@@ -455,20 +455,20 @@ export function Navbar() {
                 </div>
               </div>
             ) : activeMega === "services" ? (
-              <div className="grid grid-cols-12 gap-8">
+              <div className="grid grid-cols-12 gap-10">
                 <div
-                  className={`col-span-4 border-r pr-8 ${
+                  className={`col-span-5 border-r pr-8 ${
                     isLight ? "border-[#0B0F15]/10" : "border-white/10"
                   }`}
                 >
-                  <div className="text-sm font-medium text-[#0F62FE]">
+                  <div className="type-eyebrow text-[#0F62FE]">
                     {t.nav.mega.servicesEyebrow}
                   </div>
-                  <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
+                  <h3 className="type-title mt-3">
                     {t.nav.mega.servicesHeadline}
                   </h3>
                   <p
-                    className={`mt-4 text-sm leading-relaxed ${
+                    className={`type-meta mt-3 max-w-[40ch] ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
@@ -482,28 +482,28 @@ export function Navbar() {
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
-                <div className="col-span-8 grid grid-cols-2 gap-4">
+                <div className="col-span-7 grid grid-cols-2 gap-3.5">
                   {t.nav.mega.serviceItems.map((item, idx) => (
                     <Link
                       key={idx}
                       href={SERVICE_HREFS[idx] || "/services"}
-                      className={`group rounded-xl border p-5 transition ${
+                      className={`group rounded-xl border p-4 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
                           : "border-white/10 bg-white/[0.03] hover:border-white/30 hover:bg-white/[0.06]"
                       }`}
                     >
                       <div className="flex items-center justify-between">
-                        <span className="text-xs font-semibold text-[#0F62FE]">
+                        <span className="text-xs font-medium text-[#0F62FE]">
                           {item.tag}
                         </span>
                         <ArrowUpRight className="h-4 w-4 opacity-45 transition group-hover:opacity-100" />
                       </div>
-                      <div className="font-display mt-2 text-lg font-medium">
+                      <div className="font-display mt-1.5 text-[16px] font-medium">
                         {item.title}
                       </div>
                       <p
-                        className={`mt-1.5 text-xs leading-relaxed ${
+                        className={`mt-1 text-xs leading-relaxed ${
                           isLight ? "text-[#525C6B]" : "text-white/65"
                         }`}
                       >
@@ -514,20 +514,20 @@ export function Navbar() {
                 </div>
               </div>
             ) : (
-              <div className="grid grid-cols-12 gap-8">
+              <div className="grid grid-cols-12 gap-10">
                 <div
-                  className={`col-span-4 border-r pr-8 ${
+                  className={`col-span-5 border-r pr-8 ${
                     isLight ? "border-[#0B0F15]/10" : "border-white/10"
                   }`}
                 >
-                  <div className="text-sm font-medium text-[#0F62FE]">
+                  <div className="type-eyebrow text-[#0F62FE]">
                     {t.nav.mega.industriesEyebrow}
                   </div>
-                  <h3 className="font-display mt-3 text-3xl font-medium leading-tight">
+                  <h3 className="type-title mt-3">
                     {t.nav.mega.industriesHeadline}
                   </h3>
                   <p
-                    className={`mt-4 text-sm leading-relaxed ${
+                    className={`type-meta mt-3 max-w-[40ch] ${
                       isLight ? "text-[#434D5B]" : "text-white/70"
                     }`}
                   >
@@ -541,12 +541,12 @@ export function Navbar() {
                     <ArrowUpRight className="h-4 w-4" />
                   </Link>
                 </div>
-                <div className="col-span-8 grid grid-cols-3 gap-4">
+                <div className="col-span-7 grid grid-cols-2 gap-3.5">
                   {t.nav.mega.industryItems.map((item, idx) => (
                     <Link
                       key={idx}
                       href={INDUSTRY_HREFS[idx] || "/industries"}
-                      className={`group flex flex-col justify-between rounded-xl border p-5 transition ${
+                      className={`group flex flex-col justify-between rounded-xl border p-4 transition ${
                         isLight
                           ? "border-[#0B0F15]/10 bg-[#F4F5F7] hover:border-[#0F62FE] hover:bg-white"
                           : "border-white/10 bg-white/[0.03] hover:border-white/30 hover:bg-white/[0.06]"
@@ -562,7 +562,7 @@ export function Navbar() {
                         </span>
                         <ArrowUpRight className="h-4 w-4 opacity-45 transition group-hover:opacity-100" />
                       </div>
-                      <div className="font-display mt-6 text-lg font-medium leading-snug">
+                      <div className="font-display mt-3 text-[16px] font-medium leading-snug">
                         {item.title}
                       </div>
                     </Link>

@@ -2,16 +2,15 @@ import type { TranslationBundle } from "./types";
 
 export const de: TranslationBundle = {
   meta: {
-    siteTitle:
-      "Gigasys Technologies — GigaOps-Plattform, MaaS, Frontline Mobile & Enterprise Consulting",
+    siteTitle: "Gigasys Technologies — GigaOps Plattform, MaaS & Unternehmensbetrieb",
     pageTitles: {
-      "/": "Gigasys Technologies — GigaOps-Plattform, MaaS, Frontline Mobile & Enterprise Consulting",
+      "/": "Gigasys Technologies — GigaOps Plattform, MaaS & Unternehmensbetrieb",
       "/products": "Produkte & MaaS-Plattform | Gigasys Technologies",
-      "/services": "Enterprise Services & Beratung | Gigasys Technologies",
-      "/industries": "Branchenlösungen | Gigasys Technologies",
-      "/work": "Lösungsarchitekturen & Blaupausen | Gigasys Technologies",
-      "/blog": "Blog & Perspektiven | Gigasys Technologies",
-      "/insights": "Fähigkeiten & Architektur-Briefings | Gigasys Technologies",
+      "/services": "Leistungen & Integration | Gigasys Technologies",
+      "/industries": "Branchen | Gigasys Technologies",
+      "/work": "Prozessabläufe | Gigasys Technologies",
+      "/blog": "Notizen & Perspektiven | Gigasys Technologies",
+      "/insights": "Architektur-Notizen | Gigasys Technologies",
       "/careers": "Karriere | Gigasys Technologies",
       "/about": "Über uns | Gigasys Technologies",
       "/contact": "Kontakt | Gigasys Technologies",
@@ -21,16 +20,16 @@ export const de: TranslationBundle = {
     brandName: "Gigasys Technologies",
     links: {
       products: "Produkte",
-      services: "Services",
+      services: "Leistungen",
       industries: "Branchen",
-      solutions: "Lösungen",
+      solutions: "Abläufe",
       blog: "Blog",
       careers: "Karriere",
-      about: "Über uns",
+      about: "Unternehmen",
       contact: "Kontakt",
     },
     mobileProductsLabel: "Produkte & MaaS",
-    contactUsCta: "Kontakt aufnehmen",
+    contactUsCta: "Kontakt",
     theme: {
       light: "Hell",
       dark: "Dunkel",
@@ -39,153 +38,124 @@ export const de: TranslationBundle = {
       switchToLight: "Zum hellen Modus wechseln",
       switchToDark: "Zum dunklen Modus wechseln",
     },
-    languageAria: "Sprache auswählen",
+    languageAria: "Sprache wählen",
     menuAria: "Navigationsmenü umschalten",
     mega: {
-      productsEyebrow: "Betriebsplattform & MaaS",
-      productsHeadline:
-        "Durchgängige Zuverlässigkeit über Werke, Anlagen und Teams hinweg.",
+      productsEyebrow: "Plattform & Module",
+      productsHeadline: "Ein Betriebssystem für industrielle Abläufe.",
       productsSummary:
-        "Integrierte Betriebssoftware kombiniert mit kontinuierlichem MaaS-Monitoring, offline-fähiger mobiler Ausführung und Prozesssicherheit.",
-      productsCta: "Alle Produkte entdecken",
+        "Instandhaltung, Telemetrie, Offline-Mobileinsatz und Prozesssicherheit in einem System.",
+      productsCta: "Produkte ansehen",
       productItems: [
         {
           title: "GigaOps Betriebsplattform",
           tag: "Kernplattform",
-          summary:
-            "Vereinheitlichte Instandhaltung, Schichtplanung, Lagerhaltung, Fertigung und operatives Finanzwesen.",
+          summary: "Anlageninstandhaltung, Einsatzplanung, Lager, Fertigung und Compliance.",
         },
         {
-          title: "MaaS Remote-Monitoring",
-          tag: "Flaggschiff-Lösung",
-          summary:
-            "Kontinuierliche Anlagentelemetrie, automatische Störungskorrelation und 24/7-Einsatzsteuerung.",
+          title: "MaaS Fernüberwachung",
+          tag: "Telemetrie",
+          summary: "Lese-Telemetrie, die Netzunterbrechungen von Anlagenschäden trennt.",
         },
         {
-          title: "Frontline Mobile Ausführung",
+          title: "Frontline Mobile App",
           tag: "Feld-App",
-          summary:
-            "Offline-robuste Inspektionsrundgänge, Arbeitsaufträge, Barcode-Lagerentnahme und Vier-Augen-Abnahme.",
+          summary: "Online- und Offline-Rundgänge, Materialausgabe und E-Signaturen.",
         },
         {
           title: "SPEED Prozesssicherheit",
           tag: "Life Sciences",
-          summary:
-            "Frühzeitiges Screening chemischer Syntheserouten auf thermische und energetische Risiken vor dem Scale-up.",
+          summary: "Frühzeitige Gefährdungs- und Thermikprüfung chemischer Synthesewege.",
         },
         {
-          title: "Giga AI & Sprachagenten",
+          title: "Giga AI & Sprachassistenz",
           tag: "Assistierte KI",
-          summary:
-            "SOP-fundierte Sprachassistenz unter 500 ms mit Live-Aufsicht und menschlichen Freigabeschranken.",
+          summary: "SOP-gestützte Verfahrenssuche mit menschlicher Freigabe.",
         },
         {
-          title: "GigaCommerce & CRM-Suite",
-          tag: "Digitale Produkte",
-          summary:
-            "Katalogpreisgestaltung, Auftragsabwicklung, Umsatzsteuerung und revisionssichere Kundenkommunikation.",
+          title: "GigaCommerce, CRM & TextFly",
+          tag: "Digital-Suite",
+          summary: "B2B-Bestellungen, Kontenführung und nachvollziehbare Kommunikation.",
         },
       ],
-      servicesEyebrow: "Wertschöpfung & MaaS-Betrieb",
-      servicesHeadline:
-        "Schneller konfigurieren. Kontinuierlich überwachen. Messbare Verfügbarkeit liefern.",
+      servicesEyebrow: "Implementierung & MaaS",
+      servicesHeadline: "Klar konfigurieren. Bestehendes sauber anbinden.",
       servicesSummary:
-        "Von der Standorterfassung über Multi-Site-Konfiguration und gemanagtes Remote-Monitoring bis zur nahtlosen ERP-Integration.",
-      servicesCta: "Alle Services ansehen",
+        "Prozessanalyse, Standortkonfiguration, Edge-Telemetrie und ERP-Synchronisation.",
+      servicesCta: "Leistungen ansehen",
       serviceItems: [
         {
-          title: "MaaS & Remote-Betrieb",
-          tag: "MaaS-Fähigkeit",
-          summary:
-            "Eigenständige Fernüberwachung oder direkte Einbindung in Instandhaltung und Einsatzplanung.",
+          title: "Monitoring-as-a-Service (MaaS)",
+          tag: "Telemetrie",
+          summary: "Eigenständige Überwachung oder direkte Verknüpfung mit Arbeitsaufträgen.",
         },
         {
-          title: "Giga AI & Assistierte Intelligenz",
-          tag: "Enterprise AI",
-          summary:
-            "Private Wissensabfrage und Echtzeit-Sprachtriage unter 500 ms, strikt verankert in geprüften SOPs.",
+          title: "Angewandte KI & Assistenz",
+          tag: "Giga AI",
+          summary: "Dokumentgestützte Auskunft und Gesprächsführung unter Aufsicht.",
         },
         {
-          title: "Enterprise Core & Integration",
-          tag: "Einheitlicher Kern",
-          summary:
-            "Konfigurierbare Branchenpakete mit sauberer Synchronisation zu führenden Konzernsystemen.",
+          title: "Betriebskern & ERP-Anbindung",
+          tag: "Einheitskern",
+          summary: "Standortabläufe sauber mit bestehenden Finanzsystemen abgleichen.",
         },
         {
-          title: "Instandhaltung & Frontline Mobile",
-          tag: "Werk & Feld",
-          summary:
-            "Präventive Pläne, Sicherheitsfreigaben, LOTO-Kontrollen, QR-Störungsmeldung und mobile Workflows.",
+          title: "Anlageninstandhaltung & App",
+          tag: "EAM & Mobil",
+          summary: "Zählerbasierte Wartung, LOTO-Freigaben, QR-Meldung und Offline-Erfassung.",
         },
         {
-          title: "Lagerbestand, MRP & Auftragsabwicklung",
+          title: "Lager, MRP & Auslieferung",
           tag: "Supply Chain",
-          summary:
-            "Echtzeit-ATP-Reservierungen, Umlagerungen, Produktionsplanung und verifizierte Auslieferung.",
+          summary: "Bestandsreservierungen, Zuschnittplanung und Einkaufskontrolle.",
         },
         {
-          title: "Sicherheit, Compliance & Nachweis",
+          title: "Prozesssicherheit & Nachweise",
           tag: "Governance",
-          summary:
-            "SPEED-Chemiesicherheitsprüfungen, Geofencing-Kontrollen, E-Signaturen und fälschungssichere Audit-Logs.",
+          summary: "SPEED-Sicherheitsprüfung, Geofencing und Vier-Augen-Abnahme.",
         },
       ],
       industriesEyebrow: "Branchenlösungen",
-      industriesHeadline:
-        "Gezielt konfiguriert für industrielle Standorte und kritische Sektoren.",
+      industriesHeadline: "Konfiguriert für Werke, Felder, Depots und Labore.",
       industriesSummary:
-        "Fertigung, Agrarwirtschaft, Versorgungswirtschaft, Logistik, Einzelhandel und Life Sciences auf einem einheitlichen Enterprise-Kern.",
+        "Branchenpakete passen Begriffe, Genehmigungen und Regeln sauber je Standort an.",
       industriesCta: "Alle Branchen ansehen",
       industryItems: [
-        { title: "Diskrete & Prozessfertigung", tag: "Flaggschiff-Paket" },
-        { title: "Präzisionslandwirtschaft & Agri-Tech", tag: "Verteilte Flächen" },
-        { title: "E-Commerce & Filialhandel", tag: "Filial- & Lagerbetrieb" },
-        { title: "Transport, Flotte & Kühlkette", tag: "Flotte & Depots" },
-        { title: "Energie & Verteilte Versorger", tag: "Netz & MaaS" },
-        { title: "Pharma & Life Sciences", tag: "SPEED & Qualität" },
+        { title: "Diskrete & Prozessfertigung", tag: "Fertigung" },
+        { title: "Präzisionslandwirtschaft", tag: "Landwirtschaft" },
+        { title: "E-Commerce & Mehrstandort-Handel", tag: "Handel & Lager" },
+        { title: "Transport, Flotte & Kühlkette", tag: "Logistik" },
+        { title: "Energie, Netze & Versorger", tag: "Energie" },
+        { title: "Pharma, Chemie & Gesundheit", tag: "Life Sciences" },
       ],
     },
   },
   ticker: [
-    "Monitoring-as-a-Service (MaaS) · Kontinuierliche Anlagentransparenz & SLA-Einsatzsteuerung",
-    "GigaOps Betriebsplattform · Instandhaltung, Personal, Bestand & MRP",
-    "Frontline Mobile App · Belastbare Online- & Offline-Ausführung im Feld",
-    "SPEED Prozesssicherheit · Frühes Route-Hazard-Screening für Life Sciences",
-    "Giga AI · SOP-verankerte Sprachassistenz & Störungstriage unter 500 ms",
-    "Enterprise Integration · Synchronisierte Multi-Site-Governance · 99,99 % SLA",
+    "GigaOps Betriebsplattform · Instandhaltung, Personal, Lager & Fertigung",
+    "Monitoring-as-a-Service (MaaS) · Edge-Telemetrie & Störungsanalyse",
+    "Frontline Mobile · Online- & Offline-Ausführung vor Ort",
+    "SPEED Prozesssicherheit · Frühe Prüfung chemischer Synthesewege",
+    "Giga AI · Regelgebundene Betriebsassistenz unter menschlicher Kontrolle",
+    "Unternehmensintegration · Synchronisierte Standort-Governance",
   ],
-  clients: {
-    ariaLabel: "Globale Industriestandards in den USA, Japan und China",
-    eyebrow: "Globale Industriepraxis · USA · Japan · China",
-    headline: "Gebaut für internationale Industrie- und Konzernstandards.",
-    subcopy:
-      "Zuverlässige Architekturen für hochverfügbare Produktion, Energienetze und werksübergreifende Industriekorridore.",
-    regions: {
-      "United States": "Vereinigte Staaten",
-      Japan: "Japan",
-      China: "China",
-    },
-  },
   footer: {
     eyebrow: "Gigasys Technologies",
-    headline:
-      "Operative Transparenz, MaaS-Telemetrie und vernetzte Enterprise-Bereitstellung.",
+    headline: "Einheitliche Software für industrielle Abläufe.",
     description:
-      "Skalierbares Anlagenmonitoring, mobile Ausführung, Prozesssicherheit und einheitliche Betriebssoftware für globale Standorte.",
-    cta: "Executive Briefing vereinbaren",
+      "Verbinden Sie Instandhaltung, Edge-Telemetrie, mobile Einsatzkräfte, Prozesssicherheit und Materialwirtschaft über Standorte hinweg.",
+    cta: "Vorstellung anfragen",
     brandName: "Gigasys Technologies",
-    usEntity: "Vereinigte Staaten — Gigasys Technologies Inc",
+    usEntity: "USA — Gigasys Technologies Inc",
     usAddress: "8 The Green, Suite B, Dover, DE 19901, USA",
     inEntity: "Indien — Gigasys Technologies Pvt Ltd",
     inAddress:
       "103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
-    followUs: "Folgen Sie uns",
     columns: [
       {
         heading: "Plattform & Produkte",
         links: [
           "GigaOps Betriebsplattform",
-          "MaaS Remote-Monitoring",
+          "MaaS Fernüberwachung",
           "Frontline Mobile App",
           "SPEED Prozesssicherheit",
           "Giga AI & Digital-Suite",
@@ -195,2102 +165,1503 @@ export const de: TranslationBundle = {
         heading: "Fähigkeiten & Branchen",
         links: [
           "Monitoring-as-a-Service (MaaS)",
-          "Enterprise Core & Konnektoren",
-          "Instandhaltung & Mobilbetrieb",
-          "Smarte Fertigung",
-          "Life Sciences & Pharma",
+          "Betriebskern & Konnektoren",
+          "Anlagenwartung & Mobil",
+          "Industrielle Fertigung",
+          "Pharma & Life Sciences",
         ],
       },
       {
         heading: "Unternehmen",
-        links: ["Über Gigasys", "Lösungen", "Blog", "Karriere", "Kontakt"],
+        links: ["Über uns", "Abläufe", "Blog", "Karriere", "Kontakt"],
       },
     ],
     copyright:
       "Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. Alle Rechte vorbehalten.",
-    slaBadge: "99,99 % Verfügbarkeits-SLA",
-    securityBadge: "Enterprise Security & Governance",
+    securityBadge: "Unternehmenssicherheit & Governance",
   },
   heroControls: {
-    pauseHero: "Hero-Video pausieren",
-    playHero: "Hero-Video abspielen",
-    pauseAmbient: "Hintergrundvideo pausieren",
+    pauseHero: "Video anhalten",
+    playHero: "Video abspielen",
+    pauseAmbient: "Hintergrundvideo anhalten",
     playAmbient: "Hintergrundvideo abspielen",
-    selectMandate: "Thema auswählen",
+    selectMandate: "Ansicht wählen",
   },
   home: {
-    topStrip:
-      "GigaOps-Plattform · MaaS-Monitoring · Frontline Mobile · Enterprise Integration",
-    heroCtaPrimary: "GigaOps & Produkte entdecken",
-    heroCtaSecondary: "Beratung & MaaS ansehen",
+    topStrip: "GigaOps · MaaS · Frontline Mobile · SPEED Sicherheit",
+    heroCtaPrimary: "GigaOps entdecken",
+    heroCtaSecondary: "Fähigkeiten ansehen",
     chapterNav: {
-      maas: "MaaS-Monitoring",
+      maas: "MaaS Überwachung",
       core: "Betriebskern",
       mobile: "Wartung & Mobil",
-      industries: "Branchenlösungen",
-      safetyAi: "SPEED & Giga AI",
+      industries: "Branchen",
+      safetyAi: "SPEED & KI",
       scrollToExplore: "Zum Entdecken scrollen",
     },
     mandate: {
-      eyebrow: "Unser Betriebsleitbild",
+      eyebrow: "Leitprinzip",
       quote:
-        "„Einmal sauber konfigurieren. Zwingen Sie kein Werk, kein Team und kein Depot, für eine gemeinsame Aufgabe vier getrennte Tools zu nutzen.“",
+        "„Ein gemeinsames Betriebsregister über Anlagen, Teams, Bestände und Finanzen hinweg – sauber je Standort konfiguriert.“",
       attribution: "— Gigasys Technologies · Dover & Hyderabad",
       headlineLines: [
-        "Echtzeit-Monitoring und",
-        "operative Disziplin für",
-        "essenzielle Unternehmen.",
+        "Betriebssoftware für",
+        "Werke, Außendienst",
+        "und Labore.",
       ],
-      body: "Gigasys Technologies liefert Monitoring-as-a-Service (MaaS), die Betriebsplattform GigaOps, offline-fähige mobile Ausführung sowie SPEED-Prozesssicherheit in den USA und Indien – sauber verbunden mit bestehenden Kernsystemen bei voller operativer Transparenz.",
-      stats: [
-        { value: "MaaS 24/7", label: "Zustandsüberwachung aus der Ferne" },
-        { value: "99,99 %", label: "Plattform-Verfügbarkeits-SLA" },
-        { value: "Offline-bereit", label: "Feldmobilität & E-Abnahme" },
-        { value: "USA · Indien", label: "Lieferzentren Dover & Hyderabad" },
-      ],
+      body: "GigaOps vereint Anlageninstandhaltung, MaaS-Fernüberwachung, offlinefähige mobile Abläufe, Materialreservierung und Prozesssicherheit – und hält bestehende Finanzsysteme synchron.",
     },
     stickySectionSubtitle:
-      "Messbarer operativer Mehrwert durch MaaS-Fernüberwachung, Anlagenzuverlässigkeit, mobile Workflows und Systemintegration.",
-    stickyInspectCta: "Fähigkeit prüfen",
+      "Jede Funktion arbeitet auf demselben Datenkern mit klaren Berechtigungen, Prüfprotokollen und Standortregeln.",
+    stickyInspectCta: "Details ansehen",
     heroPhrases: [
       {
-        eyebrow: "Monitoring-as-a-Service (MaaS)",
-        headline: ["Lückenlose Telemetrie.", "Verlässliche Reaktion vor Ort."],
-        descriptor:
-          "Hardware-agnostische Anlagenüberwachung eigenständig einsetzen oder direkt mit Wartungsdisposition, Ersatzteilverfügbarkeit und SLA-Eskalation verknüpfen.",
-      },
-      {
         eyebrow: "GigaOps Betriebsplattform",
-        headline: ["Ein einheitlicher Datensatz", "für Werke und Flotten."],
+        headline: ["Ein Betriebssystem für", "physische Industrie."],
         descriptor:
-          "Gigasys Technologies vereint Instandhaltung, Schichtplanung, Bestandsführung, Fertigung, Prozesssicherheit und Finanzen auf einer konfigurierbaren Plattform.",
+          "Instandhaltung, Qualifikation, Materialbestand, Sicherheit und Abläufe auf einem Kern.",
       },
       {
-        eyebrow: "Frontline Mobile & Angewandte KI",
-        headline: ["Gebaut für die Teams", "direkt an der Anlage."],
+        eyebrow: "Monitoring-as-a-Service (MaaS)",
+        headline: ["Kontinuierliche Signale.", "Gezielte Einsätze."],
         descriptor:
-          "Online- und Offline-Ausführung, SOP-gestützte KI-Assistenz und digitale Vier-Augen-Abnahme sorgen für revisionssichere Verantwortlichkeit.",
+          "Hardware-unabhängige Edge-Erfassung, die Verbindungsabbrüche von echten Defekten trennt.",
+      },
+      {
+        eyebrow: "Frontline Mobile & Sicherheit",
+        headline: ["Entwickelt für Teams", "direkt an der Anlage."],
+        descriptor:
+          "Online- und Offline-Ausführung mit Freigabeschranken, Chemiesicherheit und digitaler Abnahme.",
       },
     ],
     videoChapters: [
       {
-        chapterCode: "MaaS-Monitoring",
-        domainLabel: "Monitoring-as-a-Service (MaaS)",
-        headline: ["Laufende Telemetrie.", "Präzise Ursachenanalyse."],
+        chapterCode: "MaaS Überwachung",
+        domainLabel: "Entfernte Anlagentelemetrie",
+        headline: ["Zustände klar erkennen.", "Nur bei echten Fehlern handeln."],
         summary:
-          "Überwachen Sie Anlagenzustand, Versorgungstechnik und Kühlketten ohne Eingriff in lokale Sicherheitssteuerungen. Korrelierte Anomalien fließen direkt in Techniker-Warteschlangen.",
-        metrics: [
-          {
-            value: "Store & Forward",
-            label: "Ausfallsichere Zwischenspeicherung bei Netzunterbrechung",
-          },
-          {
-            value: "24/7 ROC",
-            label: "Unterscheidet präzise zwischen Anlagenschaden und Verbindungsabbruch",
-          },
+          "Lesende Signalaufnahme über Standorte hinweg, während lokale Sicherheitssteuerungen vollständig autonom bleiben.",
+        capabilities: [
+          "Lokale Pufferung am Edge bewahrt Messwerte über WAN-Ausfälle hinweg",
+          "Mehrfachregeln leiten bestätigte Abweichungen direkt in Arbeitsaufträge",
         ],
-        ctaLabel: "MaaS-Funktionen entdecken",
+        ctaLabel: "MaaS erkunden",
       },
       {
         chapterCode: "Betriebskern",
-        domainLabel: "GigaOps-Plattform & Enterprise Integration",
-        headline: ["Ausführung vereinheitlichen.", "Hauptbücher synchron halten."],
+        domainLabel: "GigaOps Plattform",
+        headline: ["Werksausführung bündeln.", "Buchhaltung synchron halten."],
         summary:
-          "Bieten Sie verteilten Werken und Depots eine gemeinsame Plattform für Instandhaltung, Lager und Einsatzplanung – sauber angebunden an bestehende ERP-Systeme.",
-        metrics: [
-          {
-            value: "Ein Datensatz",
-            label: "Anlagen, Personal, Teile und Kosten pro Auftrag verknüpft",
-          },
-          {
-            value: "99,99 % SLA",
-            label: "Hochverfügbare Enterprise-Cloud mit strikter Mandantentrennung",
-          },
+          "Aufträge, Ersatzteile, Schichten und Fertigung in einer Umgebung – sauber an bestehende ERPs angebunden.",
+        capabilities: [
+          "Ein gemeinsames Betriebsregister für Technik, Lager und Finanzen",
+          "Standorthierarchien per Konfiguration statt paralleler Inselsysteme",
         ],
-        ctaLabel: "Enterprise Core ansehen",
+        ctaLabel: "Betriebskern erkunden",
       },
       {
-        chapterCode: "Feldausführung",
-        domainLabel: "Instandhaltung, EAM & Frontline Mobile",
-        headline: ["Keine Papierbrüche zwischen", "Alarm und Wiederanlauf."],
+        chapterCode: "Frontline Mobile",
+        domainLabel: "Ausführung vor Ort",
+        headline: ["Ohne Papierbrüche von der", "Störung bis zur Rückgabe."],
         summary:
-          "Rüsten Sie Techniker mit geführten Rundgängen, Freigabe-Gates, QR-Teileentnahme und Vier-Augen-Abnahmen aus – voll funktionsfähig auch in Funklöchern.",
-        metrics: [
-          {
-            value: "Offline-bereit",
-            label: "Zuverlässige lokale Ausführung mit verifizierter Server-Bestätigung",
-          },
-          {
-            value: "Vier-Augen-Prinzip",
-            label: "Digitale Abschlussfotos, Messwerte und Vorgesetzten-Freigabe",
-          },
+          "Prüfrundgänge, Materialausgaben, LOTO-Freigaben und Abnahmen zuverlässig auch ohne Funknetz erledigen.",
+        capabilities: [
+          "Deterministische lokale Warteschlange synchronisiert sauber bei Netzrückkehr",
+          "Fotos, Zählerstände und Vier-Augen-Signaturen direkt im Vorgang",
         ],
-        ctaLabel: "Frontline Mobile entdecken",
+        ctaLabel: "Mobile Ausführung ansehen",
       },
       {
-        chapterCode: "Branchenlösungen",
-        domainLabel: "Maßgeschneiderte Branchenpakete",
-        headline: ["Branchenspezifisch konfiguriert.", "Werksübergreifend standardisiert."],
+        chapterCode: "Branchenpakete",
+        domainLabel: "Branchenkonfigurationen",
+        headline: ["Branchenspezifisch angepasst.", "Standortübergreifend einheitlich."],
         summary:
-          "Passen Sie Anlagenstrukturen, Qualitätsfreigaben und Planungsregeln für Fertigung, Agrarflotten, Pharmalabore und Logistik ohne Software-Wildwuchs an.",
-        metrics: [
-          {
-            value: "Schneller Rollout",
-            label: "Neue Standorte per Metadatenkonfiguration schnell in Betrieb nehmen",
-          },
-          {
-            value: "Multi-Site-Steuerung",
-            label: "Einheitliche Kennzahlen und lückenlose Audit-Trails weltweit",
-          },
+          "Anlagenbäume, Prüfregeln und Abläufe für Fertigung, Agrar, Energie und Labore sauber vorkonfiguriert.",
+        capabilities: [
+          "Vorlagen für Produktion, Pharma, Agrar, Energie, Handel und Logistik",
+          "Durchgängige Audit-Nachweise bei jedem neu angebundenen Standort",
         ],
-        ctaLabel: "Branchenlösungen entdecken",
+        ctaLabel: "Branchen ansehen",
       },
       {
-        chapterCode: "Sicherheit & KI",
-        domainLabel: "SPEED Prozesssicherheit & Giga AI",
-        headline: ["Frühe Gefährdungsprüfung", "und fundierte KI-Assistenz."],
+        chapterCode: "SPEED & Giga AI",
+        domainLabel: "Prozesssicherheit & Assistenz",
+        headline: ["Risiken früh erkennen.", "Teams sicher unterstützen."],
         summary:
-          "SPEED bewertet thermische Syntheserisiken vor dem Scale-up, während KI-Sprachassistenten geprüfte Prozeduren unter menschlicher Aufsicht in Echtzeit bereitstellen.",
-        metrics: [
-          {
-            value: "SPEED Sicherheit",
-            label: "Energetische und thermische Risikobewertung am Labortisch",
-          },
-          {
-            value: "< 500 ms",
-            label: "Echtzeit-Sprachstreaming verankert in freigegebenen SOPs",
-          },
+          "SPEED prüft Synthesegefahren vor dem Maßstabswechsel; Assistenzsysteme greifen ausschließlich auf geprüfte SOPs zu.",
+        capabilities: [
+          "Thermische und stöchiometrische Routenprüfung in SPEED am Schreibtisch",
+          "Fundierte Verfahrenssuche unter Aufsicht und Freigabe durch Fachkräfte",
         ],
-        ctaLabel: "Sicherheit & KI entdecken",
+        ctaLabel: "Sicherheit & KI ansehen",
       },
     ],
     stickyPractices: [
       {
-        code: "MaaS-Monitoring",
+        code: "MaaS",
         pillar: "Monitoring-as-a-Service",
-        headline:
-          "Verwandeln Sie laufende Anlagensignale in schnellere Störungsbehebung und höhere Laufzeit.",
+        headline: "Echten Maschinenverschleiß sicher von Netzrauschen unterscheiden.",
         description:
-          "Verbinden Sie Industriesensoren, Zähler und Gateways werksübergreifend. Unsere MaaS-Schicht filtert Fehlalarme, trennt Netzstörungen von Maschinendefekten und eskaliert gemäß SLA.",
+          "Binden Sie Zähler, Sensoren und Gateways lesend ein – Maßnahmen starten erst, wenn physikalische Regeln greifen.",
         deliverables: [
-          "Nur-Lese-Datenerfassung am Edge mit Store-and-Forward",
-          "Regeln für Dauer, Änderungsrate & Mehrsignalkorrelation",
-          "Ereignisbündelung gegen Alarmfluten",
-          "Multi-Site-SLA-Überwachung & automatischer Einsatz",
+          "Lese-Edge-Erfassung mit lokaler Zwischenspeicherung",
+          "Dauer- und Mehrsignal-Zustandsregeln",
+          "Korrelation von Meldungen gegen Alarmfluten",
+          "Eigenständiges Monitoring oder direkter Auftrag",
         ],
-        impactMetric: "MaaS 24/7",
-        impactLabel: "Eigenständig oder nativ mit GigaOps Instandhaltung verknüpft",
+        focusNote: "Hardware-agnostische Telemetrie bei voller Autonomie lokaler Sicherheits-SPS.",
       },
       {
         code: "Betriebskern",
-        pillar: "GigaOps Unified Core",
-        headline:
-          "Ein gemeinsamer Arbeitsbereich für Instandhaltung, Personal, Lager und Finanzen.",
+        pillar: "GigaOps Einheitskern",
+        headline: "Anlagen, Teams, Bestände und Finanzkontrollen pro Werk verbinden.",
         description:
-          "Ersetzen Sie verstreute Tabellen und Insellösungen durch ein gesteuertes System. Jede Prüfung, Teilebuchung, Arbeitszeit und Rechnung bleibt eindeutig rückverfolgbar.",
+          "Ersetzen Sie verstreute Tabellen durch einen gemeinsamen Arbeitsbereich mit durchgängiger Rückverfolgbarkeit.",
         deliverables: [
-          "Präventive Instandhaltung, LOTO-Freigaben & Kalibrierung",
-          "Qualifikationsgeprüfte Einsatzplanung & Geofence-Zeiterfassung",
-          "Echtzeit-ATP-Bestand, Reservierungen & permanente Inventur",
-          "Bidirektionale Synchronisation mit Konzern-ERP & Lohnbuchhaltung",
+          "Wartungspläne, LOTO-Freigaben & Kalibrierung",
+          "Qualifikationsgeprüfte Einsatzplanung & Zeiterfassung",
+          "Echtzeit-Ersatzteil-ATP & Lagerfachführung",
+          "Kontrollierte ERP- und Buchhaltungskonnektoren",
         ],
-        impactMetric: "Ein Kern",
-        impactLabel: "Je Standort konfigurierbar bei gewahrter Konzern-Governance",
+        focusNote: "Ein gemeinsames Systemfundament, sauber je Werk und Bereich eingestellt.",
       },
       {
         code: "Frontline Mobile",
-        pillar: "Offline-Teamausführung",
-        headline:
-          "Praxisnahe mobile Workflows für Techniker und Anlagenfahrer direkt vor Ort.",
+        pillar: "Online- & Offline-App",
+        headline: "Techniker in Untergeschossen und Außenanlagen handlungsfähig halten.",
         description:
-          "Teams scannen Anlagencodes, arbeiten Checklisten ab, entnehmen Ersatzteile und erfassen E-Signaturen auf Smartphone oder Tablet – selbst tief im Untergeschoss.",
+          "Geführte Rundgänge, Barcode-Scans, Materialausgaben und digitale Unterschriften auf einem Gerät.",
         deliverables: [
-          "QR-Störungsmeldung & Barcode-Anlagenidentifikation",
-          "Qualifikations- & Sicherheitsprüfung vor Arbeitsbeginn",
-          "Vorher/Nachher-Fotos, Zählerstände & digitale Rückgabe",
-          "Deterministische lokale Warteschlange mit Empfangsbestätigung",
+          "QR-Störungsmeldung & Barcode-Anlagenabgleich",
+          "Prüfung gültiger Zertifikate vor Arbeitsbeginn",
+          "Vorher/Nachher-Fotos & Zählerwerte",
+          "Sichtbarer Synchronisationsstatus bis zur Bestätigung",
         ],
-        impactMetric: "Offline-bereit",
-        impactLabel: "Unterbrechungsfreier Betrieb in Funklöchern und Außenanlagen",
+        focusNote: "Für reale Funkbedingungen gebaut mit transparenter Statusanzeige.",
       },
       {
-        code: "Sicherheit & KI",
-        pillar: "SPEED & Giga AI",
-        headline:
-          "Synthesegefahren früh abfangen und den Live-Betrieb mit geprüfter KI unterstützen.",
+        code: "SPEED & KI",
+        pillar: "Prozesssicherheit & Giga AI",
+        headline: "Synthesegefahren vor Pilotversuchen prüfen und geprüfte SOPs abrufen.",
         description:
-          "Laborteams bewerten Reaktionsrisiken vor Chargenentscheidungen, während Giga AI in unter 500 ms verifizierte Handlungsanweisungen per Sprache liefert.",
+          "Bewerten Sie Reaktionsrisiken in SPEED neben interner, dokumentgestützter KI-Unterstützung.",
         deliverables: [
-          "SPEED Thermische & energetische Risikoklassifizierung",
-          "Streaming-Sprach- & Telefonagenten unter 500 ms",
-          "Live-Flüstermodus für Teamleiter & vollständige Transkripte",
-          "GigaCommerce, GigaCRM & TextFly Enterprise-Erweiterungen",
+          "SPEED-Bewertung thermischer & energetischer Risiken",
+          "Regelgebundene Sprach- und Verfahrenssuche",
+          "Live-Gesprächsaufsicht & Freigabeschranken",
+          "Erweiterungen für B2B-Handel, CRM & TextFly",
         ],
-        impactMetric: "Geprüfter Wert",
-        impactLabel: "Schnellere Triage, sicherere Chemie und volle menschliche Kontrolle",
+        focusNote: "Produktive und regulatorische Änderungen erfordern stets menschliche Freigabe.",
       },
     ],
     blueprintsSection: {
-      eyebrow: "Lösungsblaupausen",
-      headlineLines: ["Bewährte operative Pfade", "vom Alarm bis zum Hauptbuch."],
-      cta: "Alle operativen Workflows",
+      eyebrow: "Betriebsabläufe",
+      headlineLines: ["Durchgängige Ausführung vom", "Signal bis zum Abschluss."],
+      cta: "Alle Abläufe ansehen",
       dispatches: [
         {
-          code: "MaaS-Monitoring",
-          title:
-            "Maschinenzustand präzise von Netzwerkunterbrechungen in Werken trennen",
+          code: "Telemetrie",
+          title: "Anlagenstörungen sauber von Netzausfällen trennen",
           summary:
-            "Wie korrelierte Zustandsregeln Ersatzteile reservieren und qualifizierte Techniker entsenden, bevor kleine Abweichungen zum Stillstand führen.",
-          metric: "Telemetrie → Triage → Maßnahme",
+            "Mehrsignalregeln bestätigen echte Abweichungen und reservieren benötigte Ersatzteile vor dem Einsatz.",
+          flow: "Signal → Regel → Maßnahme",
         },
         {
-          code: "Frontline Mobile",
-          title:
-            "Inspektionsrundgänge, Materialentnahmen & verifizierte Abnahmen in einer App",
+          code: "Mobilität",
+          title: "Geführte Rundgänge, Entnahme & Doppel-Abnahme",
           summary:
-            "Ersetzen Sie Laufzettel und Chat-Nachrichten durch Barcode-Scans, Qualifikationsprüfungen, Fotonachweise und formale E-Signaturen.",
-          metric: "Online- & Offline-Ausführung",
+            "Ersetzen Sie Papierzettel durch Barcode-Scans, Qualifikationsprüfung und signierte Rückgabe.",
+          flow: "Online- & Offline-Sync",
         },
         {
-          code: "Fertigung & Supply",
-          title:
-            "Kundenversprechen direkt mit realer Anlagen- & Zuschnittkapazität abgleichen",
+          code: "Fertigung",
+          title: "Kundenaufträge mit Anlagenverfügbarkeit abgleichen",
           summary:
-            "Vereinen Sie Echtzeit-Materialverfügbarkeit, Maschinenbelegung, Qualitätssperren und Lieferbelege in einem transparenten Ablauf.",
-          metric: "Auftrag → Produktion → Lieferung",
+            "Materialreservierung und laufende Wartungsfenster prüfen, bevor Liefertermine zugesagt werden.",
+          flow: "Auftrag → Planung → Lieferung",
         },
         {
-          code: "Verteilte Standorte",
-          title:
-            "Saisonale Agrarflotten und Pumpstationen planmäßig einsatzbereit halten",
+          code: "Flächenbetrieb",
+          title: "Pumpstationen und Agrarflotten verlässlich steuern",
           summary:
-            "Koordinieren Sie Wartungsstunden, Gerätekalibrierung und regionale Ersatzteillager über räumlich getrennte Flächen hinweg.",
-          metric: "Standortübergreifende Zuverlässigkeit",
+            "Koordinieren Sie Einsatzteams mit Geofencing, Saisonwartung und verteilten Ersatzteillagern.",
+          flow: "Verteilter Flottenbetrieb",
         },
       ],
     },
   },
   productsPage: {
     hero: {
-      eyebrow: "MaaS-Monitoring & Enterprise-Plattform",
-      headline: ["Kontinuierlich überwachen.", "Messbare Laufzeit liefern."],
+      eyebrow: "Produkte & Plattformarchitektur",
+      headline: ["Entwickelt für durchgängige", "Betriebskontrolle."],
       subtitle:
-        "Gigasys Technologies verbindet hardware-agnostisches Monitoring-as-a-Service (MaaS), einheitliches Betriebsmanagement, offline-fähige mobile Workflows und Prozesssicherheit auf einer Enterprise-Basis.",
-      ctaLabel: "Produktdemo anfragen",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label: "Eigenständige oder direkt an Wartung gekoppelte Überwachung",
-        },
-        {
-          value: "Offline-bereit",
-          label: "Verlässliche mobile Ausführung selbst ohne Netzabdeckung",
-        },
-      ],
+        "Module für MaaS-Telemetrie, Instandhaltung, Offline-Mobilität, SPEED-Sicherheit und B2B-Handel auf einer Plattform.",
+      ctaLabel: "Vorstellung anfragen",
     },
     portfolioSection: {
-      eyebrow: "Produktarchitektur-Portfolio",
-      headline: [
-        "Systeme gebaut für Betrieb,",
-        "Telemetrie und Team-Geschwindigkeit.",
-      ],
+      eyebrow: "Produktportfolio",
+      headline: ["Fokussierte Module aus", "einem gemeinsamen Kern."],
     },
     products: {
       maas: {
-        tag: "Flaggschiff-Lösung",
+        tag: "Telemetrie",
         name: "Monitoring-as-a-Service (MaaS)",
-        headline:
-          "Durchgehende Anlagentransparenz, präzise Diagnose und garantierte SLA-Reaktionszeiten.",
+        headline: "Durchgehende Anlagentransparenz und korrelierte Auswertung.",
         summary:
-          "Setzen Sie MaaS eigenständig an verteilten Anlagen ein oder koppeln Sie es nativ an die Instandhaltung in GigaOps – Verbindungsabbrüche werden sauber von Störungen getrennt.",
+          "Eigenständig einsetzbar oder direkt verbunden mit Instandhaltung und Ersatzteilplanung.",
         highlights: [
-          "Eigenständige Telemetrie oder workflowgestützte Disposition",
-          "Lokale Store-and-Forward Edge-Zwischenspeicherung",
-          "Mehrsignalregeln gegen unnötige Alarmfluten",
-          "24/7-Portfolioübersicht & SLA-Reaktionsuhren",
+          "Standalone-Telemetrie oder auftragsverknüpfter Ablauf",
+          "Lokale Edge-Zwischenspeicherung bei Netzverlust",
+          "Mehrsignalregeln gegen Verbindungsrauschen",
         ],
-        ctaLabel: "MaaS-Funktionen prüfen",
+        ctaLabel: "MaaS ansehen",
       },
       gigaops: {
-        tag: "Betriebsplattform",
+        tag: "Kernplattform",
         name: "GigaOps",
-        headline:
-          "Eine gemeinsame Betriebsbasis für Anlagen, Teams, Lagerbestand und Finanzen.",
+        headline: "Gemeinsame Betriebssteuerung für Anlagen, Teams, Lager und Finanzen.",
         summary:
-          "Führen Sie Instandhaltung, Schichtplanung, Ersatzteilsteuerung, Produktionspläne, Sicherheit und Buchhaltung zusammen – sauber zugeschnitten auf jedes Werk.",
+          "Vereint Wartung, Schichten, Ersatzteile, Produktion und Compliance je Standort.",
         highlights: [
-          "Anlagenwartung, Arbeitserlaubnisse & Kalibrierung",
-          "Qualifikationsgeprüfte Schichtplanung & Zeiterfassung",
-          "Echtzeit-ATP-Verfügbarkeit & Lagerplatzverfolgung",
-          "Strukturierte Konnektoren zu Konzern-Finanzsystemen",
+          "Instandhaltung, LOTO-Freigaben & Kalibrierung",
+          "Qualifikationsgeprüfte Schicht- und Einsatzplanung",
+          "Echtzeit-ATP-Bestände & ERP-Konnektoren",
         ],
-        ctaLabel: "Architektur & Integration ansehen",
+        ctaLabel: "Betriebskern ansehen",
       },
       mobile: {
-        tag: "Frontline Mobile",
+        tag: "Feld-App",
         name: "GigaOps Frontline App",
-        headline:
-          "Online- und Offline-Workflows speziell für Techniker direkt in der Werkshalle.",
+        headline: "Online- und Offline-Prozesse direkt am Arbeitsort.",
         summary:
-          "Befähigen Sie Wartungsteams, Fahrer und Lagerpersonal direkt am Einsatzort. Online-Daten bestätigen sofort; Offline-Eingaben synchronisieren verlustfrei nach Wiederverbindung.",
+          "Erfassen Sie Rundgänge, Reparaturen, Teileausgaben und E-Signaturen zuverlässig überall.",
         highlights: [
-          "Geführte Inspektionsrundgänge & Arbeitsauftragsausführung",
-          "Zertifikatsprüfung & digitale LOTO-Sicherheitsfreigaben",
-          "QR-/Barcode-Prüfung an Maschinen und Lagerfächern",
-          "Ausfallsichere Offline-Synchronisation mit klarem Status",
+          "Geführte Rundgänge & Arbeitsaufträge",
+          "QR/Barcode-Prüfung von Anlage und Lagerfach",
+          "Lokale Warteschlange mit Bestätigungsquittung",
         ],
-        ctaLabel: "Mobile Workflows ansehen",
+        ctaLabel: "Mobile Abläufe ansehen",
       },
       speed: {
-        tag: "Prozesssicherheit",
-        name: "SPEED",
-        headline:
-          "Thermische und energetische Reaktionsrisiken schon vor der Pilotierung bewerten.",
+        tag: "Life Sciences",
+        name: "SPEED Prozesssicherheit",
+        headline: "Chemische Synthesegefahren vor dem Maßstabswechsel prüfen.",
         summary:
-          "Geben Sie F&E-Teams in Pharma und Spezialchemie ein strukturiertes Gefährdungs-Screening mit direkter Rückverfolgbarkeit in die GMP-Qualitätssicherung.",
+          "Strukturierte Thermik-, Energie- und Stoffbilanzprüfung für Labor- und Sicherheitsteams.",
         highlights: [
-          "Frühes Desk-Screening für Syntheserouten",
-          "Berechnung von Reaktionswärme & Sauerstoffbilanz",
-          "Lückenlose Verknüpfung zu Labor- und Betriebsdaten",
-          "Revisionssichere, manipuliersichere Dossier-Erstellung",
+          "Frühe Synthesebewertung bereits am Schreibtisch",
+          "Prüfung thermischer Durchgeh- und Mischrisiken",
+          "Nachvollziehbare Dossiers für Labor und Betrieb",
         ],
-        ctaLabel: "Life Sciences entdecken",
+        ctaLabel: "Life Sciences ansehen",
       },
       gigaai: {
         tag: "Assistierte KI",
-        name: "Giga AI & Sprachagenten",
-        headline:
-          "SOP-gestützte Sprach- und Prozessassistenz unter 500 ms mit menschlicher Aufsicht.",
+        name: "Giga AI & Sprachassistenz",
+        headline: "SOP-Suche und Anrufannahme mit menschlicher Freigabe.",
         summary:
-          "Natürliche Sprachassistenten auf Basis freigegebener Handbücher und Bestandsdaten – inklusive Live-Flüstercoaching und sofortiger Übergabe an Fachpersonal.",
+          "Unterstützt Teams anhand freigegebener Handbücher mit Live-Aufsicht und direkter Übergabe.",
         highlights: [
-          "Echtzeit-Sprachassistenz mit unter 500 ms Latenz",
-          "Nahtlose Anbindung an Enterprise-Telefonie (PBX)",
-          "Live-Mithören & lückenlose Gesprächsprotokolle",
-          "Menschliche Freigabepflicht vor kritischen Systemeingriffen",
+          "Antworten strikt auf interne SOPs gestützt",
+          "Live-Monitoring & nahtlose Übergabe an Fachkräfte",
+          "Kritische Änderungen erfordern ausdrückliche Freigabe",
         ],
-        ctaLabel: "AI Engineering entdecken",
+        ctaLabel: "KI-Praxis ansehen",
       },
       commerce: {
-        tag: "Enterprise Suite",
+        tag: "Digital-Suite",
         name: "GigaCommerce, CRM & TextFly",
-        headline:
-          "Integrierte B2B-Bestellungen, Vertriebspipelines und nachvollziehbare Kundenkommunikation.",
+        headline: "Integrierte B2B-Bestellungen, Kontenführung und Kommunikation.",
         summary:
-          "Verbinden Sie den Vertrieb mit der realen Werkskapazität – für Stück- und Maßzuschnitt-Aufträge (GigaCommerce), Kundenführung (GigaCRM) und Omnichannel-Messaging (TextFly).",
+          "Verbindet Stück- und Maßzuschnitt-Bestellungen direkt mit verfügbarer Lagerkapazität.",
         highlights: [
-          "Echtzeitbestand & maßgenaue Zuschnittabwicklung",
-          "Strukturierte B2B-Pipeline & Stakeholder-Übersicht",
-          "Revisionssichere Multi-Channel-Kommunikation",
-          "Direkte Übergabe an Faktura und Zustellnachweis (POD)",
+          "Stückwaren- & Maßzuschnitt-Abwicklung",
+          "Strukturierte B2B-Pipeline & Kundenkonten",
+          "Revisionssichere Mehrkanal-Mitteilungsprotokolle",
         ],
-        ctaLabel: "Begleit-Suite besprechen",
+        ctaLabel: "Suite besprechen",
       },
     },
     maasChapter: {
-      chapterCode: "Monitoring-as-a-Service",
-      domainLabel: "Remote-Anlagenintelligenz & Edge-Telemetrie",
-      headline: ["Jede kritische Anlage im Blick.", "Einsatz nur bei echtem Bedarf."],
+      chapterCode: "MaaS",
+      domainLabel: "Monitoring-as-a-Service",
+      headline: ["Echte Fehler sauber von", "Netzstörungen trennen."],
       summary:
-        "Gigasys MaaS arbeitet eigenständig über verteilte Bestände hinweg oder direkt integriert in Ihre Instandhaltung – mit verschlüsselter Edge-Pufferung, Dauerregeln und 24/7-Leitwarte.",
-      metrics: [
-        {
-          value: "Store & Forward",
-          label: "Verschlüsselte lokale Edge-Pufferung über WAN-Ausfälle hinweg",
-        },
-        {
-          value: "Eigenständig / Verknüpft",
-          label: "Als reines Monitoring-Portal oder zur automatischen Auftragsdisposition",
-        },
+        "Lesende Edge-Sammler puffern Ausfälle lokal, prüfen anhaltende Regeln und lassen Sicherheitssteuerungen unangetastet.",
+      capabilities: [
+        "Store-and-Forward-Pufferung sichert Ereignisverläufe über WAN-Lücken",
+        "Nutzbar als reines Monitoringsystem oder direkter Auftragsauslöser",
       ],
-      ctaLabel: "MaaS-Servicepraxis prüfen",
+      ctaLabel: "MaaS-Praxis ansehen",
     },
     maasSection: {
-      eyebrow: "MaaS-Funktionsarchitektur",
-      headline: ["Zustandsintelligenz gebaut für", "verteilte Anlagenparks."],
+      eyebrow: "MaaS-Architektur",
+      headline: ["Zustandsintelligenz für", "verteilte Standorte."],
       subcopy:
-        "Lokale Sicherheitssteuerungen behalten jederzeit die volle Autonomie, während Remote-Ingenieure flottenweite Transparenz und verlässliche SLA-Steuerung erhalten.",
+        "Rückwirkungsfreie Erfassung bewahrt Sicherheitsfunktionen vor Ort und schafft werkübergreifende Sichtbarkeit.",
       capabilities: [
         {
-          pillar: "Edge & Erfassung",
-          title: "Hardware-agnostische Telemetrie & Store-and-Forward",
+          pillar: "Edge-Erfassung",
+          title: "Lesende Telemetrie & Store-and-Forward",
           description:
-            "Rückwirkungsfreie Lese-Adapter erfassen Maschinensignale über Werksnetze und Außenstationen und puffern Verbindungsabbrüche lokal ohne Datenverlust.",
+            "Nicht-invasive Adapter erfassen Live-Signale und puffern Verbindungsabbrüche lokal zwischen.",
           specs: [
-            "Rückwirkungsfreie Erfassung gängiger Industrieprotokolle",
-            "Verschlüsselte Pufferung & Out-of-Order-Wiederholung",
-            "Klare Trennung von Verbindungsaktualität & Maschinengesundheit",
-            "Laufende Eigendiagnose aller Gateways und Sensoren",
+            "Lesende Industrie-Protokolladapter",
+            "Verschlüsselte Pufferung & Nachlieferung",
+            "Saubere Trennung von Link- und Maschinenstatus",
           ],
         },
         {
-          pillar: "Anomalie & Triage",
-          title: "Mehrsignalregeln & Vorfallskorrelation",
+          pillar: "Signalbewertung",
+          title: "Mehrsignalregeln & Korrelation",
           description:
-            "Bewertet Haltedauern, Totzonen und Mehrpunkt-Trends fortlaufend ohne Beeinflussung lokaler Schutzverriegelungen und bündelt Folgemeldungen zu klaren Vorfällen.",
+            "Prüfen Sie Haltedauern und Sensorkombinationen bei voller Autonomie lokaler Schutzsysteme.",
           specs: [
-            "Regeln für Haltedauer, Schwellwerte & Änderungsraten",
-            "Ursachenbündelung über mehrere Messpunkte hinweg",
-            "Abklingzeiten zur Vermeidung wiederholter Alarmwellen",
-            "Versionierte Regelhistorie & Auslöse-Schnappschüsse",
+            "Schwellwert-, Dauer- & Änderungsratenregeln",
+            "Bündelung zusammenhängender Alarme zu einem Vorfall",
+            "Versionierte Regeln & Auslöse-Schnappschüsse",
           ],
         },
         {
-          pillar: "Remote Operations Center",
-          title: "Portfolio-Übersicht & SLA-Governance",
+          pillar: "Standortübersicht",
+          title: "Mandantenfähige Portfolio-Steuerung",
           description:
-            "Überwachen Sie mehrere Standorte und Regionen mit strenger Mandantentrennung, Bestätigungsfristen, Schichtprotokollen und automatischer Wartungsübergabe.",
+            "Überwachen Sie Anlagen über Standorte hinweg mit getrennten Mandanten und optionaler Disposition.",
           specs: [
-            "Portfolio-Dashboards sortiert nach Anlagenkritikalität",
-            "Rollenbasierte Zugriffskontrolle je Standort & Bereich",
-            "Vertragliche SLA-Reaktionsuhren & Eskalationsregeln",
-            "Automatisierte Auftragsgenerierung bei verifizierten Störungen",
+            "Standortübergreifende Zustandsansichten",
+            "Rollen- und mandantenbezogene Rechte",
+            "Direkte Überführung bestätigter Fehler in Aufträge",
           ],
         },
       ],
     },
     mobileChapter: {
       chapterCode: "Frontline Mobile",
-      domainLabel: "Online- & Offline-Ausführung direkt am Einsatzort",
-      headline: ["Mobile Ausführung gebaut für", "Werkshallen ohne Empfang."],
+      domainLabel: "Online & Offline vor Ort",
+      headline: ["Mobile Abläufe für", "Bereiche ohne Empfang."],
       summary:
-        "Techniker, Bediener und Lageristen erledigen Rundgänge, Reparaturen, Materialentnahmen und E-Signaturen auf dem Mobilgerät. Offline-Entwürfe synchronisieren deterministisch nach Netzrückkehr.",
-      metrics: [
-        {
-          value: "Volle Rückverfolgbarkeit",
-          label: "Rundgänge, Aufträge, Zeiterfassung, Lager, Zähler & Abnahme",
-        },
-        {
-          value: "Deterministische Synchronisation",
-          label: "Klare Server-Quittungen über alle Verbindungsabbrüche hinweg",
-        },
+        "Prüfungen, Freigaben, Materialentnahmen und Doppel-Signaturen auf einem Gerät – online wie offline.",
+      capabilities: [
+        "Rundgänge, Genehmigungen, Barcode-Lager und Zähler in einem Ablauf",
+        "Ausstehende Synchronisation bleibt bis zur Serverbestätigung sichtbar",
       ],
-      ctaLabel: "Frontline-Mobile-Demo anfordern",
+      ctaLabel: "Mobile Demo anfragen",
     },
     mobileSection: {
-      eyebrow: "Frontline-Mobilitätsfunktionen",
-      headline: "Essenzielle Feld-Workflows für höchste Betriebssicherheit.",
-      ctaLabel: "Instandhaltung & Mobilpraxis prüfen",
+      eyebrow: "Mobile Funktionen",
+      headline: "Vier Säulen der mobilen Ausführung.",
+      ctaLabel: "Instandhaltung ansehen",
       journeys: [
         {
-          step: "Inspektionen",
-          title: "Bediener-Rundgänge",
-          detail: "Sichtprüfungen und Zählerwerte direkt an der Anlagenakte erfassen.",
-          outcome: "Abweichungen erzeugen automatisch eine zugewiesene Folgeaufgabe.",
+          step: "01",
+          title: "Inspektionen & Rundgänge",
+          detail: "Prüfpunkte und Betriebszähler direkt an der Anlage dokumentieren.",
+          outcome: "Abweichungen erzeugen automatisch einen Folgeauftrag.",
         },
         {
-          step: "Ausführung",
-          title: "Arbeitsaufträge",
-          detail: "Reparaturen geführt mit Prüfschritten, Freigaben und Teileliste abarbeiten.",
-          outcome: "Arbeitsanweisungen, Teile und Abnahmen bleiben fest verknüpft.",
+          step: "02",
+          title: "Aufträge & Sicherheitsschranken",
+          detail: "Gültige Qualifikationen und LOTO-Freigaben vor Arbeitsbeginn prüfen.",
+          outcome: "Sichert regelkonforme Ausführung an kritischen Anlagen.",
         },
         {
-          step: "Disposition",
-          title: "Techniker-Warteschlangen",
-          detail: "Priorisierte Tagesaufgaben schichtübergreifend mobil auf einen Blick.",
-          outcome: "Vermeidet Übergabelücken und doppelte Einsatzplanungen.",
+          step: "03",
+          title: "Lager & Barcode-Prüfung",
+          detail: "Anlagenetiketten und Lagerfächer für Entnahme oder Rückgabe scannen.",
+          outcome: "Hält Bestände und Auftragskosten exakt synchron.",
         },
         {
-          step: "Zeiterfassung",
-          title: "Geofence-Standortstempel",
-          detail: "Verifizierte Arbeitsstunden direkt auf Mitarbeiter, Auftrag und Standort buchen.",
-          outcome: "Exakte Auftragsnachkalkulation und prüffeste Lohnbasis im Alltag.",
-        },
-        {
-          step: "Compliance",
-          title: "Qualifikations-Gates",
-          detail: "Prüft Sicherheitszertifikate automatisch vor Freigabe geschützter Arbeiten.",
-          outcome: "Verhindert unbefugte Einsätze an Hochspannung oder engen Räumen.",
-        },
-        {
-          step: "Material",
-          title: "Lagerausgabe & Rückgabe",
-          detail: "Ersatzteile direkt am Lagerregal auf laufende Aufträge buchen und zurückgeben.",
-          outcome: "Hält Bestände exakt und vermeidet Suchzeiten im Magazin.",
-        },
-        {
-          step: "Identität",
-          title: "Barcode- & QR-Prüfung",
-          detail: "Maschinen-Tags und Lagerplätze scannen oder Defekte per QR melden.",
-          outcome: "Bestätigt jederzeit zweifelsfrei die richtige Komponente.",
-        },
-        {
-          step: "Zustand",
-          title: "Zählerstandserfassung",
-          detail: "Betriebsstunden, Temperaturen und Zählerstände beim Rundgang festhalten.",
-          outcome: "Steuert nutzungsbasierte Wartung vor dem Komponentenausfall.",
-        },
-        {
-          step: "Nachweis",
-          title: "Abschlussdokumentation",
-          detail: "Vorher-/Nachher-Fotos sowie Freigabemesswerte direkt am Auftrag speichern.",
-          outcome: "Revisionsfeste Qualitätsbelege wandern direkt in die Anlagenakte.",
-        },
-        {
-          step: "Governance",
-          title: "Digitale E-Signatur-Rückgabe",
-          detail: "Formale Unterschriften von Vorgesetztem und Bediener auf dem Gerät erfassen.",
-          outcome: "Bestätigt sichere Wiederinbetriebnahme vor dem Produktionsstart.",
-        },
-        {
-          step: "Triage",
-          title: "Sofort-Störungsmeldung",
-          detail: "Beobachtete Mängel binnen Sekunden in verfolgte Korrekturaufträge wandeln.",
-          outcome: "Leitet Werkstattprobleme ohne Umweg in die offizielle Planung.",
-        },
-        {
-          step: "Belastbarkeit",
-          title: "Verlustfreie Offline-Synchronisation",
-          detail: "Rundgänge, Fotos und Materialbuchungen auch ohne WLAN oder LTE erfassen.",
-          outcome: "Sichere lokale Warteschlange mit Bestätigung bei Wiederverbindung.",
+          step: "04",
+          title: "Offline-Sync & Abnahme",
+          detail: "Fotos, Notizen und Vier-Augen-Signaturen bis zur Serverquittung puffern.",
+          outcome: "Volle Transparenz ohne unbemerkten Datenverlust.",
         },
       ],
     },
     speedChapter: {
       chapterCode: "SPEED Sicherheit",
-      domainLabel: "Pharmazeutische Synthese & Route-Hazard-Screening",
-      headline: ["Chemische Risiken erkennen,", "bevor das Scale-up startet."],
+      domainLabel: "Pharmazeutische Routenprüfung",
+      headline: ["Thermische Gefahren vor", "der Skalierung erkennen."],
       summary:
-        "SPEED bringt strukturierte Bewertungen für Thermik, Stöchiometrie und Reaktionskritikalität auf dieselbe Enterprise-Basis wie spätere GMP-Kalibrierungen und QA-Freigaben.",
-      metrics: [
-        {
-          value: "Vor-Pilot-Gate",
-          label: "Reaktionsgefahren erkennen, solange Syntheserouten noch flexibel sind",
-        },
-        {
-          value: "Einheitliche Akte",
-          label: "Saubere Rückverfolgbarkeit bis in Labor- und Betriebschargen",
-        },
+        "Bewerten Sie Energetik, Stoffbilanzen und Unverträglichkeiten bereits vor Labor- und Pilotläufen.",
+      capabilities: [
+        "Gefahrenbewertung und Prozessökonomie direkt nebeneinander",
+        "Fälschungssichere Dossiers mit direkter Anbindung an Kalibrierung & QA",
       ],
-      ctaLabel: "Pharma & Sicherheit entdecken",
+      ctaLabel: "Life Sciences ansehen",
     },
   },
   servicesPage: {
     hero: {
-      eyebrow: "Beratung, Implementierung & Managed MaaS",
-      headline: ["MaaS-Telemetrie und Kernbetrieb", "für nachhaltige Verfügbarkeit."],
+      eyebrow: "Fähigkeiten & Einführung",
+      headline: ["Klar konfigurieren.", "Mit Nachweis betreiben."],
       subtitle:
-        "Gigasys Technologies kombiniert Monitoring-as-a-Service (MaaS), offline-fähige mobile Ausführung und verlässliche ERP-Integration für schnelle Standort-Ergebnisse.",
-      ctaLabel: "Beratungsgespräch buchen",
-      stats: [
-        { value: "MaaS 24/7", label: "Anlagenfernüberwachung & SLA-Reaktion" },
-        { value: "99,99 %", label: "Ziel-Verfügbarkeit mit strikter Mandantentrennung" },
-      ],
+        "Von Edge-Telemetrie und Mobil-Rollout bis zu ERP-Konnektoren richtet sich jede Praxis nach realen Abläufen.",
+      ctaLabel: "Gespräch vereinbaren",
     },
     directory: {
-      eyebrow: "Service-Praxisverzeichnis",
-      headline: ["Fähigkeiten nahtlos verzahnt", "vom Sensor bis zum Kernsystem."],
-      benchmarkLabel: "Plattform-Benchmark",
-      inspectLabel: "Prüfen",
+      eyebrow: "Leistungsverzeichnis",
+      headline: ["Ingenieursleistungen für", "Kern, Feld und Telemetrie."],
+      inspectLabel: "Ansehen",
     },
     showcaseChapter: {
-      chapterCode: "Self-Service-Konnektivität",
-      domainLabel: "Kontrollierte Enterprise-Integration",
-      headline: ["Vertraute Systeme einbinden.", "Hoheit im Haus behalten."],
+      chapterCode: "Connector Hub",
+      domainLabel: "Unternehmensintegration",
+      headline: ["Bewährte Finanzsysteme", "sauber synchron halten."],
       summary:
-        "Unser Connector Hub verknüpft APIs, Dateiaustausch, Webhooks und lokale Werksagenten mit wiederholbaren Mapping-Flows – Aufträge, Lagerbewegungen und Rechnungen bleiben ohne Doppelerfassung synchron.",
-      metrics: [
-        {
-          value: "Metadaten-gesteuert",
-          label: "Standortregeln lassen sich sauber per Konfiguration weiterentwickeln",
-        },
-        {
-          value: "Audit-Replay",
-          label: "Jede ein- und ausgehende Nachricht protokolliert mit Fehlerwiederholung",
-        },
+        "Datenaustausch per API, Datei, Webhook und lokalem Agenten – inklusive Vorschau und Wiederholungslauf.",
+      capabilities: [
+        "Metadatenregeln passen Abläufe pro Werk an ohne Systemkopien",
+        "Jede ein- und ausgehende Nachricht bleibt zur Prüfung protokolliert",
       ],
-      ctaLabel: "End-to-End-Workflows ansehen",
+      ctaLabel: "Abläufe ansehen",
     },
     methodology: {
-      eyebrow: "Einführungsmethodik",
-      headline: "Vom Standort-Walkthrough bis zum produktiven Echtbetrieb.",
+      eyebrow: "Einführungsweg",
+      headline: "Von der Bestandsaufnahme zum Regelbetrieb.",
       phasePrefix: "Phase",
       stages: [
         {
           step: "01",
-          title: "Operative Standortanalyse",
-          detail:
-            "Erfassung laufender Arbeitsaufträge, Schichtpläne, Ersatzteillager und Finanzsysteme – klare Entscheidung, was konsolidiert und was integriert wird.",
+          title: "Betriebsanalyse",
+          detail: "Aktive Aufträge, Teams, Ersatzteillager und Buchungsschnittstellen erfassen.",
         },
         {
           step: "02",
-          title: "Standort- & Branchenkonfiguration",
-          detail:
-            "Aufbau von Werksstrukturen, Qualifikations-Gates, Freigabewegen und Metadatenregeln auf einer gemeinsamen Plattform.",
+          title: "Standortkonfiguration",
+          detail: "Anlagenstrukturen, Qualifikationsregeln, Freigaben und Vorlagen einrichten.",
         },
         {
           step: "03",
-          title: "System- & Edge-Telemetrie-Sync",
-          detail:
-            "Anbindung von Self-Service-Konnektoren und schreibgeschützten MaaS-Kollektoren inklusive Edge-Pufferung und Replay-Journalen.",
+          title: "System- & Edge-Anbindung",
+          detail: "ERP-Konnektoren und lesende MaaS-Puffer mit Wiederholungsprotokoll anbinden.",
         },
         {
           step: "04",
-          title: "Messbarer Go-Live vor Ort",
-          detail:
-            "Ausstattung von Schichtleitern und Technikern mit Offline-Workflows, Vier-Augen-Abnahme und 99,99 % Betriebskontinuität.",
+          title: "Betrieb vor Ort",
+          detail: "Offline-App, Sicherheitsfreigaben und Vier-Augen-Abnahme aktivieren.",
         },
       ],
     },
     detail: {
-      backLink: "Zurück zu allen Services",
+      backLink: "Alle Leistungen",
       scopeEyebrow: "Leistungsumfang",
-      scopeHeadline: "Klar konfiguriert für messbare Laufzeit.",
-      governanceHeading: "Governance-Garantien",
-      capabilitiesEyebrow: "Gelieferte Fähigkeiten",
-      capabilitiesHeadline: "Was dieses Paket konkret vor Ort umsetzt.",
-      activationEyebrow: "Aktivierungspfad",
-      activationHeadline: "Strukturierter Rollout.",
-      discussCtaTemplate: "Gespräch zu {name}",
-      scheduleCtaTemplate: "Walkthrough für {name} vereinbaren",
+      scopeHeadline: "Auf direkte Ausführung im Betrieb ausgelegt.",
+      governanceHeading: "Kontrollstandards",
+      capabilitiesEyebrow: "Funktionen",
+      capabilitiesHeadline: "Enthaltene Kernmechanismen.",
+      activationEyebrow: "Umsetzungspfad",
+      activationHeadline: "Strukturierte Aktivierung.",
+      discussCtaTemplate: "{name} besprechen",
+      scheduleCtaTemplate: "Gespräch zu {name} vereinbaren",
     },
     items: {
       "ai-cognitive-engineering": {
         code: "Giga AI",
-        title: "Angewandte KI & Assistierte Intelligenz",
+        title: "Angewandte KI & Assistenz",
         shortTitle: "Angewandte KI",
-        heroHeadline: ["Geprüfte Intelligenz,", "verankert in Ihren Werksakten."],
+        heroHeadline: ["Assistierte Intelligenz", "unter menschlicher Kontrolle."],
         heroSubtitle:
-          "Echtzeit-Sprachagenten, SOP-Assistenz und geführte Störungstriage direkt auf Ihren Betriebsdaten – mit menschlicher Freigabe bei jedem entscheidenden Schritt.",
+          "Sprachassistenz und Wissensabruf auf Basis geprüfter SOPs mit klaren Freigabegrenzen.",
         overview:
-          "Beliebige Chatbots erfinden Fakten oder schreiben ungeprüft Bestandsdaten. Gigasys Technologies setzt KI gezielt innerhalb definierter Grenzen ein – basierend ausschließlich auf freigegebenen technischen Unterlagen.",
-        architecturalApproach:
-          "Giga AI verknüpft Unternehmenstelefonie, Handbücher und freigegebene Tool-Aufrufe unter 500 ms mit Live-Aufsicht für Vorgesetzte und sofortiger Eskalation an Experten.",
-        slaHighlight: "< 500 ms",
-        slaLabel: "Natürliche Sprachsynthese & Abruflatenz für den Leitstand-Alltag",
+          "Giga AI unterstützt Teams bei der Suche in freigegebenen Anleitungen, bei der Störungsklassifizierung und bei Entwürfen – kritische Änderungen werden erst durch befugtes Personal freigegeben.",
         engagementPhases: [
           {
-            phase: "Phase 1: Wissens- & Rechteabgrenzung",
-            duration: "Analyse",
-            summary:
-              "Erfassung freigegebener SOPs, Teilekataloge und strikter Trennung zwischen Lesezugriff und Freigabeaktionen.",
+            phase: "01 · Wissensabgrenzung",
+            summary: "Freigegebene Handbücher, Kataloge und Lese- vs. Freigaberechte festlegen.",
           },
           {
-            phase: "Phase 2: Sprach- & Tool-Anbindung",
-            duration: "Konfiguration",
-            summary:
-              "Einrichtung von Telefonübergaben, Störungsklassifizierung und Transkript-Monitoring im isolierten Mandanten.",
+            phase: "02 · Assistenten-Anbindung",
+            summary: "Telefonie, Störungserfassung und Transkripteinsicht für Leiter einrichten.",
           },
           {
-            phase: "Phase 3: Kontrollierter Produktivbetrieb",
-            duration: "Betrieb",
-            summary:
-              "Laufende Qualitätsprüfung, Eskalations-SLAs und lückenlose Protokollierung aller genutzten Quellen.",
+            phase: "03 · Kontrollierter Betrieb",
+            summary: "Quellennachweise, direkte Übergabe und Mandantentrennung wahren.",
           },
         ],
         capabilities: [
           {
-            name: "Sprachagenten unter 500 ms",
-            detail:
-              "Natürliche Dialoge für Bestandsabfragen, Terminverschiebungen und Störungsmeldungen.",
+            name: "Sprachassistenten",
+            detail: "Dialoggeführte Bestandschecks, Terminabsprachen und Störungsannahme.",
           },
           {
-            name: "Verankertes Unternehmenswissen",
-            detail:
-              "Antworten strikt gestützt auf eigene Konstruktionshandbücher, Wartungshistorien und SOPs.",
+            name: "SOP-Wissensabruf",
+            detail: "Antworten strikt auf Handbücher, Checklisten und Anlagenhistorien bezogen.",
           },
           {
-            name: "Flüstermodus & Übernahme durch Vorgesetzte",
-            detail:
-              "Echtzeit-Transkripte, diskrete Anleitung im Hintergrund und reibungslose Übergabe.",
+            name: "Live-Eskalation",
+            detail: "Echtzeit-Mithören und nahtlose Weiterleitung an Fachteams.",
           },
           {
-            name: "Menschliche Freigabe-Gates",
-            detail:
-              "KI bereitet Anträge und Klassifizierungen vor – autorisiertes Personal gibt Anlagenänderungen frei.",
+            name: "Freigabe-Schranken",
+            detail: "KI erstellt Entwürfe; zuständige Mitarbeiter bestätigen Buchungen.",
           },
         ],
         governanceStandards: [
-          "Keine unbeaufsichtigten KI-Schreibzugriffe auf Anlagen- oder Finanzbücher",
-          "Strikte Mandantentrennung ohne Trainingsdatenabfluss zwischen Konten",
-          "Vollständige Quellenangabe und Audit-Historie bei jeder Interaktion",
+          "Keine unbeaufsichtigten Schreibzugriffe auf Anlagen- oder Finanzdaten",
+          "Strikte Mandantentrennung über alle Umgebungen",
+          "Quellenangabe und Gesprächsverlauf je Interaktion gespeichert",
         ],
       },
       "digital-core-modernization": {
-        code: "Unified Core",
-        title: "Einheitlicher Betriebskern & Konnektor-Integration",
-        shortTitle: "Unified Core",
-        heroHeadline: ["Betrieb sauber steuern.", "Bestehendes einbinden."],
+        code: "Einheitskern",
+        title: "Betriebskern & ERP-Anbindung",
+        shortTitle: "Betriebskern",
+        heroHeadline: ["Abläufe konfigurieren.", "Bewährte Bücher integrieren."],
         heroSubtitle:
-          "Vereinen Sie Wartung, Personal, Beschaffung und Finanzen und bleiben Sie sauber mit Konzern-ERPs verbunden.",
+          "Instandhaltung, Personal, Lager und Genehmigungen sauber mit Finanzsystemen abgleichen.",
         overview:
-          "Neue Werke sollten keine neuen Software-Silos erzeugen. Gigasys Technologies bietet ein zentral steuerbares Betriebsmodell je Standort bei voller Abstimmung mit den Konzernbüchern.",
-        architecturalApproach:
-          "Über unseren Connector Hub konfigurieren Teams Web-APIs, Dateischnittstellen, Webhooks und sichere Werksagenten mit vollständiger Nachrichtenprotokollierung und Wiederholung bei Fehlern.",
-        slaHighlight: "99,99 % SLA",
-        slaLabel: "Mandantenisolierte Multi-Site-Plattform mit höchster Verfügbarkeit",
+          "Gigasys ersetzt isolierte Einzellösungen durch einen konfigurierbaren Kern mit kontrollierten API-, Datei-, Webhook- und lokalen Agenten-Verbindungen zur Buchhaltung.",
         engagementPhases: [
           {
-            phase: "Phase 1: Prozess- & Systemlandkarte",
-            duration: "Analyse",
-            summary:
-              "Abgleich bestehender Wartungs-, Schicht-, Lager- und Buchhaltungssysteme vor der Konsolidierung.",
+            phase: "01 · Prozessaufnahme",
+            summary: "Aufträge, Lager, Schichtpläne und Buchhaltungsgrenzen im Werk abbilden.",
           },
           {
-            phase: "Phase 2: Branchenpaket & Konnektoren",
-            duration: "Aufbau",
-            summary:
-              "Aufsetzen von Standorthierarchien, Freigaberouten und geprüften Integrationsflüssen per Vorschau.",
+            phase: "02 · Standort- & Konnektorsetup",
+            summary: "Hierarchien, Freigaben und Schnittstellen mit Vorschau einrichten.",
           },
           {
-            phase: "Phase 3: Verifizierter Go-Live & Betrieb",
-            duration: "Betrieb",
-            summary:
-              "Umstellung auf revisionssichere Lager- und Finanzjournale bei 99,99 % Systemverfügbarkeit.",
+            phase: "03 · Verifizierte Umstellung",
+            summary: "Live-Übernahme mit unveränderlicher Protokollierung und Replay-Support.",
           },
         ],
         capabilities: [
           {
-            name: "Self-Service-Konnektoren",
-            detail:
-              "Verwaltete API-, Datei-, Webhook- und Vor-Ort-Agenten mit verschlüsselten Schlüsseln.",
+            name: "Self-Service Connector Hub",
+            detail: "API-, Datei-, Webhook- und Vor-Ort-Agenten mit Fehler-Replay.",
           },
           {
-            name: "Konfigurierbare Standortregeln",
-            detail:
-              "Anpassung von Feldern, Begrifflichkeiten und Freigabegrenzen je Werk auf einem Kern.",
+            name: "Standortkonfiguration",
+            detail: "Regeln, Felder und Genehmigungen pro Standort ohne Systemkopie anpassen.",
           },
           {
-            name: "Doppelte Betriebsfinanzbuchhaltung",
-            detail:
-              "Direkte Auftragsnachkalkulation, Mehrwährungsjournale, Ausgabenkontrolle und Periodenabschluss.",
+            name: "Kostenzuordnung & Buchung",
+            detail: "Arbeitszeit, Materialentnahme und Lieferantenbelege sauber abstimmen.",
           },
           {
-            name: "Freigabe- & Ausnahme-Routing",
-            detail:
-              "Prüfwarteschlangen sperren Quarantänebestände oder hohe Bestellungen bis zur Unterschrift.",
+            name: "Prüf- & Sperrwarteschlangen",
+            detail: "Quarantänebestände und Investitionsfreigaben bis zur Genehmigung halten.",
           },
         ],
         governanceStandards: [
-          "Write-Once-Geheimnisschutz und strikte Outbound-Netzwerk-Allowlists",
-          "Unveränderliche Hauptbücher mit sauberer Storno-Gegenbuchungslogik",
-          "99,99 % Plattformverfügbarkeit über alle angebundenen Werke",
+          "Begrenzte Integrationsrechte und definierte Ziel-Allowlists",
+          "Unveränderliche Bestands- und Finanzkorrekturen über Gegenbuchungen",
+          "Einheitliche Stammdaten zwischen Werken und Zentrale",
         ],
       },
       "industrial-robotics-automation": {
         code: "Wartung & Mobil",
-        title: "Instandhaltung, EAM & Frontline Mobile",
+        title: "Anlageninstandhaltung, EAM & Mobil",
         shortTitle: "Wartung & Mobil",
-        heroHeadline: ["Vom Hallendefekt bis zur", "Vier-Augen-Freigabe."],
+        heroHeadline: ["Strukturierte Ausführung von", "der Störung bis zur Abnahme."],
         heroSubtitle:
-          "Durchgängiges Instandhaltungsmanagement, digitale LOTO-Erlaubnisse, präventive Pläne und Offline-Ausführung.",
+          "Vorbeugende Wartung, Arbeitserlaubnisse, Ersatzteile und Offline-Mobilprozesse in einem System.",
         overview:
-          "Anlagenverfügbarkeit leidet, wenn Störungen per Messenger und Papier gemeldet werden. Gigasys verbindet Planer und Techniker über ein EAM und eine Frontline-App mit lückenloser Historie.",
-        architecturalApproach:
-          "Jeder Auftrag verknüpft Maschinendaten, qualifizierte Techniker, reservierte Ersatzteile, Zählerstände und Fotos – auch offline im Funkloch mit bestätigter Server-Synchronisation.",
-        slaHighlight: "Offline-bereit",
-        slaLabel: "Native mobile Ausführung für Online- und Offline-Produktionsbereiche",
+          "Jeder Auftrag verknüpft Anlagenhistorie, Nachweise, LOTO-Sicherheit, Ersatzteilreservierung, Zählerstände und Vier-Augen-Signatur – online wie offline.",
         engagementPhases: [
           {
-            phase: "Phase 1: Anlagen- & Teile-Taxonomie",
-            duration: "Onboarding",
-            summary:
-              "Import von Maschinenbäumen, Zählertriggern, Wartungsplänen und Stücklisten.",
+            phase: "01 · Anlagen- & Teilestruktur",
+            summary: "Anlagenbäume, Zählerauslöser, Wartungspläne und Ersatzteil-Stücklisten aufbauen.",
           },
           {
-            phase: "Phase 2: Freigaben, LOTO & App-Rollout",
-            duration: "Aktivierung",
-            summary:
-              "Einrichtung von Sicherheitsprüfungen, Qualifikations-Gates, QR-Codes und Offline-Warteschlangen.",
+            phase: "02 · Sicherheit & Mobil-Rollout",
+            summary: "Freigaben, Qualifikationssperren, QR-Meldungen und Offline-App aktivieren.",
           },
           {
-            phase: "Phase 3: Zuverlässigkeits- & Kostenanalyse",
-            duration: "Kontinuierlich",
-            summary:
-              "Auswertung von Ausfallursachen, MTTR/MTBF-Werten, Teileengpässen und Lebenszykluskosten.",
+            phase: "03 · Zuverlässigkeitssteuerung",
+            summary: "Ausfallursachen, Teilewartezeiten und Lebenszykluskosten auswerten.",
           },
         ],
         capabilities: [
           {
-            name: "Aufträge, PM & Kalibrierung",
-            detail:
-              "Zeit- und zählergesteuerte Pläne mit geführten Checklisten, Laufkarten und Eskalation.",
+            name: "Präventiv- & Störungsaufträge",
+            detail: "Zeit- und zählergesteuerte Wartung neben priorisierter Instandsetzung.",
           },
           {
-            name: "Arbeitserlaubnis, LOTO & Fremdfirmen",
-            detail:
-              "Digitale Freischaltprotokolle, Stopp-Meldungen, Schichtbücher und Werkstor-Kontrolle.",
+            name: "Arbeitserlaubnis & LOTO",
+            detail: "Digitale Freischaltprüfungen, Fremdfirmen-Gates und Schichtbücher.",
           },
           {
-            name: "Frontline Mobile & Offline-Queue",
-            detail:
-              "QR/Barcode-Scan, Prüfrundgänge, Geofence-Stempel, Fotos und verlustfreie Synchronisation.",
+            name: "Offline Frontline Mobile",
+            detail: "QR/Barcode-Scan, Rundgänge, Fotos und zuverlässige Warteschlangen.",
           },
           {
-            name: "Integriertes MRO-Lager & Personal",
-            detail:
-              "Teilereservierung auf Aufträge, Sperre bei fehlenden Zertifikaten und Lohnexport.",
+            name: "Ersatzteil- & Teamprüfung",
+            detail: "Zertifikate validieren und Ersatzteile vor Arbeitsbeginn reservieren.",
           },
         ],
         governanceStandards: [
-          "Anmeldefreie QR-Störungsmeldung mit Dublettenschutz",
-          "Zwingende Qualifikationsprüfung vor gefährlichen Arbeitsschritten",
-          "Digitale Vier-Augen-Abnahme vor Wiederanlauf der Anlage",
+          "QR-Störungserfassung mit Duplikatprüfung vor Auftragsanlage",
+          "Fehlende oder abgelaufene Zertifikate blockieren gefährliche Arbeiten",
+          "Vier-Augen-Abnahme vor Wiederinbetriebnahme dokumentiert",
         ],
       },
       "cloud-sovereign-infrastructure": {
         code: "MaaS Telemetrie",
-        title: "Monitoring-as-a-Service (MaaS) & Edge-Telemetrie",
-        shortTitle: "MaaS & Telemetrie",
-        heroHeadline: ["Jede Anlage überwachen.", "Signal von Rauschen trennen."],
+        title: "Monitoring-as-a-Service (MaaS)",
+        shortTitle: "MaaS Telemetrie",
+        heroHeadline: ["Hardware-agnostische Telemetrie.", "Null Eingriff in Steuerungen."],
         heroSubtitle:
-          "Hardware-agnostisches Monitoring-as-a-Service mit Edge-Pufferung, Korrelation und 24/7-Leitwarte.",
+          "Standortübergreifende Anlagenüberwachung mit Trennung von Verbindungs- und Maschinenstatus.",
         overview:
-          "Industrieunternehmen benötigen oft schnelle werksübergreifende Transparenz vor großen ERP-Umbauten. Gigasys MaaS startet als schlanke Fernüberwachung und lässt sich nahtlos an die Wartung anbinden.",
-        architecturalApproach:
-          "Lese-Kollektoren puffern Signale lokal über Netzausfälle hinweg, bewerten Zustandsdauern deterministisch und trennen veraltete Funkverbindungen sauber von intakten Maschinen.",
-        slaHighlight: "24/7 ROC",
-        slaLabel: "Fernüberwachung mit strikter Trennung von Zustand & Aktualität",
+          "Eigenständig nutzbar oder in die Wartung integriert. Lesende Sammler puffern Netzausfälle sauber ab und lassen lokale Sicherheits-SPS unberührt.",
         engagementPhases: [
           {
-            phase: "Phase 1: Signal- & Anlagenmapping",
-            duration: "Onboarding",
-            summary:
-              "Erfassung der Werksstruktur und schreibgeschützter Datenpunkte ohne Eingriff in Sicherheits-SPS.",
+            phase: "01 · Signalzuordnung",
+            summary: "Anlagenpunkte definieren und lesende Adapter ohne SPS-Schreibzugriff koppeln.",
           },
           {
-            phase: "Phase 2: Regel- & Vorfallskalibrierung",
-            duration: "Inbetriebnahme",
-            summary:
-              "Festlegung von Totzonen, Haltezeiten, Abkühlfristen und kombinierten Störungsregeln.",
+            phase: "02 · Regelabstimmung",
+            summary: "Totbänder, Haltezeiten und korrelierte Auslöselogik einstellen.",
           },
           {
-            phase: "Phase 3: Managed MaaS & SLA-Betrieb",
-            duration: "Managed SLA",
-            summary:
-              "Laufende Triage in der Leitwarte, Gateway-Diagnose und automatische Auftragsanlage.",
+            phase: "03 · Betriebsübersicht",
+            summary: "Zustände über Standorte verfolgen und bestätigte Fehler eskalieren.",
           },
         ],
         capabilities: [
           {
-            name: "Hardware-agnostische Edge-Erfassung",
-            detail:
-              "Verschlüsselte Pufferung mit Nacherfassung, Deduplizierung und voller SPS-Neutralität.",
+            name: "Lesende Edge-Pufferung",
+            detail: "Verschlüsselte Zwischenspeicherung bewahrt Verläufe bei Netzlücken.",
           },
           {
-            name: "Dauer- & Korrelationsregeln",
-            detail:
-              "Erkennt schleichende Abweichungen und bündelt Folgemeldungen gegen Alarmfluten.",
+            name: "Korrelierte Signalregeln",
+            detail: "Trennt stumme Gateways von echten Fehlern und fasst Alarme zusammen.",
           },
           {
-            name: "Portfolio Remote Operations Center",
-            detail:
-              "Kritikalitätsbasierte Standortübersicht mit klar geregelten Delegationsgrenzen.",
+            name: "Mehrstandort-Ansichten",
+            detail: "Anlagenzustand über Werke hinweg mit Mandantentrennung prüfen.",
           },
           {
-            name: "Standalone- oder gekoppelter Modus",
-            detail:
-              "Als reines SLA-Transparenzportal oder als direkter Auslöser für Wartungstickets nutzbar.",
+            name: "Eigenständig oder verknüpft",
+            detail: "Als reines Portal nutzen oder direkt Aufträge & Teile auslösen.",
           },
         ],
         governanceStandards: [
-          "Lokale Steuerungshardware behält stets Not-Aus- und Verriegelungshoheit",
-          "Strikte Trennung von Verbindungsausfällen und gesundem Anlagenstatus",
-          "Nachvollziehbare Kundenfreigabe für jeden mandantenübergreifenden ROC-Zugriff",
+          "Lokale Steuerungen behalten stets volle Not-Halt-Hoheit",
+          "Veraltete Signale werden niemals als gesunder Zustand angezeigt",
+          "Rollenbasierte Sichtbarkeit je Standort und Bereich",
         ],
       },
       "supply-chain-digital-twins": {
-        code: "Supply & MRP",
-        title: "Bestand, Fertigungs-MRP & Auftragsabwicklung",
-        shortTitle: "Supply & MRP",
-        heroHeadline: ["Reservieren, was da ist.", "Zusagen, was pünktlich geht."],
+        code: "Lager & MRP",
+        title: "Lager, MRP & Auslieferung",
+        shortTitle: "Lager & MRP",
+        heroHeadline: ["Echten Bestand reservieren.", "Lieferbares zusagen."],
         heroSubtitle:
-          "Echtzeitbestände, mehrstufige MRP-Planung, Zuschnittplanung, Dreipunkt-Rechnungsprüfung und Versandkontrolle.",
+          "Lagerfachführung, ATP-Verfügbarkeit, MRP-Planung und Dreipunkt-Rechnungsprüfung.",
         overview:
-          "Falsche Bestandszusagen stoppen Montagen und kosten Kundenvertrauen. Gigasys Technologies verknüpft Artikelstämme, Umlagerungen, ATP-Prüfungen und Einkauf auf identischen Live-Zahlen.",
-        architecturalApproach:
-          "Von der Auftragsannahme über Zuschnitte und Abgleich mit Wartungsfenstern bis zu Versand und Rechnung bucht ein lückenloses Journal jede Bewegung.",
-        slaHighlight: "ATP-Sync",
-        slaLabel: "Fertigungs- und Bestandstiefe abgestimmt auf die Anlagenverfügbarkeit",
+          "GigaOps verbindet Kundenaufträge mit Lagerfächern, Zuschnittplänen, Wartungskalendern, Wareneingängen und Retouren.",
         engagementPhases: [
           {
-            phase: "Phase 1: Artikel- & Lagerplatzaufbau",
-            duration: "Fundament",
-            summary:
-              "Einrichtung von Mengeneinheiten, Lagerplätzen, Lieferantenpreisen und Meldebeständen.",
+            phase: "01 · Artikel- & Lagerbasis",
+            summary: "Mengeneinheiten, Lagerplätze und Meldebestände festlegen.",
           },
           {
-            phase: "Phase 2: Stückliste, MRP & Einkauf",
-            duration: "Integration",
-            summary:
-              "Verknüpfung von Materialreservierungen, Dreipunkt-Rechnungsprüfung und Einstandspreisen.",
+            phase: "02 · MRP & Einkaufsabgleich",
+            summary: "Stücklisten mit Reservierung und Dreipunktprüfung verknüpfen.",
           },
           {
-            phase: "Phase 3: Vollabwicklung & Inventur",
-            duration: "Betrieb",
-            summary:
-              "Brückenwaagen-Kontrolle, Schrottbuchung, rollierende Inventur und RMA-Retourenprüfung.",
+            phase: "03 · Durchgängige Abwicklung",
+            summary: "Stückware, Zuschnittaufträge, Inventur und RMA gemeinsam steuern.",
           },
         ],
         capabilities: [
           {
-            name: "Echtzeit-Bestand & ATP-Engine",
-            detail:
-              "Saubere Trennung zwischen physischem Bestand und fest zugewiesenen Aufträgen.",
+            name: "Echtzeit-ATP & Reservierung",
+            detail: "Physischen Bestand sauber von zugewiesenen Aufträgen trennen.",
           },
           {
-            name: "Mehrstufige Fertigung & MRP",
-            detail:
-              "Engpasserkennung vor Produktionsfreigabe inklusive Prüfung der Wartungskalender.",
+            name: "Produktions- & Zuschnittplanung",
+            detail: "Materialverfügbarkeit und Anlagenwartung vor Freigabe prüfen.",
           },
           {
-            name: "Source-to-Pay & 3-Wege-Abgleich",
-            detail:
-              "Bedarfsfreigabe, Bestellung, Wareneingangsprüfung und Rechnungsabweichungssperre.",
+            name: "Einkauf & 3-Wege-Prüfung",
+            detail: "Bedarf, Bestellung, Wareneingang und Rechnung lückenlos abgleichen.",
           },
           {
-            name: "Omnichannel & Reverse RMA",
-            detail:
-              "Stück- und Maßzuschnitt-Erfüllung gemeinsam mit geprüfter Retourenbewertung.",
+            name: "Maßzuschnitt & RMA-Retouren",
+            detail: "Zuschnittfertigung und geprüfte Rücklieferungen durchgängig abwickeln.",
           },
         ],
         governanceStandards: [
-          "Sperrbestände werden erst nach formaler Qualitätsfreigabe entsperrt",
-          "Revisionssicheres Bestandsbuch ausschließlich mit Stornobelegen korrigierbar",
-          "Einheitliche Kostenzuordnung vom Wareneingang über Ausschuss bis zur Rechnung",
+          "Sperrware bleibt bis zur QA-Freigabe blockiert",
+          "Unveränderliches Bestandsjournal sichert korrekte Mengen",
+          "Einheitliche Einstands- und Herstellkostenführung",
         ],
       },
       "cyber-assurance-governance": {
         code: "Sicherheit & Audit",
-        title: "Prozesssicherheit, Compliance & Audit-Nachweis",
+        title: "Prozesssicherheit & Nachweisführung",
         shortTitle: "Sicherheit & Audit",
-        heroHeadline: ["Nachweise ab Werk.", "Sicherheit vor dem Scale-up."],
+        heroHeadline: ["Nachweise entstehen direkt", "im täglichen Ablauf."],
         heroSubtitle:
-          "SPEED-Chemierisikoprüfung, Geofencing-Kontrollen, rollenbasierte Rechte und fälschungssichere Abschlussakten.",
+          "SPEED-Routenprüfung, Zonenkontrolle und fälschungssichere digitale Signaturen.",
         overview:
-          "Compliance scheitert, wenn Belege Wochen nach einem Ereignis zusammengesucht werden müssen. Gigasys webt Sicherheitsprüfungen und Signaturen direkt in tägliche Abläufe ein.",
-        architecturalApproach:
-          "Jede Prüfung, Sicherheitsberechnung, Rechteänderung und Abnahme wird untrennbar mit Zeitstempel, Standortkoordinate und Benutzerkennung festgeschrieben.",
-        slaHighlight: "99,99 %",
-        slaLabel: "Plattform-Verfügbarkeit für kritische Industrie- und Pharmastandorte",
+          "Sicherheit und Dokumentation gelingen im laufenden Prozess statt Wochen danach. Gefahrenprüfungen, Zonenregeln und Vier-Augen-Abnahmen greifen direkt vor Ort.",
         engagementPhases: [
           {
-            phase: "Phase 1: Risiko-, Rollen- & Zonenmodell",
-            duration: "Governance",
-            summary:
-              "Definition von Standortgrenzen, Sicherheitszonen, Pflichtschulungen und Funktionstrennung.",
+            phase: "01 · Bereichs- & Rollenmodell",
+            summary: "Standortgrenzen, Geozonen und Pflichtschulungen definieren.",
           },
           {
-            phase: "Phase 2: Workflow- & SPEED-Aktivierung",
-            duration: "Aktivierung",
-            summary:
-              "Einbindung von Vier-Augen-Freigaben, Stop-Work-Rechten und Syntheseprüfungen vor Produktionsstart.",
+            phase: "02 · Workflow- & SPEED-Tore",
+            summary: "Syntheseprüfung und Vier-Augen-Abschluss im Ablauf verankern.",
           },
           {
-            phase: "Phase 3: Laufendes Audit & Export",
-            duration: "Laufender SLA",
-            summary:
-              "Compliance-Kalender, Unterweisungsnachweise und kryptografisch signierte Datenexporte.",
+            phase: "03 · Laufende Auditbereitschaft",
+            summary: "Signierte Dossiers, Kalibrierpläne und Prüfprotokolle bereithalten.",
           },
         ],
         capabilities: [
           {
-            name: "SPEED Chemisches Routen-Screening",
-            detail:
-              "Früherkennung exothermer, thermischer und stöchiometrischer Risiken am Laborschreibtisch.",
+            name: "SPEED Routenscreening",
+            detail: "Thermische und energetische Risiken vor Labor- und Pilotübertragung prüfen.",
           },
           {
-            name: "Geozonen & Geofence-Zutritt",
-            detail:
-              "Prüft Anwesenheit, Zeitstempel und Gefahrenbereichs-Freigaben gegen Standortkoordinaten.",
+            name: "Geofencing & Zugangskontrolle",
+            detail: "Anwesenheit und Prüfpunkte gegen physische Standortzonen abgleichen.",
           },
           {
-            name: "Dokumente & E-Signatur-Mappen",
-            detail:
-              "Verknüpft Fotos, Checklisten, Genehmigungen und Abnahmen untrennbar mit dem Vorgang.",
+            name: "Nachweise & E-Signaturen",
+            detail: "Checklisten, Fotos, Freigaben und Unterschriften fest am Auftrag halten.",
           },
           {
-            name: "Signierte Workspace-Governance",
-            detail:
-              "Mandanten- und standortscharfe Rechte mit manipulationssicherem Audit-Verlauf.",
+            name: "Mandanten-Auditprotokolle",
+            detail: "Rollentrennung und lückenlose Historie über jeden Arbeitsschritt.",
           },
         ],
         governanceStandards: [
-          "Eindeutige Berechtigungsgrenzen nach Gesellschaft und physischem Standort",
-          "Fälschungssichere Audit-Trails zwischen Personal, Anlage, Material und Freigabe",
-          "Signierter Datenexport für volle institutionelle Datenhoheit",
+          "Berechtigungen nach Organisation und physischer Zone begrenzt",
+          "Manipulationssichere Verknüpfung von Person, Anlage und Material",
+          "Strukturierte Dossiers und vollständiger Datenexport",
         ],
       },
     },
   },
   industriesPage: {
     hero: {
-      eyebrow: "Branchenlösungen",
-      headline: ["Pro Sektor zugeschnitten.", "Über Standorte bewährt."],
+      eyebrow: "Branchenpakete",
+      headline: ["Branchenspezifisch angepasst.", "Auf einem Kern vereint."],
       subtitle:
-        "Ob Fertigungslinie, steriler Pharmabereich, Bewässerungsnetz oder Distributionslager – unsere Plattform passt Begriffe, Abläufe und MaaS-Telemetrie nahtlos an.",
-      ctaLabel: "Lösungsblaupausen ansehen",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label: "Live-Telemetrie angepasst auf kritische Industrieanlagen",
-        },
-        {
-          value: "Multi-Site",
-          label: "Schnelle Konfiguration für Werke, Depots & Labore",
-        },
-      ],
+        "Anlagenbäume, Freigaben, Begriffe und MaaS-Telemetrie für Fertigung, Agrar, Pharma, Handel, Energie und Logistik.",
+      ctaLabel: "Abläufe ansehen",
     },
     grid: {
-      eyebrow: "Branchenpakete",
-      headline: ["Fachliche Konfigurationen,", "geformt nach der Realität vor Ort."],
-      coreFocusLabel: "Kernfokus",
-      explorePackLabel: "Paket entdecken",
+      eyebrow: "Unterstützte Branchen",
+      headline: ["Konfigurationen geprägt von", "der betrieblichen Realität."],
+      explorePackLabel: "Details",
     },
     showcaseChapter: {
-      chapterCode: "Weitere Einsatzbereiche",
-      domainLabel: "Außendienst · Gesundheitswesen · Stadien & Events",
-      headline: ["Von Stadiondrehkreuzen", "bis in die Kliniktechnik."],
+      chapterCode: "Anpassbarer Kern",
+      domainLabel: "Werke · Depots · Kliniken · Anlagen",
+      headline: ["Einheitliche Kontrolle auch in", "spezialisierten Umgebungen."],
       summary:
-        "Neben unseren sechs Kernpaketen passt sich GigaOps sauber an verteilte Servicetechniker, klinische Medizintechnik-Verfügbarkeit und große Veranstaltungsstätten an.",
-      metrics: [
-        {
-          value: "Durchgängig modular",
-          label: "Gleiche Basis für Schichtplanung, Freigaben & Offline-Mängelwesen",
-        },
-        {
-          value: "Swappy & MyPint",
-          label: "Kombinierbar mit Tickettausch- und Kundenbindungsprodukten",
-        },
+        "GigaOps passt Bezeichnungen, Qualifikationsregeln und Bestandslogik pro Sektor an – ohne den gemeinsamen Kern aufzuspalten.",
+      capabilities: [
+        "Übertragbar auf Kliniktechnik, Versorgungskorridore und Serviceflotten",
+        "Durchgängige Rechteverwaltung und Nachweise an jedem Standort",
       ],
-      ctaLabel: "Vollständigen Produktkatalog ansehen",
+      ctaLabel: "Produkte ansehen",
     },
     detail: {
-      backLink: "Zurück zu allen Branchen",
-      contextEyebrow: "Operativer Kontext",
-      contextHeadline: "Branchenvokabular und Regeln auf einem gemeinsamen Kern.",
-      governanceHeading: "Governance & Sicherheitskontrollen",
-      workflowsEyebrow: "Konfigurierte Feld-Workflows",
-      workflowsHeadline: "Branchenpaket-Fähigkeiten in der Praxis.",
-      discussCtaTemplate: "Beratung zu {name}",
-      scheduleCtaTemplate: "Walkthrough für {name} vereinbaren",
+      backLink: "Alle Branchen",
+      contextEyebrow: "Branchenfokus",
+      contextHeadline: "Passende Fachsprache auf einer gemeinsamen Architektur.",
+      governanceHeading: "Sicherheits- & Kontrollfokus",
+      workflowsEyebrow: "Abläufe",
+      workflowsHeadline: "Konfigurierte Fähigkeiten.",
+      discussCtaTemplate: "{name} besprechen",
+      scheduleCtaTemplate: "Gespräch zu {name} vereinbaren",
     },
     items: {
       "smart-manufacturing": {
         code: "Fertigung",
         title: "Diskrete & Prozessfertigung",
         shortTitle: "Fertigung",
-        heroHeadline: ["Ein einheitliches Werksbuch.", "Wartung, Team, Teile & MRP."],
+        heroHeadline: ["Ein Werksregister für", "Wartung, Teile & MRP."],
         heroSubtitle:
-          "Das Flaggschiff-Paket von Gigasys verbindet Instandhaltung, Qualifikationsprüfung, MRO-Lager, Fertigungsaufträge und Abschlussdokumentation.",
+          "Verbinden Sie Anlagenverfügbarkeit, Qualifikation, MRO-Lager, Fertigungsaufträge und Abnahme über Werke hinweg.",
         sectorContext:
-          "Werke betreiben Zuverlässigkeit, Ersatzteilmagazin, Schichtpläne und Produktionsplanung oft als getrennte Systeme – was jede Werkseröffnung verzögert.",
-        transformationThesis:
-          "Gigasys Technologies konfiguriert Fertigungsvorlagen direkt auf GigaOps und vereint Zähler, Störungsbeseitigung, ATP-Prüfungen und Abnahmesignaturen.",
-        benchmarks: [
-          {
-            value: "MaaS-bereit",
-            label: "Echtzeit-Telemetrie fließt direkt in Wartungs-Warteschlangen",
-          },
-          {
-            value: "Standort-agil",
-            label: "Begriffe und Werksvorgaben individuell je Standort konfigurierbar",
-          },
-          {
-            value: "4-Augen-Abschluss",
-            label: "Formale digitale Abnahme vor dem Wiederanlauf der Anlage",
-          },
-        ],
+          "GigaOps konfiguriert Werkshierarchien, Zählerwartung, Teilereservierung und Schichtübergabe auf einem Ablauf mit sauberer Buchungsanbindung.",
         fieldSolutions: [
           {
-            title: "Planmäßige PM & Zählerauslöser",
-            detail:
-              "Betriebsstunden, Rundgänge und MaaS-Schwellwerte starten Wartungsaufträge inklusive benötigter Teile automatisch.",
+            title: "Zähler- & Zustandsinstandhaltung",
+            detail: "Präventive und zustandsbasierte Aufträge direkt aus Laufzeiten und MaaS starten.",
           },
           {
-            title: "Anlagen- & Zuschnitt-Konfliktprüfung",
-            detail:
-              "Fertigungs- und Zuschnittaufträge prüfen Live-Wartungsfenster vor verbindlicher Kunden-Terminzusage.",
+            title: "Abgleich mit Anlagenverfügbarkeit",
+            detail: "Wartungskalender der Maschinen prüfen, bevor Lieferzusagen erfolgen.",
           },
           {
-            title: "MRO-Reservierung & Magazinkontrolle",
-            detail:
-              "Trennt freie Regalmengen sauber von Auftragsreservierungen, damit Techniker nie vor leeren Fächern stehen.",
+            title: "MRO-Teilereservierung",
+            detail: "Physische Lagerbestände sauber von laufenden Reparaturreservierungen trennen.",
           },
           {
-            title: "Hallennachweis & Schichtübergabe",
-            detail:
-              "Fotos, LOTO-Protokolle, Kalibrierdaten und echte Arbeits- und Materialkosten bleiben direkt am Auftrag.",
+            title: "Freigabe & Doppel-Abnahme",
+            detail: "LOTO-Isolation, Kalibrierung, Fotos und Zweitunterschrift am Auftrag festhalten.",
           },
         ],
-        regulatoryFocus: [
-          "LOTO-Sicherheitsfreischaltung",
-          "ISO-Betriebsqualität",
-          "Kalibrier-Compliance",
-          "Digitaler Audit-Trail",
-        ],
+        regulatoryFocus: ["LOTO-Schutzisolation", "ISO-Betriebsqualität", "Kalibrierkontrolle", "Digitaler Prüfpfad"],
       },
       "precision-agriculture": {
-        code: "Agrarwirtschaft",
-        title: "Präzisionslandwirtschaft & Agri-Tech",
+        code: "Landwirtschaft",
+        title: "Präzisionslandwirtschaft",
         shortTitle: "Präzisionslandwirtschaft",
-        heroHeadline: ["Kurze saisonale", "Erntefenster sicher in Fahrt halten."],
+        heroHeadline: ["Verteilte Flotten und", "Bewässerung betriebsbereit halten."],
         heroSubtitle:
-          "Koordination von Schwermaschinen-Wartung, Bewässerungstelemetrie, mobilen Teams und Depotversorgung über weitläufige Flächen.",
+          "Überholungen, Pumpenüberwachung, Offline-Teams und regionale Ersatzteillager über Flächen hinweg steuern.",
         sectorContext:
-          "Agrarbetriebe und Genossenschaften haben enge Aussaat- und Erntefenster – jede Verzögerung durch Maschinenausfall oder fehlende Teile gefährdet die Ernte.",
-        transformationThesis:
-          "Gigasys verbindet Geozonen, MaaS-Pumpenüberwachung, qualifikationsgeprüfte mobile Wartung und Bestandsausgabe ohne leere Anfahrten.",
-        benchmarks: [
-          {
-            value: "Offline-App",
-            label: "Erfassung von Runden, Defekten & Teilen auch ohne Mobilfunk auf dem Feld",
-          },
-          {
-            value: "Geofencing",
-            label: "GPS-verifizierte Zeiterfassung und Kontrollpunkte je Schlag",
-          },
-          {
-            value: "MaaS Pumpen",
-            label: "Laufende Überwachung von Bewässerungsdruck, Kühlsilos & Generatoren",
-          },
-        ],
+          "Kurze Saat- und Erntefenster dulden keine ungeplanten Ausfälle. GigaOps verbindet Offline-App-Einsätze mit Pumpen- und Silo-Telemetrie.",
         fieldSolutions: [
           {
-            title: "Fuhrpark- & Anbaugeräte-Instandhaltung",
-            detail:
-              "Vorsaison-Checks, QR-Schadensmeldung und Depot-Bereitstellung benötigter Ersatzteile vor Abfahrt.",
+            title: "Maschinen- & Gerätebereitschaft",
+            detail: "Vorsaison-Prüfungen, QR-Defektmeldung und Ersatzteil-Bereitstellung im Depot.",
           },
           {
-            title: "Remote Bewässerungs- & Pumpen-MaaS",
-            detail:
-              "Erkennt Druckabfall, Kavitation oder Stromausfall sofort und entsendet mobile Mechaniker.",
+            title: "Bewässerungs- & Silo-MaaS",
+            detail: "Druckabfälle, Stromausfälle und Kühltemperaturen aus der Ferne verfolgen.",
           },
           {
-            title: "Saisonale Einsatzplanung & Abrechnung",
-            detail:
-              "Verwaltung von Maschinenscheinen, Geofence-Stempelzeiten und prüffertigen Lohnexporten.",
+            title: "Geofencing-Zeiterfassung",
+            detail: "Qualifikationen und Standort-Stunden je Flurstück präzise dokumentieren.",
           },
           {
-            title: "Waagen- & Silo-Bestandseingang",
-            detail:
-              "Erfassung von Erntequalitäten, Feuchtewerten sowie rückverfolgbare Kühl- und Betriebsmittellager.",
+            title: "Brückenwaage & Silo-Bestand",
+            detail: "Anlieferungsqualitäten, Feuchtewerte und Betriebsmittelbestände sauber verbuchen.",
           },
         ],
-        regulatoryFocus: [
-          "Rückverfolgbare Lebensmittelsicherheit",
-          "Einsatzbereitschaft schwerer Flotten",
-          "Wasser- & Betriebsmitteleinsatz",
-        ],
+        regulatoryFocus: ["Chargen-Rückverfolgbarkeit", "Flottenbereitschaft", "Flächen-Zeiterfassung"],
       },
       "financial-core-banking": {
-        code: "Handel & E-Commerce",
-        title: "E-Commerce, Handel & Filialbestände",
-        shortTitle: "Handel & E-Commerce",
-        heroHeadline: ["Zusagen, was Filialen", "und Verteilzentren liefern können."],
+        code: "Handel & Lager",
+        title: "E-Commerce, Handel & Bestände",
+        shortTitle: "Handel & Lager",
+        heroHeadline: ["Zusagen, was Filialen und", "Hubs verlässlich liefern."],
         heroSubtitle:
-          "Verbindung von GigaCommerce-Katalogen, Echtzeit-ATP-Beständen, Filialtechnik, Teamschichten und Kundenbindung.",
+          "Kataloge, Echtzeit-ATP, Kälteanlagen-Instandhaltung und Omnichannel-Abwicklung auf einem Kern.",
         sectorContext:
-          "Handelsketten balancieren Online-Lieferversprechen gegen Umlagerungen, ausfallende Kühlmöbel, Zuschnittaufträge und wechselnde Filialteams.",
-        transformationThesis:
-          "Gigasys vereint Stück- und Maßzuschnitt-Orders, Echtzeit-ATP, RMA-Retourenprüfung und Filialwartung plus MyPint-Kundenbindung auf einem Kern.",
-        benchmarks: [
-          {
-            value: "Echtzeit-ATP",
-            label: "Sofortige Verfügbarkeitsprüfung über alle Filialen und Lagerzentren",
-          },
-          {
-            value: "Maß & Stück",
-            label: "Unterstützt Standardartikel ebenso wie kundenindividuelle Zuschnitte",
-          },
-          {
-            value: "Einheitliches RMA",
-            label: "Strukturierte Retourenbewertung zurück in den Verkauf oder Ausschuss",
-          },
-        ],
+          "Handelsnetze koordinieren Online-Zusagen, Filialtransfers, Kühlmöbel-Ausfälle und Retouren. GigaOps gleicht Aufträge mit realen Beständen ab.",
         fieldSolutions: [
           {
-            title: "Multi-Lager-ATP & Umlagerung",
-            detail:
-              "Reserviert Ware dynamisch pro Auftrag und gleicht Bestände zwischen Filialen und Hubs ab.",
+            title: "Live-ATP über Standorte",
+            detail: "Bestände dynamisch über Verteilzentren und Filialen hinweg reservieren.",
           },
           {
-            title: "Filial-Klima-, Kühltechnik & Förderer",
-            detail:
-              "Vermeidet Warenverderb durch automatische MaaS-Temperaturwarnungen direkt an Techniker.",
+            title: "Kälte- & Haustechnik-Uptime",
+            detail: "Temperaturabweichungen direkt an zuständige Service-Techniker melden.",
           },
           {
-            title: "Digital Commerce & Kundenbindung",
-            detail:
-              "Steuerung von Preisregeln, Auftragsabwicklung, Benachrichtigungen und Treueprogrammen.",
+            title: "GigaCommerce & Zuschnitt",
+            detail: "Stückartikel neben maßgefertigten Zuschnittaufträgen nahtlos bedienen.",
           },
           {
-            title: "Schichtpläne & Sicherheitsnachweise",
-            detail:
-              "Sicherstellung gültiger Stapler- und Lagerscheine während starker Saisonspitzen.",
+            title: "Geprüfte RMA-Retouren",
+            detail: "Rückläufer sauber bewerten und in Verkaufs- oder Ausschussfächer buchen.",
           },
         ],
-        regulatoryFocus: [
-          "Kühlketten-Integrität",
-          "Steuer- & Währungspräzision",
-          "Dreipunkt-Kreditorenkontrolle",
-        ],
+        regulatoryFocus: ["Kühlketten-Integrität", "Bestandsgenauigkeit", "Dreipunkt-Abgleich"],
       },
       "autonomous-logistics": {
         code: "Logistik",
-        title: "Transport, Häfen & Tiefkühl-Lagerung",
+        title: "Transport, Häfen & Kühlkette",
         shortTitle: "Logistik & Flotte",
-        heroHeadline: ["Jedes Depotfahrzeug", "pünktlich abfahrbereit halten."],
+        heroHeadline: ["Jedes Fahrzeug geprüft und", "einsatzbereit im Depot halten."],
         heroSubtitle:
-          "Tägliche Abfahrtskontrollen, Werkstattbuchten, Reifen-/Teilemagazine, Fahrerpläne und digitale Abliefernachweise (POD) vereint.",
+          "Abfahrtskontrollen, Werkstattbuchung, Teilelager, Fahrerschichten und Liefernachweise verbinden.",
         sectorContext:
-          "Fuhrparks und Terminals verlieren Kapazität, wenn Mängel auf Papier hängen bleiben oder Werkstattverzögerungen Abfahrtszeiten treffen.",
-        transformationThesis:
-          "Gigasys verbindet Fahrermeldung, Werkstattplanung, Barcode-Teileausgabe und Auslieferungsnachweis in einer durchgängigen Zeitachse.",
-        benchmarks: [
-          {
-            value: "Digitale Abfahrtskontrolle",
-            label: "Gemeldete Mängel werden direkt zum eingeplanten Werkstattauftrag",
-          },
-          {
-            value: "Depot-to-POD",
-            label: "Abfahrtsbereitschaft, Cross-Docking und unterschriebener Lieferbeleg",
-          },
-          {
-            value: "Hof-Geofencing",
-            label: "Zonenbasierte Ortung für Auflieger, Container, Krane & Flurförderzeuge",
-          },
-        ],
+          "Fuhrparks verlieren Zeit, wenn Mängelkarten auf Papier liegen bleiben. GigaOps leitet Fahrer-Checks direkt in Werkstatt und Teilelager.",
         fieldSolutions: [
           {
-            title: "Abfahrtskontrollen & Werkstattbuchten",
-            detail:
-              "Wandelt Prüfungsbeanstandungen sauber abgestimmt auf Kilometerstände in Reparaturtermine um.",
+            title: "Abfahrtskontrolle & Mängel",
+            detail: "Beanstandete Fahrzeugprüfungen sofort in priorisierte Werkstatt-Tickets überführen.",
           },
           {
-            title: "Kühlketten-MaaS-Warnungen",
-            detail:
-              "Überwacht Kühlcontainer-Temperaturen unterwegs und startet Gegenmaßnahmen bei Abweichung.",
+            title: "Kühlketten-Alarme",
+            detail: "Temperaturverläufe in Kühlaufliegern überwachen und frühzeitig gegensteuern.",
           },
           {
-            title: "Depot-Ersatzteillager & Beschaffung",
-            detail:
-              "Bestandsführung von Verschleißteilen und Kits inklusive dreifacher Rechnungsprüfung.",
+            title: "Depot-Teilelager & Einkauf",
+            detail: "Reifen, Verschleißkits und Mindestbestände mit sauberer Belegprüfung steuern.",
           },
           {
-            title: "Cross-Dock-Teams & Werkstor-Freigabe",
-            detail:
-              "Zuweisung zertifizierter Kran- und Terminalbediener sowie Protokollierung externer Fahrer.",
+            title: "Hofzonen & Gerätefreigaben",
+            detail: "Zertifizierte Bediener gezielt Kranen und Terminalfahrzeugen zuweisen.",
           },
         ],
-        regulatoryFocus: [
-          "Verkehrssicherheit & Prüfberichte",
-          "GDP-Kühlkettenüberwachung",
-          "Sicherheit für Fremdfirmen auf dem Hof",
-        ],
+        regulatoryFocus: ["Abfahrtskontroll-Nachweise", "Kühlketten-Überwachung", "Hof-Sicherheit"],
       },
       "clean-energy-utilities": {
-        code: "Energie & Versorgung",
-        title: "Energie, Netze & Verteilte Versorger",
-        shortTitle: "Energie & Versorgung",
-        heroHeadline: ["Qualifizierte Teams gezielt", "zu verteilten Netzstörungen leiten."],
+        code: "Energie & Netze",
+        title: "Energie, Netze & Versorger",
+        shortTitle: "Energie & Netze",
+        heroHeadline: ["Qualifizierte Teams gezielt", "zu Netzstörungen senden."],
         heroSubtitle:
-          "Verbindung von Umspannwerk- und Parktelemetrie, räumlichen Netzabschnitten, Hochspannungs-Qualifikationen und Offline-Schaltprotokollen.",
+          "Umspannwerk- und Anlagen-MaaS mit Schaltgenehmigungen, Nachweisen und Offline-Dokumentation.",
         sectorContext:
-          "Netzbetreiber und Erneuerbaren-Portfolios verlieren wertvolle Stunden, wenn unqualifizierte Trupps oder fehlende Schaltgenehmigungen Einsätze blockieren.",
-        transformationThesis:
-          "Gigasys vereint MaaS-Netzüberwachung mit GIS-Trassen, strikten Schaltberechtigungen auf dem Mobilgerät und Offline-Nachweisen.",
-        benchmarks: [
-          {
-            value: "Qualifikations-Gate",
-            label: "Hochspannungserlaubnisse erzwingen gültige Schaltberechtigungen",
-          },
-          {
-            value: "MaaS ROC",
-            label: "Trennt echte Abgangsstörungen von temporären Funkausfällen",
-          },
-          {
-            value: "Offline-Synchronisation",
-            label: "Mitarbeiter protokollieren Mastfotos & Schalthandlungen auch ohne Netz",
-          },
-        ],
+          "Netzeinsätze erfordern sichere Berechtigungen vor Arbeitsantritt. GigaOps prüft Hochspannungs-Nachweise, Sperrgenehmigungen und Rückbau offline.",
         fieldSolutions: [
           {
-            title: "Umspannwerk-, Wind- & Solar-MaaS",
-            detail:
-              "Bündelt den Zustand aller Anlagen, korreliert Alarme und steuert SLA-Eskalationen.",
+            title: "Umspannwerk- & Anlagen-MaaS",
+            detail: "Zustände bündeln und dabei Kommunikationslücken von Netzfehlern trennen.",
           },
           {
-            title: "Freigaben, LOTO & Hochspannungssicherheit",
-            detail:
-              "Schrittweise Freischaltkontrollen und Vier-Augen-Freigabe vor dem Wiederzuschalten.",
+            title: "Schalt- & LOTO-Freigaben",
+            detail: "Freischaltprüfungen und Vier-Augen-Bestätigung vor Zuschaltung erzwingen.",
           },
           {
-            title: "Räumliches Netz & Team-Routing",
-            detail:
-              "Verknüpft Betriebsmittel, Störungsstrecken und Zugangsgenehmigungen mit Einsatzteams.",
+            title: "Geofeld-Routenzuordnung",
+            detail: "Anlagenkorridore und Zufahrtsregeln regionalen Einsatzbereichen zuordnen.",
           },
           {
-            title: "Ersatzteil-Check vor Unwettereinsätzen",
-            detail:
-              "Prüfung von Transformator-Kits und Fahrzeugbeständen inklusive voller Kostenzuordnung.",
+            title: "Ersatzteil- & Fahrzeugcheck",
+            detail: "Transformator-Kits und Fahrzeugbestände vor dem Ausrücken abgleichen.",
           },
         ],
-        regulatoryFocus: [
-          "Hochspannungs-Schaltgenehmigungen",
-          "Schutz kritischer Infrastruktur",
-          "Lückenlose Ausfallprotokolle",
-        ],
+        regulatoryFocus: ["Schaltberechtigungen", "Anlagen-Isolation", "Störungs-Auditpfade"],
       },
       "life-sciences-clinical": {
         code: "Life Sciences",
-        title: "Pharma, Chemie & Gesundheitswesen",
+        title: "Pharma, Chemie & Gesundheit",
         shortTitle: "Life Sciences",
-        heroHeadline: ["Syntheserisiken früh prüfen.", "Jeden Reinraumgang belegen."],
+        heroHeadline: ["Synthesegefahren früh prüfen.", "Jeden Rundgang belegen."],
         heroSubtitle:
-          "SPEED-Prozesssicherheitsscreening gemeinsam mit Kalibrierungsmanagement, Reinraum-Inspektionen, Chargenbelegen und Vier-Augen-Freigabe.",
+          "SPEED-Gefahrenprüfung kombiniert mit Kalibrierung, Reinraum-Checks und doppelter QA-Freigabe.",
         sectorContext:
-          "Pharmabetriebe, CDMOs und Kliniken brauchen lückenlose Nachweisbarkeit – doch thermische Syntheserisiken werden oft erst spät beim Scale-up entdeckt.",
-        transformationThesis:
-          "Gigasys vereint frühes SPEED-Sicherheitsscreening mit kalibrierten GMP-Wartungsplänen, rollenbasierten Signaturen und Reinraum-Protokollen.",
-        benchmarks: [
-          {
-            value: "SPEED-Kern",
-            label: "Thermisches und energetisches Routen-Screening vor dem Pilot-Scale-up",
-          },
-          {
-            value: "4-Augen-QA",
-            label: "Zwingende doppelte E-Signatur bei Kalibrierungs- und Reparaturabschlüssen",
-          },
-          {
-            value: "Audit-Trail",
-            label: "Unveränderliche Zeitstempel zwischen Personen, Zertifikaten, Chargen & Mitteln",
-          },
-        ],
+          "Spät erkannte Reaktionsrisiken verursachen hohen Aufwand. SPEED verlegt die Sicherheitsbewertung an den Schreibtisch – direkt neben GMP-Wartungsnachweise.",
         fieldSolutions: [
           {
-            title: "SPEED Chemische Prozesssicherheit",
-            detail:
-              "Bewertung von Reaktionsenthalpie, Sauerstoffbilanz und Mischgefahren vor Reaktor-Transfer.",
+            title: "SPEED Gefahrenscreening",
+            detail: "Thermische Risiken, Sauerstoffbilanz und Mischgefahren vor dem Pilotbetrieb prüfen.",
           },
           {
-            title: "GMP-Kalibrierung & Reinraum-Rundgänge",
-            detail:
-              "Fristgerechte Prüfmittelüberwachung, Differenzdruckchecks und automatische CAPA-Auslösung.",
+            title: "Gerätekalibrierung & Reinräume",
+            detail: "Kalibrierfristen, Differenzdrücke und Abweichungsmaßnahmen lückenlos führen.",
           },
           {
-            title: "Quarantänebestände & QA-Freigabe",
-            detail:
-              "Hält eingegangene Hilfsstoffe und kritische Teile gesperrt bis zur formalen QA-Signatur.",
+            title: "Quarantäne & QA-Freigabe",
+            detail: "Eingegangene Chargen bis zur doppelten Qualitätsfreigabe sicher sperren.",
           },
           {
-            title: "Versorgungssicherheit in Kliniken",
-            detail:
-              "24/7-MaaS-Überwachung für Kühlapotheken, Unterdruckräume und medizinische Gase.",
+            title: "Klinische Infrastruktur",
+            detail: "Kühlapotheken, Unterdruckräume und medizinische Gasnetze überwachen.",
           },
         ],
-        regulatoryFocus: [
-          "Integrität elektronischer Aufzeichnungen",
-          "Doppelte Qualitätsprüfung",
-          "Kalibrier-Rückverfolgbarkeit",
-          "Prozesssicherheits-Governance",
-        ],
+        regulatoryFocus: ["Aufzeichnungsintegrität", "Duale QA-Freigabe", "Kalibrierhistorie", "Prozesssicherheit"],
       },
     },
   },
   workPage: {
     hero: {
-      eyebrow: "Operative Lösungsblaupausen",
-      headline: ["End-to-End-Workflows für", "physische Betriebsprozesse."],
+      eyebrow: "Betriebsabläufe",
+      headline: ["Durchgängige Prozesse auf", "einem einzigen Register."],
       subtitle:
-        "Erfahren Sie, wie GigaOps Instandhaltung, MaaS-Fernüberwachung, mobile Feld-Apps, Teile­reservierung, Prozesssicherheit und Rechnungsabschluss in einem Datensatz vereint.",
-      ctaLabel: "Live-Workflow kennenlernen",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label: "Ferntransparenz direkt mit der Wartungsausführung gekoppelt",
-        },
-        {
-          value: "99,99 %",
-          label: "Ziel-Verfügbarkeit über alle vernetzten Standorte",
-        },
-      ],
+        "Sehen Sie, wie GigaOps Zustandssignale, Instandhaltung, Lagerbestände, Prozesssicherheit und Buchung verbindet.",
+      ctaLabel: "Vorstellung anfragen",
     },
-    filterEyebrow: "Nach Betriebsbereich filtern",
-    filterHeadline: "Vernetzte Lösungsarchitekturen.",
-    allSectorsLabel: "Alle Branchen",
+    filterEyebrow: "Nach Sektor filtern",
+    filterHeadline: "Durchgängige Abläufe.",
+    allSectorsLabel: "Alle Bereiche",
     sectorLabels: {
-      "Smart Manufacturing": "Smarte Fertigung",
-      "Energy & Utilities": "Energie & Versorgung",
+      "Smart Manufacturing": "Fertigung",
+      "Energy & Utilities": "Energie & Netze",
       "Precision Agriculture": "Präzisionslandwirtschaft",
       "Life Sciences": "Life Sciences",
       "Logistics & Infrastructure": "Logistik & Infrastruktur",
     },
-    frictionLabel: "Beseitigte Reibungsverluste",
-    workflowLabel: "Plattform-Ablauf",
-    bottomEyebrow: "Live-Standort-Walkthroughs",
-    bottomHeadline:
-      "Bringen Sie einen Werksplan, eine Schichtliste und Tools zur Konsolidierung mit.",
-    bottomCta: "Technisches Briefing anfordern",
-    caseStudies: {
+    frictionLabel: "Bisherige Lücke",
+    workflowLabel: "Ausführung in GigaOps",
+    bottomEyebrow: "Technische Vorstellung",
+    bottomHeadline: "Bringen Sie einen Ablauf oder getrennte Werkzeuge zur Prüfung mit.",
+    bottomCta: "Technik kontaktieren",
+    workflows: {
       "connected-order-cut-dispatch": {
-        code: "Fertigung & ERP",
-        clientProfile: "Werkstoff- & Plattenverarbeiter (Multi-Site)",
-        title:
-          "Durchgängige Auftragsabwicklung von Erfassung und Zuschnittplanung bis Maschinenverfügbarkeit, POD und Faktura",
-        duration: "Kern-Blaupause",
-        region: "Globales Branchenpaket",
+        code: "Fertigung & MRP",
+        title: "Vom Auftragseingang über Zuschnitt und Maschinenstatus bis zur Abrechnung",
         challenge:
-          "Kundenaufträge wurden angenommen, ohne Maschinenbelegung, Rohmaterial-Reservierungen oder laufende Wartungsstopps zu prüfen – was zu Verzögerungen führte.",
+          "Aufträge wurden zugesagt, ohne Bestandsreservierung oder geplante Wartungsstopps zu prüfen.",
         execution:
-          "Gigasys verband Auftragserfassung direkt mit ATP-Lagerreservierungen, prüfte Zuschnittkapazitäten gegen Live-Wartungspläne und schloss bis zur mobilen POD-Rechnung ab.",
-        outcomes: [
-          {
-            value: "Ein Datensatz",
-            label: "Auftrag, Zuschnitt, Anlagenstatus & Lieferbeleg teilen denselben Zustand",
-          },
-          {
-            value: "Zuschnitt + Stück",
-            label: "Maßgenaue Jobs direkt gegen reservierten Plattenbestand gebucht",
-          },
-          {
-            value: "Standort-agil",
-            label: "Per Konfiguration rasch auf weitere Niederlassungen skalierbar",
-          },
+          "GigaOps koppelt Bestellungen an ATP-Fächer, prüft den Anlagenstatus vor Zuschnittfreigabe, erfasst Liefernachweise und bucht zentral.",
+        controls: [
+          "Ein Status über Auftrag, Zuschnitt, Anlage & Nachweis",
+          "Reservierung für Stückware & Maßzuschnitte",
+          "Einheitliche Standortkonfiguration",
         ],
       },
       "maas-telemetry-dispatch": {
-        code: "MaaS-Monitoring",
-        clientProfile: "Verteilte Industrie- & Versorgungsnetze",
-        title:
-          "Hardware-agnostisches MaaS zur präzisen Trennung von Anlagendefekten und Verbindungsrauschen",
-        duration: "MaaS-Blaupause",
-        region: "Multi-Site ROC",
+        code: "MaaS Telemetrie",
+        title: "Hardware-agnostisches MaaS trennt Defekte sauber von Verbindungsabbrüchen",
         challenge:
-          "Kurze Paketverluste an entfernten Gateways lösten Alarmfluten aus, in denen echte Lagerschäden oder Druckabfälle bis zum Ausfall untergingen.",
+          "Kurze Gateway-Aussetzer erzeugten Meldungsfluten und überdeckten reale Drift an Lagern oder Drücken.",
         execution:
-          "Lese-Edge-Kollektoren mit lokaler Zwischenspeicherung, Signalaktualitätsprüfung und Haltedauer-Regeln speisen SLA-geführte Wartungsaufträge.",
-        outcomes: [
-          {
-            value: "24/7 ROC",
-            label: "Flottentransparenz trennt Maschinenzustand von veralteten Signalen",
-          },
-          {
-            value: "Lokaler Puffer",
-            label: "Kein Datenverlust bei instabilen Weitverkehrsverbindungen",
-          },
-          {
-            value: "SLA-Uhren",
-            label: "Automatische Quittierung, Schichteskalation & Revisionsprotokolle",
-          },
+          "Lesende Edge-Sammler puffern Ausfälle lokal, trennen Signalaktualität vom Maschinenzustand und leiten echte Fehler gezielt weiter.",
+        controls: [
+          "Aktualität getrennt vom Anlagenzustand",
+          "Lokale Pufferung über WAN-Unterbrechungen",
+          "Protokollierte Eskalation & Bestätigung",
         ],
       },
       "cmms-loto-workforce-handback": {
-        code: "Anlage & Sicherheit",
-        clientProfile: "Hochdurchsatz-Produktionscampus",
-        title:
-          "Geschlossener Störungsprozess vom anmeldefreien QR-Scan über qualifikationsgeprüftes LOTO bis zur Vier-Augen-Rückgabe",
-        duration: "Plattform-Nachweis",
-        region: "Enterprise-Werk",
+        code: "Anlage & Schutz",
+        title: "QR-Meldung bis qualifikationsgeprüftes LOTO und digitale Vier-Augen-Abnahme",
         challenge:
-          "Störungen liefen über informelle Chats, Einsätze gingen an nicht zertifiziertes Personal und Reparaturen schlossen ohne Ersatzteilbelege.",
+          "Meldungen liefen informell per Chat, während Teilebuchungen und Abnahmen lückenhaft blieben.",
         execution:
-          "GigaOps Maintenance mit Qualifikationsprüfung, MRO-Reservierung, LOTO-Freischaltprotokoll und Zweitunterschrift beim Abschluss.",
-        outcomes: [
-          {
-            value: "Qualifikations-Gate",
-            label: "Abgelaufene Sicherheitszertifikate sperren den Arbeitsstart automatisch",
-          },
-          {
-            value: "QR bis Abschluss",
-            label: "Anmeldefreie Störungserfassung direkt verknüpft mit Lagerentnahme",
-          },
-          {
-            value: "4-Augen-Signatur",
-            label: "Zweite Bestätigung vor Anlagenwiederanlauf permanent archiviert",
-          },
+          "QR-Erfassung löst qualifikationsgeprüfte Aufträge mit MRO-Teilereservierung, LOTO-Schritten und Doppel-Signatur aus.",
+        controls: [
+          "Abgelaufene Nachweise stoppen den Arbeitsbeginn",
+          "Ersatzteilreservierung fest je Reparatur",
+          "Vier-Augen-Prüfung vor Anlagenneustart",
         ],
       },
       "frontline-offline-field-execution": {
-        code: "Agrar & Außendienst",
-        clientProfile: "Flächendeckende Agrar- & Netz-Dienstleister",
-        title:
-          "Online- & Offline-Workflows für Rundgänge, Geofence-Zeiterfassung und Lagerbewegungen in Funklöchern",
-        duration: "Frontline Mobile",
-        region: "Feld & Werk",
+        code: "Feld-Mobilität",
+        title: "Online- und Offline-App für Rundgänge, Geofencing-Stempel und Entnahme",
         challenge:
-          "Teams in Pumpenhäusern, Untergeschossen und ländlichen Gebieten verloren Stunden durch manuelle Nachträge wegen fehlendem Mobilfunk.",
+          "Teams in Kellern oder Außenflächen verloren Daten oder übertrugen Zettel nach Schichtende.",
         execution:
-          "Gigasys Frontline Mobile mit verlustfreier lokaler Warteschlange, Barcode-Scan, GPS-Stempel, Fotos und klarer Server-Quittierung.",
-        outcomes: [
-          {
-            value: "Praxiserprobt",
-            label: "Rundgänge, Aufträge, Stempel, Lager, Zähler & Abnahmen in einer App",
-          },
-          {
-            value: "100 % haltbar",
-            label: "Offline-Buchungen bleiben transparent bis zur Serverannahme gesichert",
-          },
-          {
-            value: "Geofenced",
-            label: "Arbeitszeiten zuverlässig gegen physische Werkszonen validiert",
-          },
+          "Frontline Mobile puffert Prüfrundgänge, Geofence-Zeiten, Barcode-Ausgaben und Fotos lokal bis zur Serverbestätigung.",
+        controls: [
+          "Rundgänge, Teile, Stempel & Signatur in einer App",
+          "Sichtbarer Sync-Status für Einsatzkräfte",
+          "Standortgeprüfte Zeiterfassung am Auftrag",
         ],
       },
       "speed-pharma-route-safety": {
-        code: "Pharma & Sicherheit",
-        clientProfile: "Wirkstoffsynthese (API) & Biopharma-F&E",
-        title:
-          "Frühes Prozesssicherheits-Screening am Schreibtisch vereint mit GMP-Kalibrierfreigabe",
-        duration: "SPEED + GMP",
-        region: "Regulierte Labore",
+        code: "Pharma & Schutz",
+        title: "SPEED Sicherheitsscreening am Schreibtisch neben GMP-Kalibrierung & QA",
         challenge:
-          "Thermische Durchgeh-Risiken zeigten sich oft erst kurz vor dem Pilotmaßstab, während Messgeräte-Kalibrierungen außerhalb der QA-Akte lagen.",
+          "Thermische Risiken fielen spät beim Scale-up auf, während Kalibrierungen außerhalb der QA lagen.",
         execution:
-          "SPEED-Risikobewertung für Chemiker kombiniert mit Kalibrierplänen, Quarantäne-Freigaben und E-Signatur-Umschlägen in GigaOps.",
-        outcomes: [
-          {
-            value: "Desk-Gate",
-            label: "Energetik & Sauerstoffbilanz noch vor dem Pilotbetrieb geprüft",
-          },
-          {
-            value: "QA-Freigabe",
-            label: "Quarantäneware bleibt gesperrt bis zur doppelten Freigabe",
-          },
-          {
-            value: "Rückverfolgbar",
-            label: "Kalibrierscheine dauerhaft direkt am jeweiligen Messmittel verankert",
-          },
+          "SPEED bewertet Synthesegefahren vor dem Labor und bindet Ergebnisse direkt an Kalibrierpläne, Sperrlager und QA-Signaturen.",
+        controls: [
+          "Thermische & energetische Vorab-Prüfung",
+          "Quarantänebestand bis QA-Freigabe gesperrt",
+          "Kalibrierhistorie direkt je Gerät geführt",
         ],
       },
       "self-service-erp-connectors": {
         code: "Kern-Integration",
-        clientProfile: "Multi-Site-Unternehmensgruppe",
-        title:
-          "Self-Service-Konnektivität für nahtlose Rücksynchronisation vom Werk in die Konzernfinanzen",
-        duration: "Integrationsschicht",
-        region: "Enterprise Core",
+        title: "Self-Service-Konnektoren halten Werkausführung und Finanzbuchhaltung synchron",
         challenge:
-          "Eine moderne Betriebssoftware neben bestehenden Finanzbuchhaltungen erforderte bisher teure Spezial-Middleware je neuem Werk.",
+          "Jedes neue Depot oder Werk zog eigene Integrationsprojekte zur Anbindung der Buchhaltung nach sich.",
         execution:
-          "Gesteuerter Connector Hub für APIs, Dateien, Webhooks und lokale Werksagenten mit Feldvorschau, Allowlists und Fehler-Replay.",
-        outcomes: [
-          {
-            value: "Self-Service",
-            label: "Administratoren prüfen Mappings und starten fehlgeschlagene Jobs selbst neu",
-          },
-          {
-            value: "Einheitlicher Stack",
-            label: "Neue Fabriken schnell über wiederverwendbare Flows anbinden",
-          },
-          {
-            value: "Abgestimmt",
-            label: "Arbeitsstunden, Material und Belege fließen revisionssicher ins ERP",
-          },
+          "Der Connector Hub koppelt APIs, Dateien, Webhooks und lokale Agenten inklusive Vorschau, Allowlists und Wiederholungslauf.",
+        controls: [
+          "Admin-Vorschau & erneutes Abspielen bei Fehlern",
+          "Wiederverwendbare Vorlagen für neue Werke",
+          "Abgestimmte Arbeits-, Material- & Belegjournale",
         ],
       },
     },
   },
   blogPage: {
     hero: {
-      eyebrow: "Gigasys Blog & Perspektiven",
-      headline: ["Praxisnahe Impulse für", "verlässliche Industriebetriebe."],
+      eyebrow: "Notizen & Perspektiven",
+      headline: ["Praxisnotizen für", "industrielle Abläufe."],
       subtitle:
-        "Kompakte Fachartikel über Monitoring-as-a-Service (MaaS), Anlagenzuverlässigkeit, Offline-Mobilität, Prozesssicherheit und Enterprise AI.",
-      ctaLabel: "MaaS-Lösung ansehen",
-      stats: [
-        { value: "MaaS", label: "Perspektiven zur Zustandsüberwachung als Service" },
-        { value: "Betrieb", label: "Praxisberichte zu Wartung, Mobil, Safety & KI" },
-      ],
+        "Kompakte Beiträge zu MaaS-Telemetrie, Offline-Zuverlässigkeit, Qualifikationssperren und Synthesesicherheit.",
+      ctaLabel: "MaaS ansehen",
     },
-    eyebrow: "Fachbeiträge",
-    headline: "Aktuelle Analysen & Fähigkeitsberichte.",
+    eyebrow: "Perspektiven",
+    headline: "Betriebsnotizen.",
     allCategoriesLabel: "Alle",
     categoryLabels: {
       "MaaS & Telemetry": "MaaS & Telemetrie",
       "Plant Reliability": "Anlagenzuverlässigkeit",
-      "Field Mobility": "Feldmobilität",
-      "Enterprise AI": "Enterprise AI",
+      "Field Mobility": "Feld-Mobilität",
+      "Enterprise AI": "Unternehmens-KI",
     },
-    takeawaysHeading: "Zentrale Erkenntnisse",
-    hideSummary: "Zusammenfassung ausblenden",
-    showSummary: "Kernaussagen",
-    bottomEyebrow: "MaaS & Plattform-Fähigkeiten vertiefen",
-    bottomHeadline:
-      "Erfahren Sie, wie Gigasys MaaS werksübergreifende Verfügbarkeit stärkt.",
-    bottomCta: "Mit unserem Team sprechen",
+    takeawaysHeading: "Kernpunkte",
+    hideSummary: "Ausblenden",
+    showSummary: "Punkte lesen",
+    bottomEyebrow: "Plattformprüfung",
+    bottomHeadline: "Prüfen Sie, wie GigaOps zu Ihren Anlagen und Abläufen passt.",
+    bottomCta: "Team kontaktieren",
     posts: {
       "maas-monitoring-strategic-capability": {
-        publishedDate: "Dezember 2026",
-        readTime: "4 Min. Lesezeit",
-        title:
-          "Warum Monitoring-as-a-Service (MaaS) der schnellste Weg zu werksübergreifender Transparenz ist",
+        title: "Monitoring-as-a-Service ohne Eingriff in Werkssteuerungen",
         excerpt:
-          "Viele Konzerne schieben kontinuierliche Zustandsüberwachung aus Angst vor Systemumbauten auf. Eigenständiges MaaS liefert sofortige Diagnose und SLA-Klarheit.",
+          "Lesende Telemetrie-Adapter erfassen Verschleiß frühzeitig und lassen lokale Sicherheitsfunktionen unangetastet.",
         keyTakeaways: [
-          "Trennt echte Maschinenschäden sauber von kurzzeitigen Gateway-Unterbrechungen.",
-          "Belässt Not-Aus- und Sicherheitsverriegelungen strikt in den lokalen Steuerungen.",
-          "Leitet verifizierte Vorfälle direkt in Wartungsaufträge und Ersatzteilbuchungen.",
+          "Trennt Maschinenschäden sauber von Verbindungsabbrüchen am Gateway.",
+          "Belässt Not-Halt-Logik vollständig in den lokalen Steuerungen.",
+          "Verknüpft bestätigte Störungen direkt mit Aufträgen und Ersatzteilen.",
         ],
-        author: "Gigasys MaaS & Operations Team",
       },
       "skill-gated-safety-execution": {
-        publishedDate: "Dezember 2026",
-        readTime: "3 Min. Lesezeit",
-        title:
-          "Unqualifizierte Arbeitseinsätze durch automatische Zertifikatsprüfung verhindern",
+        title: "Qualifikations- und Freigabeschranken vor Arbeitsbeginn",
         excerpt:
-          "Die Prüfung aktueller LOTO- und Hochspannungsnachweise vor Arbeitsbeginn schützt Mitarbeiter, erhält Garantien und vereinfacht Sicherheitsaudits.",
+          "Prüfen Sie LOTO- und Hochspannungsnachweise automatisch bei jeder Zuweisung.",
         keyTakeaways: [
-          "Automatische Qualifikationsprüfung blockiert unbefugten Aufgabenstart.",
-          "Schichtbücher und Fremdfirmen-Freigaben direkt an der Anlagenakte.",
-          "Geofence-Zeiterfassung koppelt Stunden sauber an aktive Arbeitsaufträge.",
+          "Blockiert den Start, sobald erforderliche Nachweise abgelaufen sind.",
+          "Hält Schichtbücher und Fremdfirmen-Freigaben an derselben Stelle.",
+          "Verbindet standortgeprüfte Arbeitszeiten direkt mit dem Auftrag.",
         ],
-        author: "Gigasys Workforce & Safety Praxis",
       },
       "honest-offline-frontline-sync": {
-        publishedDate: "November 2026",
-        readTime: "4 Min. Lesezeit",
-        title:
-          "Ehrliche Offline-Mobilität entwickeln, der Werkstattteams wirklich vertrauen",
+        title: "Verlässliche Offline-Warteschlangen für Keller und Außenflächen",
         excerpt:
-          "Techniker in Untergeschossen und Außenstationen brauchen Apps, die Eingaben zuverlässig lokal sichern und erst nach Serverbestätigung als übertragen markieren.",
+          "Transparente Warteschlangen sichern Prüfnachweise offline und bestätigen den Empfang nach Verbindungsaufbau.",
         keyTakeaways: [
-          "Transparente Warteschlangen trennen Entwürfe klar von bestätigten Buchungen.",
-          "Barcode- und QR-Scans verhindern Eingabefehler unter Zeitdruck.",
-          "Beweisfotos und E-Signaturen bleiben dauerhaft am Auftrag gebunden.",
+          "Klare Statusanzeige verhindert unbemerkten Datenverlust.",
+          "Barcode- und QR-Scans schließen Verwechslungen bei Ersatzteilen aus.",
+          "Fotos, Messwerte und Signaturen bleiben am Vorgang gebunden.",
         ],
-        author: "Gigasys Frontline Mobile Gruppe",
       },
       "four-eyes-equipment-handback": {
-        publishedDate: "November 2026",
-        readTime: "3 Min. Lesezeit",
-        title:
-          "Wiederanlauf-Risiken durch doppelte elektronische Abnahme ausschalten",
+        title: "Doppelte elektronische Abnahme vor dem Wiederanlauf",
         excerpt:
-          "Vor Rückgabe gewarteter Produktions- oder Pharmaanlagen braucht es abgeschlossene Checklisten, gebuchte Teile und eine formale zweite Unterschrift.",
+          "Bündeln Sie Abschlusslisten, verbrauchte Teile und Zweitfreigabe in einem Ablauf.",
         keyTakeaways: [
-          "Checklisten, Messwerte, Teileausgaben und Doppelsignatur auf einer Ansicht.",
-          "Vermeidet nachträgliche Dokumentenzusammenstellung vor Audits.",
-          "Erfasst reale Arbeits- und Materialkosten exakt in der Lebenszyklusakte.",
+          "Erfasst Listen, Teileentnahme und zwei Signaturen gemeinsam.",
+          "Verringert nachträgliche Dokumentenzusammenstellung für Audits.",
+          "Dokumentiert reale Lohn- und Materialkosten am Lebenslauf.",
         ],
-        author: "Gigasys Asset Reliability Team",
       },
       "unifying-plant-maintenance-and-production": {
-        publishedDate: "Oktober 2026",
-        readTime: "5 Min. Lesezeit",
-        title:
-          "Instandhaltungsstatus mit Lieferzusagen und Anlagenkapazität abstimmen",
+        title: "Wartungskalender mit Fertigung und Auslieferung abstimmen",
         excerpt:
-          "Liefertermine platzen, wenn der Vertrieb geplante Stillstände oder Teileengpässe nicht sieht. Echtzeit-Transparenz verbindet Zusage und Hallenrealität.",
+          "Vermeiden Sie Lieferengpässe durch Echtzeitabgleich von Maschinenverfügbarkeit und Bestand.",
         keyTakeaways: [
-          "Auftragsannahme prüft Maschinenstatus und Materialverfügbarkeit zeitgleich.",
-          "Zählertrigger warnen Planer frühzeitig vor drohenden Terminverschiebungen.",
-          "Nahtlose ERP-Synchronisation verhindert manuelle Doppelerfassung.",
+          "Auftragsannahme prüft Anlagenzustand und Bestandsreservierung gemeinsam.",
+          "Zählermeldungen warnen Planer früh vor Konflikten.",
+          "Connector Hub hält Finanzsysteme automatisch aktuell.",
         ],
-        author: "Gigasys Enterprise Integration Praxis",
       },
       "grounded-voice-ai-enterprise-ops": {
-        publishedDate: "Oktober 2026",
-        readTime: "4 Min. Lesezeit",
-        title:
-          "SOP-basierte Sprach-KI unter 500 ms für Industrie- und Servicebetrieb",
+        title: "Dokumentgestützte Betriebs-KI mit menschlicher Freigabe",
         excerpt:
-          "Reaktionsschnelle Sprachassistenten lösen Bestandsabfragen und Ersttriage in Echtzeit – strikt gestützt auf freigegebene Dokumente unter Teamleiter-Aufsicht.",
+          "Unterstützt Teams auf Grundlage interner SOPs, während Änderungen stets autorisiert werden.",
         keyTakeaways: [
-          "Streaming-Spracharchitektur hält Latenzen für flüssige Gespräche unter 500 ms.",
-          "Jede genannte Anleitung verweist eindeutig auf geprüfte interne SOPs.",
-          "Live-Mithören erlaubt jederzeitige Übernahme bei komplexen Fällen.",
+          "Stützt Aussagen ausschließlich auf geprüfte Handbücher und Bestände.",
+          "Bietet Live-Gesprächsaufsicht und sofortige Übergabe.",
+          "Protokolliert Anfragen und Freigaben lückenlos.",
         ],
-        author: "Gigasys Applied AI Praxis",
       },
     },
   },
   insightsPage: {
     hero: {
-      eyebrow: "Plattform-Fähigkeiten & Architektur-Briefs",
-      headline: ["Ingenieursdisziplin von der", "Telemetrie bis zur Abnahme."],
+      eyebrow: "Architektur-Notizen",
+      headline: ["Designentscheidungen hinter", "GigaOps und MaaS."],
       subtitle:
-        "Technische Leitfäden zur Trennung von Zustand und Signalaktualität im MaaS, ehrlichen Offline-Synchronisation, frühen Sicherheit und skalierbaren Branchenpaketen.",
-      ctaLabel: "Produktfähigkeiten ansehen",
-      stats: [
-        { value: "MaaS 24/7", label: "Zustandsintelligenz & SLA-Governance" },
-        { value: "99,99 %", label: "Verfügbarkeits-SLA für Werksanwendungen" },
-      ],
+        "Technische Prinzipien zu lesender Edge-Sammlung, transparenten Offline-Warteschlangen, Reservierungen und Sicherheitsschranken.",
+      ctaLabel: "Produkte ansehen",
     },
-    eyebrow: "Fähigkeits-Briefings",
-    headline: "Architekturprinzipien & operative Leitfäden.",
+    eyebrow: "Architektur",
+    headline: "Systemprinzipien.",
     allCategoriesLabel: "Alle",
     categoryLabels: {
       "MaaS & Telemetry": "MaaS & Telemetrie",
       "Mobile & Field": "Mobil & Feld",
-      "Unified Operations": "Unified Operations",
-      "Safety & AI": "Safety & KI",
+      "Unified Operations": "Einheitlicher Betrieb",
+      "Safety & AI": "Sicherheit & KI",
     },
-    guaranteesHeading: "Zentrale Systemgarantien",
-    hideGuarantees: "Garantien ausblenden",
-    showGuarantees: "Garantien lesen",
-    bottomEyebrow: "Technische Evaluierung",
-    bottomHeadline:
-      "Vereinbaren Sie einen auf Ihren Anlagenpark und Ihre Abläufe zugeschnittenen Walkthrough.",
-    bottomCta: "Walkthrough buchen",
+    guaranteesHeading: "Kontrollmechanismen",
+    hideGuarantees: "Ausblenden",
+    showGuarantees: "Mechanismen ansehen",
+    bottomEyebrow: "Architektur-Gespräch",
+    bottomHeadline: "Vereinbaren Sie eine technische Durchsprache Ihrer Systemlandschaft.",
+    bottomCta: "Gespräch vereinbaren",
     papers: {
       "maas-condition-vs-freshness": {
-        issueCode: "MaaS-Brief",
-        publishedDate: "2026",
-        readTime: "8 Min. Lesezeit",
-        title:
-          "Warum Leitwarten Anlagengesundheit strikt von Datenaktualität trennen müssen",
+        issueCode: "MaaS-Notiz",
+        title: "Anlagenzustand sauber von Signalaktualität trennen",
         thesisQuote:
-          "Einen stummen Sensor als ‚gesund‘ anzuzeigen verdeckt Ausfälle; ein offline gegangenes Gateway als ‚Explosion‘ zu werten verursacht teure Fehlfahrten.",
+          "Ein stummer Sensor ist weder gesund noch defekt – er ist veraltet bis zur Wiederverbindung.",
         abstract:
-          "Technischer Leitfaden zur Trennung von schreibgeschützter Edge-Pufferung, Erkennung veralteter Signale und Zustandsregeln bei voller SPS-Autonomie.",
+          "Wie Edge-Pufferung, Verzögerungsprüfung und Mehrsignalregeln Abweichungen ohne SPS-Eingriff isolieren.",
         keyFindings: [
-          "Explizite Veraltens-Status verhindern trügerisch grüne Dashboards bei Netzausfall.",
-          "Lokales Store-and-Forward sichert Messwellen und Spitzenwerte durch Ausfälle.",
-          "Korrelierte Vorfallsbündelung stoppt Alarmfluten bei sauberer Eskalation.",
+          "Klare Veraltet-Markierungen verhindern falsche Grün-Meldungen bei Netzausfall.",
+          "Lokale Pufferung bewahrt Messverläufe über Verbindungsunterbrechungen hinweg.",
+          "Verwandte Meldungen werden zu einem klaren Störungsfall verdichtet.",
         ],
-        authors: "Gigasys Systems & Telemetrie-Architektur",
       },
       "configurable-industry-packs": {
-        issueCode: "Plattform-Guide",
-        publishedDate: "2026",
-        readTime: "9 Min. Lesezeit",
-        title:
-          "Ein konfigurierbarer Kern für Werke, Logistikdepots und Labore",
+        issueCode: "Plattform-Notiz",
+        title: "Ein konfigurierbarer Kern für Werke, Depots und Labore",
         thesisQuote:
-          "Fabriken, Frachtdepots und Labore teilen dieselben Grundmechaniken – Auftrag, Team, Bestand, Beleg – nur Vokabular und Freigaben ändern sich.",
+          "Standorte teilen dieselbe Mechanik – Arbeit, Team, Bestand, Nachweis – nur Regeln und Begriffe variieren.",
         abstract:
-          "Wie die Trennung von mandantenisoliertem Betriebskern und Metadaten-Branchenpaketen standortübergreifende Systemzersplitterung beseitigt.",
+          "Die Trennung von mandantensicherem Kern und konfigurierbaren Metadaten verhindert Systemwildwuchs.",
         keyFindings: [
-          "Standortbezogene Terminologie passt sich Werk, Hof, Klinik oder Lager an.",
-          "Metadaten-Erweiterungen entwickeln Datenerfassung ohne Code-Abspaltung fort.",
-          "Connector Hub belässt bestehende Konzern-ERPs als führendes Buchungssystem.",
+          "Terminologie passt sich nahtlos an Fertigung, Agrar, Versorgung und Labore an.",
+          "Regeln wachsen ohne Code-Duplizierung mit dem Standort mit.",
+          "Connector Hub belässt die führende Buchhaltung unverändert im bestehenden ERP.",
         ],
-        authors: "Gigasys Plattform-Engineering",
       },
       "frontline-offline-integrity": {
-        issueCode: "Mobile-Architektur",
-        publishedDate: "2026",
-        readTime: "7 Min. Lesezeit",
-        title:
-          "Deterministische Offline-Warteschlangen auf dem Shopfloor ohne Datenverlust",
+        issueCode: "Mobilitäts-Notiz",
+        title: "Deterministische Offline-Queues ohne stillen Datenverlust",
         thesisQuote:
-          "Eine Offline-App darf niemals behaupten, ein Werk hätte eine Materialbuchung empfangen, während drei Etagen tiefer der Funk abgerissen ist.",
+          "Mobile Software darf einen lokalen Entwurf niemals als serverseitig verbucht darstellen.",
         abstract:
-          "Architekturprinzipien hinter Gigasys Frontline: Qualifikations-Gates, QR-Scan-Verifizierung, Geofencing und eindeutige Sync-Quittungen.",
+          "Prinzipien hinter Qualifikationssperren, Barcode-Erkennung, Geofence-Zeiten und Synchronisationsquittung.",
         keyFindings: [
-          "Lokale Warteschlangen zeigen präzise den Aussteh-Status bis zur Serverquittung.",
-          "Barcode-Scans vermeiden fehlerhafte Freitextauswahl unter Zeitdruck.",
-          "Pflichtprüfung von Sicherheitszertifikaten vor Öffnen gefährlicher Arbeitsschritte.",
+          "Ausstehender Sync-Status bleibt sichtbar bis zur Kernbestätigung.",
+          "QR/Barcode-Erfassung vermeidet Fehlgriffe bei Anlagen und Ersatzteilen.",
+          "Nachweisprüfungen schalten geschützte Arbeitsschritte automatisch frei.",
         ],
-        authors: "Gigasys Frontline Mobile Gruppe",
       },
       "speed-process-safety-desk": {
-        issueCode: "Life Sciences Brief",
-        publishedDate: "2026",
-        readTime: "10 Min. Lesezeit",
-        title:
-          "Prozesssicherheit nach links verlagern: Desk-Screening vor dem Reaktor",
+        issueCode: "Sicherheits-Notiz",
+        title: "Synthesegefahren vor dem Kilo-Labor am Schreibtisch prüfen",
         thesisQuote:
-          "Thermische Instabilität erst im Technikumsmaßstab zu bemerken kostet Monate; frühes Desk-Screening erkennt Gefahren bei noch variabler Synthese.",
+          "Frühe Prüfung erkennt thermische Instabilität, solange Synthesewege noch flexibel anpassbar sind.",
         abstract:
-          "Wie Pharma- und Chemieteams SPEED zusammen mit GMP-Kalibrierung und Vier-Augen-Abnahmen auf einer Plattform kombinieren.",
+          "Verknüpfung von SPEED-Energetikprüfungen mit Kalibrierung, Quarantänelager und QA-Abnahme.",
         keyFindings: [
-          "Einheitliche Stoessel-, Enthalpie- und Sauerstoffbilanz-Prüfungen für F&E-Routen.",
-          "Frühe Markierung risikoreicher Stufen für gezielte Kalorimetrie-Versuche.",
-          "Quarantäne-Freigaben sperren Chargen sauber bis zum formalen QA-Beschluss.",
+          "Standardisierte Bewertung von Thermik, Sauerstoffbilanz und Unverträglichkeiten.",
+          "Stoffbilanzen und Prozesskennzahlen gemeinsam im Dossier.",
+          "Sperrbestände werden strikt bis zur doppelten QA-Freigabe gehalten.",
         ],
-        authors: "Gigasys Life Sciences & Safety Gruppe",
       },
       "unified-order-to-cash-mrp": {
-        issueCode: "Supply & MRP",
-        publishedDate: "2026",
-        readTime: "8 Min. Lesezeit",
-        title:
-          "Phantom-Reservierungen zwischen Vertrieb, MRP-Zuschnitt und MRO-Lager stoppen",
+        issueCode: "Versorgungs-Notiz",
+        title: "Doppelvergabe von Lagerbeständen zwischen Fertigung und Wartung stoppen",
         thesisQuote:
-          "Ein Lagerfach, das zugleich einem Eilauftrag und einem Notfallstillstand versprochen wird, legt garantiert einen von beiden lahm.",
+          "Ein Teil, das gleichzeitig einer Eilreparatur und einem Kundenauftrag zugesagt wird, stoppt einen davon.",
         abstract:
-          "Integration von festen Auftragsreservierungen, Echtzeit-ATP, Wartungskalender-Prüfung und strukturierter Retourenbewertung.",
+          "Harte Fachreservierungen, ATP-Abgleich mit Wartungskalendern und Dreipunkt-Einkaufskontrolle.",
         keyFindings: [
-          "Unveränderliches Materialbuch trennt Regalmengen sauber von Auftragsbindungen.",
-          "MRP prüft Anlagenwartungspläne vor Freigabe neuer Fertigungsaufträge.",
-          "Dreipunkt-Wareneingangsprüfung verhindert ungeprüfte Lieferantenrechnungen.",
+          "Lagerbuchung trennt physischen Bestand strikt von reservierten Aufträgen.",
+          "MRP berücksichtigt geplante Anlagenstillstände vor Freigabe.",
+          "Dreipunktkontrolle verhindert unbemerkte Abweichungen auf Rechnungen.",
         ],
-        authors: "Gigasys Supply-Chain-Engineering",
       },
       "bounded-voice-ai-ops": {
-        issueCode: "Applied AI Note",
-        publishedDate: "2026",
-        readTime: "7 Min. Lesezeit",
-        title:
-          "Operative Sprach-KI unter 500 ms mit klaren Tool-Grenzen und Eskalation",
+        issueCode: "KI-Notiz",
+        title: "Betriebs-KI mit klaren Werkzeug-Grenzen und Live-Übergabe",
         thesisQuote:
-          "Nützliche Betriebs-KI beschleunigt SOP-Suche und Störungsannahme unter einer halben Sekunde, überlässt kritische Änderungen aber dem Menschen.",
+          "Betriebs-KI beschleunigt die Suche und Vorauswahl, während die Entscheidungsbefugnis beim Menschen bleibt.",
         abstract:
-          "Entwurfsmuster für Giga AI mit Echtzeit-Anbindung an Artikelkataloge, Telefonie, Supervisor-Mithören und Freigabe-Gates.",
+          "Muster für SOP-gestützte Auskunft, Gesprächskontrolle und ausdrückliche Genehmigungsschritte.",
         keyFindings: [
-          "Streaming-Sprachpipeline hält Antwortzeiten unter 500 Millisekunden.",
-          "Jeder Lösungshinweis stützt sich auf freigegebene Unternehmensdokumente.",
-          "Flüstermodus ermöglicht lückenlose Aufsicht und Übernahme im Gespräch.",
+          "Bezieht Antworten ausschließlich aus geprüften Dokumenten und Lagerdaten.",
+          "Leiter verfolgen Gespräche live und übernehmen bei Bedarf sofort.",
+          "Kritische Schreibvorgänge erfordern explizite Freigabe.",
         ],
-        authors: "Gigasys AI & Applied Intelligence",
       },
     },
   },
   careersPage: {
     hero: {
-      eyebrow: "Karriere bei Gigasys Technologies",
-      headline: ["Systeme entwickeln, die echte", "Weltwirtschaft in Bewegung halten."],
+      eyebrow: "Karriere",
+      headline: ["Software bauen für den", "physischen Betrieb."],
       subtitle:
-        "Verstärken Sie unsere Teams für Plattform-Engineering, MaaS-Telemetrie, Qualitätssicherung, Produkt und Applied AI.",
-      ctaLabel: "Offene Stellen ansehen",
-      stats: [
-        { value: "Hyderabad", label: "Zentraler Produkt- & Engineering-Standort (Hybrid)" },
-        { value: "USA · Indien", label: "Internationale Zusammenarbeit & Wirkung" },
-      ],
+        "Verstärken Sie unsere Teams in Hyderabad für Telemetrie, Offline-Mobile, Kernprozesse und Prozesssicherheit.",
+      ctaLabel: "Offene Positionen",
     },
     culture: {
-      eyebrow: "Engineering-Kultur",
-      headline: ["Präzises Handwerk für", "langfristige Zuverlässigkeit."],
-      body: "Jedes System, das wir ausliefern, unterstützt Techniker in der Halle, Operatoren in Leitwarten und Disponenten. Wir schätzen klare Architektur, belastbare Verträge und Eigenverantwortung.",
+      eyebrow: "Ingenieurkultur",
+      headline: ["Klare Architektur und", "direkte Verantwortung."],
+      body: "Unsere Systeme unterstützen Techniker an Anlagen, Betriebsleiter und Labore. Wir legen Wert auf saubere Verträge, verlässliche Offline-Prozesse und direkte Zusammenarbeit mit den Anwendern.",
       points: [
-        "Direkte Zusammenarbeit mit Betriebs-, Sicherheits- und Werksleitern",
-        "Autonome Produkt- und MaaS-Telemetrie-Squads mit hoher Verantwortung",
-        "Direkte Prüfung Ihrer Bewerbung durch unsere technischen Leiter",
+        "Direkter Austausch zwischen Entwicklung, Produkt und Werksteams",
+        "Klare Verantwortung in den Bereichen GigaOps, MaaS und Mobile",
+        "Direkte Prüfung jeder Bewerbung durch die Entwicklungsleitung",
       ],
-      imageAlt: "Zusammenarbeit der Feld- und Engineering-Teams bei Gigasys",
+      imageAlt: "Zusammenarbeit der Gigasys-Teams",
     },
     areas: [
       {
-        name: "Plattform-Engineering",
-        detail:
-          "Entwicklung skalierbarer, auditierbarer Systeme für Instandhaltung, Lager, Personal und Finanzen.",
+        name: "Plattform-Entwicklung",
+        detail: "Entwickeln Sie nachvollziehbare Module für Instandhaltung, Lager, Teams und Finanzen.",
       },
       {
-        name: "MaaS & Edge-Telemetrie",
-        detail:
-          "Hochzuverlässige Datenerfassung, Korrelation und Leitwarten-Workflows.",
+        name: "MaaS-Telemetrie",
+        detail: "Arbeiten Sie an Edge-Erfassung, Regelauswertung und Fernüberwachungs-Workflows.",
       },
       {
-        name: "Qualitäts-Engineering (QA)",
-        detail:
-          "Absicherung geschäftskritischer Invarianten bei Bestand, Sicherheitssignaturen und Offline-Sync.",
+        name: "Qualitätssicherung",
+        detail: "Prüfen Sie Bestandsintegrität, Sicherheitsabläufe, Offline-Queues und Mobile.",
       },
       {
         name: "Produkt & Analyse",
-        detail:
-          "Übersetzung realer Werks-, Depot- und Laborengpässe in intuitiv nutzbare Workflows.",
+        detail: "Übersetzen Sie Engpässe aus Werken und Laboren in klare Systemabläufe.",
       },
       {
-        name: "Enterprise Solutions",
-        detail:
-          "Partnerschaft mit Industrieleitern zur Modernisierung der Anlagenzuverlässigkeit.",
+        name: "Implementierung",
+        detail: "Konfigurieren Sie Branchenvorlagen und ERP-Konnektoren gemeinsam mit Kunden.",
       },
       {
-        name: "Applied AI",
-        detail:
-          "Umsetzung SOP-fundierter Sprachassistenz und geschützter Automatisierung.",
+        name: "Angewandte KI",
+        detail: "Entwickeln Sie SOP-gestützte Auskunfts- und Triage-Funktionen auf Kerndaten.",
       },
     ],
     openingsSection: {
-      eyebrow: "Offene Positionen",
-      headline: "Aktuelle Einstiegsmöglichkeiten in Hyderabad.",
-      emailGeneralCv: "Initiativbewerbung per E-Mail",
+      eyebrow: "Offene Stellen",
+      headline: "Aktuelle Positionen in Hyderabad.",
+      emailGeneralCv: "Initiativbewerbung senden",
       applyNow: "Jetzt bewerben",
-      bottomHeadline: "Sie suchen eine Rolle abseits der ausgeschriebenen Profile?",
-      bottomPrefix: "Senden Sie Ihren Lebenslauf direkt an unser Recruiting-Team unter",
-      bottomCta: "Recruiting kontaktieren",
-      emailSubjectGeneral: "Initiativbewerbung — Gigasys Technologies",
+      bottomHeadline: "Interesse an einer anderen technischen Rolle?",
+      bottomPrefix: "Senden Sie Ihre Unterlagen direkt an",
+      bottomCta: "Kontakt aufnehmen",
+      emailSubjectGeneral: "Bewerbung — Gigasys Technologies",
       applySubjectPrefix: "Bewerbung — ",
       applyBodyGreeting: "Hallo Gigasys Recruiting-Team,",
     },
     openings: {
       mern: {
-        title: "MERN-Stack-Entwickler (m/w/d)",
+        title: "MERN Stack Engineer",
         team: "Engineering",
         location: "Hyderabad · Hybrid",
         type: "Vollzeit",
-        summary:
-          "Architektur zentraler Betriebsmodule für Wartungsausführung, Einsatzplanung, Bestandskontrolle und Audit-Trails.",
+        summary: "Kernmodule für Instandhaltung, Einsatzplanung, Bestandskontrolle und Prüfpfade entwickeln.",
       },
       qa: {
-        title: "QA-Ingenieur (m/w/d)",
+        title: "QA Engineer",
         team: "Qualität",
         location: "Hyderabad · Hybrid",
         type: "Vollzeit",
-        summary:
-          "End-to-End-Testautomatisierung für Bestandsintegrität, Checklisten, SLA-Abläufe und mobile Zuverlässigkeit.",
+        summary: "Bestandsgenauigkeit, Sicherheitschecks, Freigaben und Offline-Sync testen und automatisieren.",
       },
       ba: {
-        title: "Business Analyst (m/w/d)",
+        title: "Business Analyst",
         team: "Produkt",
         location: "Hyderabad · Hybrid",
         type: "Vollzeit",
-        summary:
-          "Strukturierung klarer digitaler Arbeitsabläufe gemeinsam mit Leitern aus Fertigung, Energie und Pharma.",
+        summary: "Mit Betriebsteams in Fertigung, Versorgung und Pharma klare Abläufe gestalten.",
       },
       hr: {
-        title: "HR Generalist (m/w/d)",
-        team: "People Operations",
+        title: "HR Generalist",
+        team: "Personalwesen",
         location: "Hyderabad",
         type: "Vollzeit",
-        summary:
-          "Steuerung von technischem Recruiting, Onboarding und Personalbetrieb an unseren wachsenden Standorten.",
+        summary: "Recruiting, Onboarding und Organisation am Standort Hyderabad leiten.",
       },
       sales: {
-        title: "Enterprise Account Executive (m/w/d)",
-        team: "Go-to-Market",
-        location: "Hyderabad · Reisebereitschaft",
+        title: "Enterprise Account Executive",
+        team: "Vertrieb",
+        location: "Hyderabad · Reisetätigkeit",
         type: "Vollzeit",
-        summary:
-          "Gewinnung von Industriekunden in Fertigung und Energie mit Fokus auf messbare Anlagenverfügbarkeit.",
+        summary: "Technische Evaluierungen von GigaOps und MaaS bei Industriekunden begleiten.",
       },
       aiml: {
-        title: "AI / ML-Ingenieur (m/w/d)",
-        team: "Applied AI",
+        title: "AI / ML Engineer",
+        team: "Angewandte KI",
         location: "Hyderabad · Hybrid",
         type: "Vollzeit",
-        summary:
-          "Entwicklung dokumentengestützter Wissenssuche, Sprachtriage und Fehlerklassifizierung auf Basis freigegebener SOPs.",
+        summary: "SOP-gestützte Informationssuche und Störungsklassifizierung entwickeln.",
       },
     },
   },
   aboutPage: {
     hero: {
-      eyebrow: "Über Gigasys Technologies",
-      headline: ["Zuverlässigkeits-Engineering", "für Werke und Flotten."],
+      eyebrow: "Über Gigasys",
+      headline: ["Fokussierte Betriebssoftware", "aus den USA und Indien."],
       subtitle:
-        "Gigasys Technologies Inc (USA) und Gigasys Technologies Pvt Ltd (Indien) entwickeln MaaS-Monitoring, GigaOps, Offline-Mobilität und SPEED-Prozesssicherheit.",
-      ctaLabel: "GigaOps & MaaS entdecken",
-      stats: [
-        { value: "USA & Indien", label: "Standorte Dover, DE (USA) & Hyderabad (Indien)" },
-        { value: "MaaS 24/7", label: "Kontinuierliche Anlagentelemetrie & SLA-Steuerung" },
-      ],
+        "Gigasys Technologies Inc (Dover, DE) und Gigasys Technologies Pvt Ltd (Hyderabad) entwickeln GigaOps, MaaS, Frontline Mobile und SPEED.",
+      ctaLabel: "Produkte ansehen",
     },
     principles: {
-      eyebrow: "Wie wir bauen & liefern",
-      headline: ["Mit genau der Akte starten,", "die vor Ort am schwersten zu führen ist."],
-      body: "Industriebetriebe verwalten Wartung, Schichtpläne, Teile, Einkauf und Laborsicherheit oft in getrennten Programmen. Gigasys Technologies ersetzt isolierte Tabellen durch konfigurierbare Module und bindet führende Finanzsysteme sauber an.",
+      eyebrow: "Ansatz",
+      headline: ["Beim Kernregister ansetzen,", "das jeder Standort braucht."],
+      body: "Werke, Depots und Labore führen Instandhaltung, Schichten, Ersatzteile, Einkauf und Prozesssicherheit häufig getrennt. Gigasys konsolidiert die Ausführung sauber auf einer Plattform bei durchgängiger Anbindung an die Unternehmensbuchhaltung.",
     },
-    metrics: [
-      {
-        value: "MaaS 24/7",
-        label: "Eigenständige oder gekoppelte Zustandsüberwachung über verteilte Werke",
-      },
-      {
-        value: "99,99 %",
-        label: "Enterprise-Verfügbarkeits-SLA für unternehmenskritischen Betrieb",
-      },
-      {
-        value: "Offline-bereit",
-        label: "Belastbare Teamausführung in Funklöchern mit quittierter Rückmeldung",
-      },
-      {
-        value: "USA · Indien",
-        label: "Entwicklungs- und Lieferzentren in Dover (Delaware) & Hyderabad",
-      },
-    ],
     hubs: [
       {
-        title: "Hauptsitz & Commercial Operations Dover",
+        title: "Unternehmenssitz Dover",
         location: "USA · Gigasys Technologies Inc",
-        focus:
-          "Executive-Partnerschaften, nordamerikanische Kundenimplementierungen, Governance und SLA-Management.",
+        focus: "Unternehmensführung, kommerzielle Steuerung und nordamerikanische Partnerschaften.",
       },
       {
-        title: "Engineering-, MaaS- & KI-Zentrum Hyderabad",
+        title: "Entwicklungszentrum Hyderabad",
         location: "Indien · Gigasys Technologies Pvt Ltd",
-        focus:
-          "Kernentwicklung GigaOps, MaaS-Telemetrielabore, Frontline-Mobile-Teams, SPEED-Sicherheit und 24/7-Betrieb.",
+        focus: "GigaOps-Plattform, MaaS-Telemetrie, Frontline Mobile und SPEED Sicherheitssysteme.",
       },
     ],
     charterChapter: {
-      chapterCode: "Operating Charter",
-      domainLabel: "Transatlantische Produkt- und Lieferkooperation USA & Indien",
-      headline: ["Produktpräzision gepaart mit", "operativer Umsetzungskraft."],
+      chapterCode: "Betriebsmodell",
+      domainLabel: "USA & Indien Zusammenarbeit",
+      headline: ["Je Standort angepasst.", "Über Standorte verbunden."],
       summary:
-        "Jede Einführung startet mit strukturierter Standortaufnahme – Abbau überflüssiger Insellösungen, Anbindung bewährter Finanzbücher und Aufbau sauberer Prozesse.",
-      metrics: [
-        { value: "99,99 %", label: "Angestrebte Plattformverfügbarkeit für Produktionsstandorte" },
-        { value: "Site Agile", label: "Schnelle Multi-Site-Rollouts über Metadatenkonfiguration" },
+        "Jede Einführung beginnt mit dem Ablösen fragmentierter Einzellisten, der Buchhaltungsanbindung sowie dem Einsatz von Mobil- und Telemetriefunktionen.",
+      capabilities: [
+        "US-Hauptsitz in Dover verbunden mit dem Entwicklungszentrum in Hyderabad",
+        "Einheitliche Metadaten-Konfiguration wächst sauber mit weiteren Werken",
       ],
-      ctaLabel: "Unsere Teams kennenlernen",
+      ctaLabel: "Kontakt aufnehmen",
     },
     orgSection: {
-      eyebrow: "Unsere Engineering-Organisation",
-      headline: "Ausgerichtet auf Bediener, Planer und Werksleiter.",
-      engageTeam: "Team einbinden",
+      eyebrow: "Entwicklungsteams",
+      headline: "Aufgebaut rund um Bediener, Planer und Anlagenverantwortliche.",
+      engageTeam: "Kontakt",
     },
     teams: [
       {
         name: "Produktarchitektur",
-        role: "Fähigkeitsgrenzen & Branchenlösungen",
-        focus:
-          "Definition klarer Arbeitsabläufe, Verantwortlichkeiten, Compliance-Spuren und einheitlicher Abschlussbelege.",
+        role: "Kernabläufe & Branchenvorlagen",
+        focus: "Definiert Zuständigkeiten, Sicherheitsregeln und Abnahmenachweise je Prozess.",
       },
       {
-        name: "Plattform & MaaS-Engineering",
-        role: "Core SaaS, Telemetrie & Sicherheit",
-        focus:
-          "Mandantentrennung, unveränderliche Bücher, Edge-Pufferung, Self-Service-Integration und 99,99 % Laufzeit.",
+        name: "Plattform & MaaS Engineering",
+        role: "SaaS-Kern, Telemetrie & Sicherheit",
+        focus: "Entwickelt Mandantentrennung, Bestandsjournale, Edge-Puffer und Connector Hub.",
       },
       {
-        name: "Frontline Mobile & Offline",
-        role: "Ausführung am Einsatzort",
-        focus:
-          "Deterministische Online-/Offline-Workflows für Rundgänge, Teileausgabe, Geofence-Stempel und Signaturen.",
+        name: "Frontline Mobile",
+        role: "Online- & Offline-App",
+        focus: "Bietet verlässliche Rundgänge, Barcode-Entnahmen, Zeiterfassung und Signaturen.",
       },
       {
-        name: "Implementierung & Beratung",
-        role: "Von der Analyse bis zum Go-Live",
-        focus:
-          "Direkte Begleitung in Werken, Depots und Laboren bis zur vollständigen systemischen Übernahme.",
+        name: "Kundeneinführung",
+        role: "Analyse bis Werkstart",
+        focus: "Erfasst bestehende Abläufe, richtet Branchenpakete ein und bindet ERP-Systeme an.",
       },
     ],
   },
   contactPage: {
     hero: {
-      eyebrow: "Kontakt zu Gigasys Technologies",
-      headline: ["Bringen Sie ein Werk, einen Prozess", "und Tools zum Vereinfachen mit."],
+      eyebrow: "Kontakt",
+      headline: ["Teilen Sie uns einen Ablauf", "oder Standort zur Prüfung mit."],
       subtitle:
-        "Wenden Sie sich an Gigasys Technologies Inc in Dover (USA) oder Gigasys Technologies Pvt Ltd in Hyderabad (Indien). Direkt erreichbar unter connect@gigasystech.com oder +91-6303162096.",
+        "Erreichen Sie Gigasys Technologies in Dover (USA) oder Hyderabad (Indien) über connect@gigasystech.com oder +91-6303162096.",
     },
     form: {
-      eyebrow: "Direkte Projektanfrage",
-      headline: "Standort-Walkthrough oder Demo anfordern.",
-      focusLabel: "Gewünschter Schwerpunkt",
+      eyebrow: "Technische Vorstellung",
+      headline: "Demo oder Erstgespräch anfragen.",
+      focusLabel: "Themenschwerpunkt",
       practiceOptions: [
         "GigaOps Betriebsplattform",
         "Monitoring-as-a-Service (MaaS)",
         "Frontline Mobile Offline-App",
-        "SPEED Prozesssicherheits-Screening",
-        "Unified Core & Konnektor-Integration",
+        "SPEED Prozesssicherheit",
+        "Betriebskern & ERP-Anbindung",
         "Giga AI & Digital-Suite",
       ],
-      nameLabel: "Ihr Name *",
+      nameLabel: "Name *",
       namePlaceholder: "Vor- und Nachname",
-      orgLabel: "Unternehmen / Werk",
-      orgPlaceholder: "Organisation",
+      orgLabel: "Unternehmen",
+      orgPlaceholder: "Firma / Werk",
       emailLabel: "Geschäftliche E-Mail *",
       emailPlaceholder: "sie@unternehmen.de",
-      scopeLabel: "Standorte, Anlagen & operative Ziele",
-      scopePlaceholder:
-        "Schildern Sie kurz, ob Sie GigaOps Instandhaltung, MaaS-Telemetrie, Frontline Mobile oder SPEED prüfen...",
-      submitBtn: "Anfrage vorbereiten & per E-Mail senden",
+      scopeLabel: "Standorte & Ziele",
+      scopePlaceholder: "Beschreiben Sie kurz die Funktionen oder Abläufe, die Sie prüfen möchten...",
+      submitBtn: "Anfrage vorbereiten",
       submitted: {
-        badge: "Briefing vorbereitet",
+        badge: "Anfrage bereit",
         thankYouPrefix: "Vielen Dank, ",
         bodyPart1: "Ihre Anfrage zum Bereich ",
         bodyForOrgPrefix: "für ",
-        bodyPart2:
-          "ist bereit. Sie können unserem Engineering-Team direkt schreiben unter ",
-        bodyPart3: "oder anrufen unter ",
-        resetBtn: "Weitere Anfrage erstellen",
+        bodyPart2: "ist vorbereitet. Sie erreichen unser Team direkt unter ",
+        bodyPart3: "oder telefonisch unter ",
+        resetBtn: "Neue Anfrage",
         emailSubjectPrefix: "Anfrage: ",
       },
     },
     hubs: [
       {
-        region: "Hauptsitz Vereinigte Staaten",
+        region: "US-Hauptsitz",
         city: "Dover, Delaware",
         entity: "Gigasys Technologies Inc",
         address: "8 The Green, Suite B, Dover, DE 19901, USA",
         officeSuffix: " Büro",
       },
       {
-        region: "Entwicklungs- & Betriebszentrum Indien",
+        region: "Entwicklungsstandort Indien",
         city: "Hyderabad, Indien",
         entity: "Gigasys Technologies Pvt Ltd",
         address:

@@ -1,13 +1,12 @@
 import { CORE_PRODUCTS, MAAS_CAPABILITIES, MOBILE_JOURNEYS } from "@/data/productsData";
 import { SERVICE_PRACTICES } from "@/data/servicesData";
 import { INDUSTRY_SECTORS } from "@/data/industriesData";
-import { CASE_STUDIES } from "@/data/workData";
+import { WORKFLOW_BLUEPRINTS } from "@/data/workData";
 import { BLOG_POSTS } from "@/data/blogData";
 import { RESEARCH_PAPERS } from "@/data/insightsData";
 import { CAREER_AREAS, JOB_OPENINGS } from "@/data/careersData";
 import {
   ABOUT_CAMPUS_HUBS,
-  ABOUT_DELIVERY_METRICS,
   ABOUT_TEAMS,
   CONTACT_HUBS,
 } from "@/data/aboutData";
@@ -41,18 +40,17 @@ function indexByKey<T, K extends string, V>(
 
 export const en: TranslationBundle = {
   meta: {
-    siteTitle:
-      "Gigasys Technologies — GigaOps Platform, MaaS, Frontline Mobile & Enterprise Consulting",
+    siteTitle: "Gigasys Technologies — GigaOps Platform, MaaS & Enterprise Operations",
     pageTitles: {
-      "/": "Gigasys Technologies — GigaOps Platform, MaaS, Frontline Mobile & Enterprise Consulting",
-      "/products": "Products & MaaS Platform | Gigasys Technologies",
-      "/services": "Enterprise Services & Consulting | Gigasys Technologies",
+      "/": "Gigasys Technologies — GigaOps Platform, MaaS & Enterprise Operations",
+      "/products": "Products & MaaS | Gigasys Technologies",
+      "/services": "Services & Capabilities | Gigasys Technologies",
       "/industries": "Industries | Gigasys Technologies",
-      "/work": "Solutions | Gigasys Technologies",
-      "/blog": "Blog & Perspectives | Gigasys Technologies",
-      "/insights": "Capability Briefings | Gigasys Technologies",
+      "/work": "Operational Workflows | Gigasys Technologies",
+      "/blog": "Notes & Perspectives | Gigasys Technologies",
+      "/insights": "Architecture Notes | Gigasys Technologies",
       "/careers": "Careers | Gigasys Technologies",
-      "/about": "Who We Are | Gigasys Technologies",
+      "/about": "About | Gigasys Technologies",
       "/contact": "Contact | Gigasys Technologies",
     },
   },
@@ -62,7 +60,7 @@ export const en: TranslationBundle = {
       products: "Products",
       services: "Services",
       industries: "Industries",
-      solutions: "Solutions",
+      solutions: "Workflows",
       blog: "Blog",
       careers: "Careers",
       about: "About",
@@ -81,144 +79,115 @@ export const en: TranslationBundle = {
     languageAria: "Select language",
     menuAria: "Toggle navigation menu",
     mega: {
-      productsEyebrow: "Operations Platform & MaaS",
-      productsHeadline:
-        "Delivering unified reliability across plants, assets, and crews.",
+      productsEyebrow: "Platform & Capabilities",
+      productsHeadline: "One operational foundation for physical industry.",
       productsSummary:
-        "Integrated operations software paired with continuous MaaS monitoring, offline mobile execution, and chemistry safety.",
-      productsCta: "Explore all products",
+        "Maintenance, telemetry, offline mobile execution, and process safety in one system.",
+      productsCta: "Explore products",
       productItems: [
         {
           title: "GigaOps Operations Platform",
           tag: "Core Platform",
-          summary:
-            "Unified asset maintenance, workforce scheduling, inventory, manufacturing, and operational finance.",
+          summary: "Maintenance, workforce, inventory, production, and site compliance.",
         },
         {
           title: "MaaS Remote Monitoring",
-          tag: "Flagship Capability",
-          summary:
-            "Continuous equipment telemetry, automated fault correlation, and 24/7 portfolio dispatch.",
+          tag: "Telemetry",
+          summary: "Read-only equipment signals separated from link dropouts.",
         },
         {
-          title: "Frontline Mobile Execution",
+          title: "Frontline Mobile App",
           tag: "Field App",
-          summary:
-            "Offline-resilient rounds, work orders, barcode stores issues, and four-eyes digital sign-off.",
+          summary: "Online and offline rounds, spares issues, and e-signatures.",
         },
         {
           title: "SPEED Process Safety",
           tag: "Life Sciences",
-          summary:
-            "Early synthesis route hazard and thermal risk screening before plant scale-up.",
+          summary: "Early synthesis route hazard and thermal risk screening.",
         },
         {
           title: "Giga AI & Voice Agents",
           tag: "Assisted AI",
-          summary:
-            "Sub-500ms grounded voice assistance with live call supervision and human approval gates.",
+          summary: "SOP-grounded procedure lookup under human approval.",
         },
         {
-          title: "GigaCommerce & CRM Suite",
-          tag: "Digital Products",
-          summary:
-            "Catalog pricing, order fulfillment, revenue operations, and omnichannel communications.",
+          title: "GigaCommerce, CRM & TextFly",
+          tag: "Digital Suite",
+          summary: "B2B ordering, pipeline tracking, and auditable messaging.",
         },
       ],
-      servicesEyebrow: "Value Delivery & MaaS",
-      servicesHeadline:
-        "Configure faster. Monitor continuously. Deliver measurable uptime.",
+      servicesEyebrow: "Implementation & MaaS",
+      servicesHeadline: "Configure cleanly. Integrate what you keep.",
       servicesSummary:
-        "Enterprise discovery, multi-site configuration, managed remote asset monitoring, and seamless integration into existing systems.",
-      servicesCta: "Explore all services",
+        "Operational discovery, multi-site configuration, edge telemetry, and ERP sync.",
+      servicesCta: "Explore services",
       serviceItems: [
         {
-          title: "MaaS & Remote Operations",
-          tag: "MaaS Capability",
-          summary:
-            "Standalone remote asset monitoring or full integration into maintenance and crew scheduling.",
+          title: "Monitoring-as-a-Service (MaaS)",
+          tag: "Telemetry",
+          summary: "Standalone condition monitoring or automated work order dispatch.",
         },
         {
-          title: "Giga AI & Assisted Intelligence",
-          tag: "Enterprise AI",
-          summary:
-            "Private operational retrieval and sub-500ms voice triage anchored strictly on verified SOPs.",
+          title: "Applied AI & Assisted Triage",
+          tag: "Giga AI",
+          summary: "Grounded procedure lookup and call supervision with human sign-off.",
         },
         {
-          title: "Enterprise Core & Integration",
+          title: "Operations Core & Integration",
           tag: "Unified Core",
-          summary:
-            "Configurable industry deployments connected cleanly to trusted corporate systems of record.",
+          summary: "Site workflows aligned cleanly with existing financial systems.",
         },
         {
-          title: "Asset Maintenance & Frontline Mobile",
-          tag: "Plant & Field",
-          summary:
-            "Preventive schedules, safety permits, LOTO controls, QR fault intake, and mobile crew workflows.",
+          title: "Asset Maintenance & Mobile",
+          tag: "EAM & App",
+          summary: "Preventive meters, LOTO permits, QR intake, and offline mobile.",
         },
         {
           title: "Inventory, MRP & Fulfillment",
           tag: "Supply Chain",
-          summary:
-            "Real-time ATP reservations, multi-site transfers, production planning, and dispatch confirmation.",
+          summary: "Stock reservations, cut-shop schedules, and purchasing control.",
         },
         {
-          title: "Safety, Compliance & Assurance",
+          title: "Process Safety & Assurance",
           tag: "Governance",
-          summary:
-            "SPEED chemistry safety checks, geofenced controls, e-signatures, and tamper-evident audit logs.",
+          summary: "SPEED chemistry screening, geofenced checks, and dual sign-off.",
         },
       ],
       industriesEyebrow: "Industry Solutions",
-      industriesHeadline:
-        "Purpose-configured for industrial sites and essential sectors.",
+      industriesHeadline: "Structured for plants, fields, depots, and labs.",
       industriesSummary:
-        "Manufacturing, agriculture, utilities, logistics, retail distribution, and life sciences running on one cohesive enterprise core.",
+        "Sector templates adapting terminology, permits, and rules cleanly per facility.",
       industriesCta: "View all industries",
       industryItems: [
-        { title: "Discrete & Process Manufacturing", tag: "Flagship Pack" },
-        { title: "Precision Agriculture & Agri-Tech", tag: "Distributed Fields" },
-        { title: "E-Commerce & Multi-Site Retail", tag: "Store & DC Ops" },
-        { title: "Transport, Fleet & Cold Chain", tag: "Fleet & Depots" },
-        { title: "Energy & Distributed Utilities", tag: "Grid & MaaS" },
-        { title: "Pharmaceuticals & Life Sciences", tag: "SPEED & Quality" },
+        { title: "Discrete & Process Manufacturing", tag: "Manufacturing" },
+        { title: "Precision Agriculture & Agri-Tech", tag: "Agriculture" },
+        { title: "E-Commerce & Multi-Site Retail", tag: "Retail & Stock" },
+        { title: "Transport, Fleet & Cold Chain", tag: "Logistics" },
+        { title: "Energy, Grid & Distributed Utilities", tag: "Energy" },
+        { title: "Pharmaceuticals & Healthcare", tag: "Life Sciences" },
       ],
     },
   },
   ticker: [
-    "Monitoring-as-a-Service (MaaS) · Continuous Equipment Visibility & SLA Dispatch",
-    "GigaOps Operations Platform · Maintenance, Workforce, Inventory & MRP",
-    "Frontline Mobile App · Resilient Online & Offline Field Execution",
-    "SPEED Process Safety · Early Route Hazard Screening for Life Sciences",
-    "Giga AI · Grounded Sub-500ms Operational Voice & Triage Assistance",
-    "Enterprise Integration · Synchronized Multi-Site Governance · 99.99% SLA",
+    "GigaOps Operations Platform · Maintenance, Workforce, Inventory & Production",
+    "Monitoring-as-a-Service (MaaS) · Edge Telemetry & Fault Triage",
+    "Frontline Mobile · Online & Offline Field Execution",
+    "SPEED Process Safety · Early Route Hazard Screening",
+    "Giga AI · Grounded Operational Assistance Under Human Review",
+    "Enterprise Integration · Synchronized Multi-Site Governance",
   ],
-  clients: {
-    ariaLabel: "Global Enterprise Clients Across United States, Japan, and China",
-    eyebrow: "Global Client Footprint · United States · Japan · China",
-    headline: "Built for global industrial and enterprise leaders.",
-    subcopy:
-      "Trusted architectures aligned for high-uptime production, energy, and multi-site industrial corridors worldwide.",
-    regions: {
-      "United States": "United States",
-      Japan: "Japan",
-      China: "China",
-    },
-  },
   footer: {
     eyebrow: "Gigasys Technologies",
-    headline:
-      "Operational visibility, MaaS telemetry, and connected enterprise delivery.",
+    headline: "Unified software for industrial operations.",
     description:
-      "Delivering scalable asset monitoring, mobile execution, safety screening, and unified operations software across global sites.",
-    cta: "Schedule Executive Briefing",
+      "Connect maintenance, edge telemetry, mobile field work, process safety, and inventory across global sites.",
+    cta: "Schedule Walkthrough",
     brandName: "Gigasys Technologies",
     usEntity: "United States — Gigasys Technologies Inc",
     usAddress: "8 The Green, Suite B, Dover, DE 19901, USA",
     inEntity: "India — Gigasys Technologies Pvt Ltd",
     inAddress:
       "103, New Mark House, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
-    followUs: "Follow us on",
     columns: [
       {
         heading: "Platform & Products",
@@ -234,7 +203,7 @@ export const en: TranslationBundle = {
         heading: "Capabilities & Sectors",
         links: [
           "Monitoring-as-a-Service (MaaS)",
-          "Enterprise Core & Connectors",
+          "Operations Core & Connectors",
           "Asset Maintenance & Mobile",
           "Smart Manufacturing",
           "Life Sciences & Pharma",
@@ -242,54 +211,46 @@ export const en: TranslationBundle = {
       },
       {
         heading: "Company",
-        links: ["About Gigasys", "Solutions", "Blog", "Careers", "Contact"],
+        links: ["About", "Workflows", "Blog", "Careers", "Contact"],
       },
     ],
     copyright:
       "Gigasys Technologies Inc · Gigasys Technologies Pvt Ltd. All rights reserved.",
-    slaBadge: "99.99% Availability SLA",
     securityBadge: "Enterprise Security & Governance",
   },
   heroControls: {
-    pauseHero: "Pause hero cinema",
-    playHero: "Play hero cinema",
-    pauseAmbient: "Pause ambient video",
-    playAmbient: "Play ambient video",
-    selectMandate: "Select mandate",
+    pauseHero: "Pause hero video",
+    playHero: "Play hero video",
+    pauseAmbient: "Pause video",
+    playAmbient: "Play video",
+    selectMandate: "Select view",
   },
   home: {
-    topStrip:
-      "GigaOps Platform · MaaS Monitoring · Frontline Mobile · Enterprise Integration",
-    heroCtaPrimary: "Explore GigaOps & Products",
-    heroCtaSecondary: "Inspect Consulting & MaaS",
+    topStrip: "GigaOps · MaaS · Frontline Mobile · SPEED Safety",
+    heroCtaPrimary: "Explore GigaOps",
+    heroCtaSecondary: "View Capabilities",
     chapterNav: {
       maas: "MaaS Monitoring",
       core: "Operations Core",
       mobile: "Maintenance & Mobile",
-      industries: "Industry Solutions",
-      safetyAi: "SPEED & Giga AI",
+      industries: "Industries",
+      safetyAi: "SPEED & AI",
       scrollToExplore: "Scroll to explore",
     },
     mandate: {
-      eyebrow: "Our Operating Mandate",
+      eyebrow: "Design Principle",
       quote:
-        "“Configure the operation once. Never force a plant, crew, or depot to run four tools for one shared job.”",
+        "“Run one shared operational record across assets, crews, inventory, and finance—configured cleanly for each site.”",
       attribution: "— Gigasys Technologies · Dover & Hyderabad",
       headlineLines: [
-        "Real-time monitoring and",
-        "operational discipline for",
-        "essential enterprises.",
+        "Operational software built",
+        "for plants, fields,",
+        "and laboratories.",
       ],
-      body: "Gigasys Technologies delivers Monitoring-as-a-Service (MaaS), the GigaOps operations platform, offline-capable mobile execution, and SPEED process safety across the United States and India—connecting cleanly to existing systems while giving operational leaders measurable visibility.",
-      stats: [
-        { value: "MaaS 24/7", label: "Remote Condition Monitoring" },
-        { value: "99.99%", label: "Platform Availability SLA" },
-        { value: "Offline Ready", label: "Field Mobility & e-Sign-Off" },
-        { value: "US · India", label: "Dover & Hyderabad Delivery" },
-      ],
+      body: "GigaOps brings equipment maintenance, remote MaaS monitoring, offline frontline mobility, supply reservations, and process safety together while keeping your existing financial systems synchronized.",
     },
     stickySectionSubtitle:
-      "Delivering measurable operational value across remote MaaS monitoring, asset reliability, frontline mobile workflows, and enterprise integration.",
+      "Every capability runs on a shared data core with clear permissions, audit history, and site-level configuration.",
     stickyInspectCta: "Inspect Capability",
     heroPhrases: HOME_HERO_PHRASES,
     videoChapters: HOME_VIDEO_CHAPTERS.map((c) => ({
@@ -297,7 +258,7 @@ export const en: TranslationBundle = {
       domainLabel: c.domainLabel,
       headline: c.headline,
       summary: c.summary,
-      metrics: c.metrics,
+      capabilities: c.capabilities,
       ctaLabel: c.ctaLabel,
     })),
     stickyPractices: HOME_STICKY_PRACTICES.map((s) => ({
@@ -306,42 +267,31 @@ export const en: TranslationBundle = {
       headline: s.headline,
       description: s.description,
       deliverables: s.deliverables,
-      impactMetric: s.impactMetric,
-      impactLabel: s.impactLabel,
+      focusNote: s.focusNote,
     })),
     blueprintsSection: {
-      eyebrow: "Solution Blueprints",
-      headlineLines: ["Proven operational paths", "from alarm to ledger."],
-      cta: "All Operational Workflows",
+      eyebrow: "Operational Workflows",
+      headlineLines: ["Connected execution from", "signal to close-out."],
+      cta: "View All Workflows",
       dispatches: HOME_FIELD_DISPATCHES.map((d) => ({
         code: d.code,
         title: d.title,
         summary: d.summary,
-        metric: d.metric,
+        flow: d.flow,
       })),
     },
   },
   productsPage: {
     hero: {
-      eyebrow: "MaaS Monitoring & Enterprise Platform",
-      headline: ["Monitor continuously.", "Deliver measurable uptime."],
+      eyebrow: "Products & Platform Architecture",
+      headline: ["Built for continuous", "operational control."],
       subtitle:
-        "Gigasys Technologies combines hardware-agnostic Monitoring-as-a-Service (MaaS), unified operational management, offline mobile workflows, and chemical safety screening on one enterprise foundation.",
-      ctaLabel: "Request Capability Demo",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label: "Standalone or workflow-linked condition monitoring",
-        },
-        {
-          value: "Offline Ready",
-          label: "Verified mobile execution across zero-signal zones",
-        },
-      ],
+        "Explore GigaOps modules spanning MaaS remote telemetry, maintenance, offline mobile, SPEED safety screening, and integrated B2B tools.",
+      ctaLabel: "Request Walkthrough",
     },
     portfolioSection: {
-      eyebrow: "Product Architecture Portfolio",
-      headline: ["Systems built for operations,", "telemetry, and crew speed."],
+      eyebrow: "Product Portfolio",
+      headline: ["Focused systems working", "from a single core."],
     },
     products: indexByKey(
       CORE_PRODUCTS,
@@ -356,155 +306,122 @@ export const en: TranslationBundle = {
       })
     ),
     maasChapter: {
-      chapterCode: "Monitoring-as-a-Service",
-      domainLabel: "Remote Asset Intelligence & Edge Telemetry",
-      headline: ["Monitor every critical asset.", "Dispatch only on truth."],
+      chapterCode: "MaaS",
+      domainLabel: "Monitoring-as-a-Service",
+      headline: ["Separate true faults from", "network interference."],
       summary:
-        "Gigasys MaaS deploys standalone across customer estates or feeds directly into maintenance and crew scheduling—combining encrypted local buffering, state-duration rules, and a 24/7 Remote Operations Center separating machine condition from connectivity outages.",
-      metrics: [
-        {
-          value: "Store & Forward",
-          label: "Encrypted local edge buffering through remote WAN dropouts",
-        },
-        {
-          value: "Standalone or Linked",
-          label: "Operate as a telemetry portal or automate work order dispatch",
-        },
+        "Read-only edge collection buffers local signal outages, evaluates sustained rules, and keeps emergency interlocks untouched inside site controllers.",
+      capabilities: [
+        "Store-and-forward edge buffering preserves event traces across WAN drops",
+        "Operate standalone or escalate confirmed faults straight into maintenance orders",
       ],
-      ctaLabel: "Inspect MaaS Service Practice",
+      ctaLabel: "Inspect MaaS Practice",
     },
     maasSection: {
-      eyebrow: "MaaS Capabilities Architecture",
-      headline: ["Condition intelligence built", "for distributed estates."],
+      eyebrow: "MaaS Architecture",
+      headline: ["Condition intelligence across", "distributed facilities."],
       subcopy:
-        "Designed so local plant control hardware always retains safety interlocks while remote engineers gain portfolio-level observability, incident correlation, and SLA accountability.",
+        "Non-intrusive collection leaves safety hardware autonomous while giving engineering teams unified visibility.",
       capabilities: MAAS_CAPABILITIES,
     },
     mobileChapter: {
       chapterCode: "Frontline Mobile",
-      domainLabel: "Point-of-Work Online & Offline Execution",
-      headline: ["Mobile execution built for", "zero-signal plant floors."],
+      domainLabel: "Online & Offline Execution",
+      headline: ["Field workflows built for", "zero-signal zones."],
       summary:
-        "Technicians, operators, and stores teams execute rounds, repairs, spare issues, and e-signatures directly on mobile or tablet. Online work confirms immediately; offline drafts sync deterministically once connectivity returns.",
-      metrics: [
-        {
-          value: "Full Traceability",
-          label: "Rounds, work orders, punch, barcode stores, meters & sign-off",
-        },
-        {
-          value: "Deterministic Sync",
-          label: "Maintains signed sync receipts across connectivity drops",
-        },
+        "Log inspections, verify permits, issue spare parts, and record dual signatures online or offline on one device.",
+      capabilities: [
+        "Rounds, permits, barcode stores, and meters in one workflow",
+        "Pending-sync status stays explicit until the core server confirms receipt",
       ],
-      ctaLabel: "Request Frontline Mobile Demo",
+      ctaLabel: "Request Mobile Demo",
     },
     mobileSection: {
-      eyebrow: "Frontline Mobility Capabilities",
-      headline: "Essential field workflows built for reliability.",
-      ctaLabel: "Inspect Maintenance & Mobile Practice",
+      eyebrow: "Field Capabilities",
+      headline: "Four pillars of mobile execution.",
+      ctaLabel: "Inspect Maintenance Practice",
       journeys: MOBILE_JOURNEYS,
     },
     speedChapter: {
       chapterCode: "SPEED Safety",
-      domainLabel: "Pharmaceutical Synthesis & Route Hazard Screening",
-      headline: ["Screen chemical risk", "before scale-up begins."],
+      domainLabel: "Pharmaceutical Route Screening",
+      headline: ["Screen thermal hazards", "before scale-up begins."],
       summary:
-        "SPEED brings structured desk screening for thermal energetics, stoichiometric balance, and reaction criticality directly onto the same enterprise record used later for GMP calibration and QA release.",
-      metrics: [
-        {
-          value: "Pre-Pilot Gate",
-          label: "Flag reaction hazards while synthesis routes remain flexible",
-        },
-        {
-          value: "Unified Record",
-          label: "Traceability connected cleanly to laboratory and plant custody",
-        },
+        "Evaluate energetics, material balances, and pair incompatibilities at the desk before committing lab or pilot runs.",
+      capabilities: [
+        "Structured hazard scoring and synthesis economics side by side",
+        "Tamper-evident dossiers connected cleanly to calibration and QA records",
       ],
-      ctaLabel: "Explore Pharmaceuticals & Safety",
+      ctaLabel: "Explore Life Sciences",
     },
   },
   servicesPage: {
     hero: {
-      eyebrow: "Consulting, Implementation & Managed MaaS",
-      headline: ["MaaS telemetry and core delivery", "built for lasting value."],
+      eyebrow: "Capabilities & Implementation",
+      headline: ["Configure cleanly.", "Operate with evidence."],
       subtitle:
-        "Gigasys Technologies pairs Monitoring-as-a-Service (MaaS), offline mobile execution, and governed enterprise integration—so multi-site organizations gain reliable uptime faster.",
-      ctaLabel: "Schedule Capability Review",
-      stats: [
-        { value: "MaaS 24/7", label: "Remote equipment monitoring & SLA response" },
-        { value: "99.99%", label: "Target uptime SLA with multi-tenant governance" },
-      ],
+        "From edge telemetry and mobile rollouts to corporate ERP connectors, every practice configures around real site workflows.",
+      ctaLabel: "Schedule Review",
     },
     directory: {
-      eyebrow: "Service Practice Directory",
-      headline: ["Capabilities aligned cleanly", "from edge to enterprise core."],
-      benchmarkLabel: "Platform Benchmark",
+      eyebrow: "Service Directory",
+      headline: ["Engineering capabilities across", "core, field, and telemetry."],
       inspectLabel: "Inspect",
     },
     showcaseChapter: {
-      chapterCode: "Self-Service Connectivity",
-      domainLabel: "Governed Enterprise Integration",
-      headline: [
-        "Connect systems you trust.",
-        "Keep ownership cleanly inside.",
-      ],
+      chapterCode: "Connector Hub",
+      domainLabel: "Enterprise Integration",
+      headline: ["Keep trusted accounting", "systems synchronized."],
       summary:
-        "Our Connector Hub links APIs, flat files, webhooks, and secure on-site agents through replayable mapping flows—ensuring work orders, spares movements, and billing records stay synchronized without exposing brittle integration complexity.",
-      metrics: [
-        {
-          value: "Metadata Driven",
-          label: "Site rules evolve cleanly through configuration",
-        },
-        {
-          value: "Audit Replay",
-          label:
-            "Every inbound and outbound message logged with failure recovery",
-        },
+        "Exchange data over APIs, flat files, webhooks, and local plant agents with mapped previews and full message replay.",
+      capabilities: [
+        "Metadata rules adapt workflows per site without cloning deployments",
+        "Every inbound and outbound message logged for clean audit replay",
       ],
-      ctaLabel: "See End-to-End Workflows",
+      ctaLabel: "View Workflows",
     },
     methodology: {
-      eyebrow: "Delivery Methodology",
-      headline: "From walkthrough to live site execution.",
+      eyebrow: "Rollout Structure",
+      headline: "From site discovery to daily execution.",
       phasePrefix: "Phase",
       stages: [
         {
           step: "01",
           title: "Operational Discovery",
           detail:
-            "Map active work orders, technician rosters, spare cribs, and existing financial tools across facilities—deciding clearly what consolidates and what stays connected.",
+            "Map active work orders, rosters, spares, and corporate ledgers across facilities.",
         },
         {
           step: "02",
-          title: "Site & Sector Configuration",
+          title: "Site Configuration",
           detail:
-            "Establish site hierarchies, skill gates, approval routes, and metadata rules on one shared platform without duplicating custom builds.",
+            "Establish asset hierarchies, credential gates, approvals, and sector templates cleanly.",
         },
         {
           step: "03",
-          title: "System & Edge Telemetry Sync",
+          title: "Connector & Edge Sync",
           detail:
-            "Wire self-service enterprise connectors and read-only MaaS telemetry collectors with store-and-forward edge resilience and full replay journals.",
+            "Wire ERP connectors and read-only MaaS edge buffers with replay logging.",
         },
         {
           step: "04",
-          title: "Measurable Floor Go-Live",
+          title: "Floor Execution",
           detail:
-            "Equip supervisors and mobile crews with offline-ready workflows, four-eyes digital close-out signatures, and 99.99% availability continuity.",
+            "Activate offline mobile workflows, permit controls, and dual close-out signatures.",
         },
       ],
     },
     detail: {
-      backLink: "Back to all services",
+      backLink: "All services",
       scopeEyebrow: "Practice Scope",
-      scopeHeadline: "Configured clearly for measurable uptime.",
-      governanceHeading: "Governance Guarantees",
-      capabilitiesEyebrow: "Delivered Capabilities",
-      capabilitiesHeadline: "What this practice implements on your site.",
-      activationEyebrow: "Activation Path",
-      activationHeadline: "Structured rollout.",
+      scopeHeadline: "Built for direct operational execution.",
+      governanceHeading: "Control Standards",
+      capabilitiesEyebrow: "Capabilities",
+      capabilitiesHeadline: "Core mechanisms included.",
+      activationEyebrow: "Rollout Path",
+      activationHeadline: "Structured activation.",
       discussCtaTemplate: "Discuss {name}",
-      scheduleCtaTemplate: "Schedule {name} Walkthrough",
+      scheduleCtaTemplate: "Schedule {name} Review",
     },
     items: indexByKey(
       SERVICE_PRACTICES,
@@ -516,9 +433,6 @@ export const en: TranslationBundle = {
         heroHeadline: s.heroHeadline,
         heroSubtitle: s.heroSubtitle,
         overview: s.overview,
-        architecturalApproach: s.architecturalApproach,
-        slaHighlight: s.slaHighlight,
-        slaLabel: s.slaLabel,
         engagementPhases: s.engagementPhases,
         capabilities: s.capabilities,
         governanceStandards: s.governanceStandards,
@@ -527,60 +441,38 @@ export const en: TranslationBundle = {
   },
   industriesPage: {
     hero: {
-      eyebrow: "Industry Solutions",
-      headline: ["Tailored by sector.", "Proven across sites."],
+      eyebrow: "Industry Packs",
+      headline: ["Adapted by sector.", "Unified on one core."],
       subtitle:
-        "Whether running a manufacturing line, sterile pharma suite, irrigation network, or retail warehouse—our platform adapts terminology, workflows, and MaaS telemetry to deliver immediate value.",
-      ctaLabel: "Inspect Solution Blueprints",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label: "Live telemetry adapted to critical industrial assets",
-        },
-        {
-          value: "Multi-Site",
-          label: "Rapid configuration across plants, depots & labs",
-        },
-      ],
+        "Configure asset trees, permit rules, terminology, and MaaS telemetry cleanly across manufacturing, agriculture, pharma, retail, energy, and logistics.",
+      ctaLabel: "View Workflows",
     },
     grid: {
-      eyebrow: "Sector Packs",
-      headline: [
-        "Domain configurations shaped",
-        "around physical reality.",
-      ],
-      coreFocusLabel: "Core Focus",
-      explorePackLabel: "Explore Pack",
+      eyebrow: "Supported Sectors",
+      headline: ["Industry configurations shaped", "by operational reality."],
+      explorePackLabel: "Explore",
     },
     showcaseChapter: {
-      chapterCode: "Additional Verticals",
-      domainLabel: "Field Services · Healthcare · Venues & Events",
-      headline: ["From stadium gates", "to hospital utility rooms."],
+      chapterCode: "Adaptable Core",
+      domainLabel: "Plants · Depots · Clinical · Venues",
+      headline: ["Consistent controls across", "specialized environments."],
       summary:
-        "Beyond our six core packs, GigaOps also configures cleanly for distributed field service contractors, clinical healthcare biomedical uptime, and multi-gate venue event readiness.",
-      metrics: [
-        {
-          value: "Turnstiles to Wards",
-          label:
-            "Same modular staffing, permits & offline defect tracking",
-        },
-        {
-          value: "Swappy & MyPint",
-          label:
-            "Paired cleanly with ticketing exchange and retail loyalty products",
-        },
+        "GigaOps adjusts labels, compliance prerequisites, and inventory rules per sector without fragmenting core governance.",
+      capabilities: [
+        "Extends smoothly to clinical equipment rooms, utility corridors, and contractor fleets",
+        "Unified authorization and close-out proof across every configured site",
       ],
-      ctaLabel: "View Full Product & Pack Catalog",
+      ctaLabel: "Explore Products",
     },
     detail: {
-      backLink: "Back to all industries",
-      contextEyebrow: "Operational Context",
-      contextHeadline: "Tailored vocabulary and rules on one unified core.",
-      governanceHeading: "Governance & Operational Controls",
-      workflowsEyebrow: "Configured Field Workflows",
-      workflowsHeadline: "Pack capabilities in action.",
-      discussCtaTemplate: "Discuss {name} Pack",
-      scheduleCtaTemplate: "Schedule {name} Walkthrough",
+      backLink: "All industries",
+      contextEyebrow: "Sector Scope",
+      contextHeadline: "Tailored terminology on one shared architecture.",
+      governanceHeading: "Control & Safety Focus",
+      workflowsEyebrow: "Workflows",
+      workflowsHeadline: "Configured capabilities.",
+      discussCtaTemplate: "Discuss {name}",
+      scheduleCtaTemplate: "Schedule {name} Review",
     },
     items: indexByKey(
       INDUSTRY_SECTORS,
@@ -592,8 +484,6 @@ export const en: TranslationBundle = {
         heroHeadline: i.heroHeadline,
         heroSubtitle: i.heroSubtitle,
         sectorContext: i.sectorContext,
-        transformationThesis: i.transformationThesis,
-        benchmarks: i.benchmarks,
         fieldSolutions: i.fieldSolutions,
         regulatoryFocus: i.regulatoryFocus,
       })
@@ -601,25 +491,14 @@ export const en: TranslationBundle = {
   },
   workPage: {
     hero: {
-      eyebrow: "Operational Solution Blueprints",
-      headline: ["End-to-end workflows", "built for physical operations."],
+      eyebrow: "Operational Workflows",
+      headline: ["End-to-end execution", "on a single record."],
       subtitle:
-        "See how GigaOps connects maintenance, MaaS remote monitoring, frontline mobile apps, spare parts reservations, process safety, and financial close-out on one unified record.",
-      ctaLabel: "Walk Through a Live Workflow",
-      stats: [
-        {
-          value: "MaaS 24/7",
-          label:
-            "Remote equipment visibility paired with maintenance execution",
-        },
-        {
-          value: "99.99%",
-          label: "Target availability SLA across connected sites",
-        },
-      ],
+        "Inspect how GigaOps connects condition signals, maintenance tasks, warehouse stock, process safety, and finance.",
+      ctaLabel: "Request Walkthrough",
     },
-    filterEyebrow: "Filter by Operational Domain",
-    filterHeadline: "Connected solution architectures.",
+    filterEyebrow: "Filter by Sector",
+    filterHeadline: "Core operational flows.",
     allSectorsLabel: "All Sectors",
     sectorLabels: {
       "Smart Manufacturing": "Smart Manufacturing",
@@ -628,47 +507,33 @@ export const en: TranslationBundle = {
       "Life Sciences": "Life Sciences",
       "Logistics & Infrastructure": "Logistics & Infrastructure",
     },
-    frictionLabel: "Operational Friction Removed",
-    workflowLabel: "Platform Workflow",
-    bottomEyebrow: "Live Site Walkthroughs",
-    bottomHeadline:
-      "Bring a site map, roster list, and tools you want to consolidate.",
-    bottomCta: "Request Technical Briefing",
-    caseStudies: indexByKey(
-      CASE_STUDIES,
+    frictionLabel: "Operational Gap",
+    workflowLabel: "GigaOps Execution",
+    bottomEyebrow: "Technical Briefing",
+    bottomHeadline: "Bring a site workflow or disconnected toolset to review.",
+    bottomCta: "Contact Engineering",
+    workflows: indexByKey(
+      WORKFLOW_BLUEPRINTS,
       (c) => c.id as CaseStudyId,
       (c) => ({
         code: c.code,
-        clientProfile: c.clientProfile,
         title: c.title,
-        duration: c.duration,
-        region: c.region,
         challenge: c.challenge,
         execution: c.execution,
-        outcomes: c.outcomes,
+        controls: c.controls,
       })
     ),
   },
   blogPage: {
     hero: {
-      eyebrow: "Gigasys Blog & Perspectives",
-      headline: [
-        "Practical viewpoints on",
-        "reliable industrial operations.",
-      ],
+      eyebrow: "Notes & Perspectives",
+      headline: ["Engineering notes on", "physical operations."],
       subtitle:
-        "Brief, field-grounded articles on Monitoring-as-a-Service (MaaS), asset reliability, offline frontline mobility, process safety, and enterprise AI.",
-      ctaLabel: "Explore MaaS Capability",
-      stats: [
-        { value: "MaaS", label: "Monitoring-as-a-Service perspectives" },
-        {
-          value: "Operations",
-          label: "Maintenance, mobility, safety & AI briefs",
-        },
-      ],
+        "Concise articles covering MaaS telemetry, frontline offline discipline, qualification gates, and synthesis safety.",
+      ctaLabel: "Explore MaaS",
     },
-    eyebrow: "Editorial Dispatches",
-    headline: "Latest insights & capability articles.",
+    eyebrow: "Perspectives",
+    headline: "Operational notes.",
     allCategoriesLabel: "All",
     categoryLabels: {
       "MaaS & Telemetry": "MaaS & Telemetry",
@@ -676,43 +541,32 @@ export const en: TranslationBundle = {
       "Field Mobility": "Field Mobility",
       "Enterprise AI": "Enterprise AI",
     },
-    takeawaysHeading: "Key Value Takeaways",
+    takeawaysHeading: "Key Points",
     hideSummary: "Hide Summary",
-    showSummary: "Key Takeaways",
-    bottomEyebrow: "Explore MaaS & Platform Capabilities",
-    bottomHeadline:
-      "See how Gigasys Monitoring-as-a-Service powers multi-site uptime.",
-    bottomCta: "Talk to Our Team",
+    showSummary: "Read Points",
+    bottomEyebrow: "Platform Review",
+    bottomHeadline: "See how GigaOps maps to your equipment and floor workflows.",
+    bottomCta: "Contact Team",
     posts: indexByKey(
       BLOG_POSTS,
       (p) => p.slug as BlogSlug,
       (p) => ({
-        publishedDate: p.publishedDate,
-        readTime: p.readTime,
         title: p.title,
         excerpt: p.excerpt,
         keyTakeaways: p.keyTakeaways,
-        author: p.author,
       })
     ),
   },
   insightsPage: {
     hero: {
-      eyebrow: "Platform Capabilities & Architecture Briefs",
-      headline: ["Engineering discipline", "from telemetry to sign-off."],
+      eyebrow: "Architecture Notes",
+      headline: ["Design decisions behind", "GigaOps and MaaS."],
       subtitle:
-        "Technical notes detailing how GigaOps separates condition from stale links in MaaS, queues offline mobile evidence honestly, enforces process safety early, and scales via industry packs.",
-      ctaLabel: "Explore Product Capabilities",
-      stats: [
-        { value: "MaaS 24/7", label: "Condition intelligence & SLA governance" },
-        {
-          value: "99.99%",
-          label: "Availability SLA engineered for plant workloads",
-        },
-      ],
+        "Technical principles governing read-only edge collection, transparent offline queues, inventory reservations, and safety gates.",
+      ctaLabel: "View Products",
     },
-    eyebrow: "Capability Briefings",
-    headline: "Platform engineering principles & operational guides.",
+    eyebrow: "Architecture",
+    headline: "System design notes.",
     allCategoriesLabel: "All",
     categoryLabels: {
       "MaaS & Telemetry": "MaaS & Telemetry",
@@ -720,67 +574,53 @@ export const en: TranslationBundle = {
       "Unified Operations": "Unified Operations",
       "Safety & AI": "Safety & AI",
     },
-    guaranteesHeading: "Key Capability Guarantees",
-    hideGuarantees: "Hide Guarantees",
-    showGuarantees: "Read Guarantees",
-    bottomEyebrow: "Technical Evaluation",
-    bottomHeadline:
-      "Schedule an operational walkthrough tailored to your equipment and workflows.",
+    guaranteesHeading: "Architectural Controls",
+    hideGuarantees: "Hide Controls",
+    showGuarantees: "View Controls",
+    bottomEyebrow: "Architecture Briefing",
+    bottomHeadline: "Schedule a technical walkthrough tailored to your site stack.",
     bottomCta: "Schedule Walkthrough",
     papers: indexByKey(
       RESEARCH_PAPERS,
       (p) => p.id as ResearchPaperId,
       (p) => ({
         issueCode: p.issueCode,
-        publishedDate: p.publishedDate,
-        readTime: p.readTime,
         title: p.title,
         thesisQuote: p.thesisQuote,
         abstract: p.abstract,
         keyFindings: p.keyFindings,
-        authors: p.authors,
       })
     ),
   },
   careersPage: {
     hero: {
-      eyebrow: "Careers at Gigasys Technologies",
-      headline: ["Engineer systems that run", "real global operations."],
+      eyebrow: "Careers",
+      headline: ["Build software for", "physical operations."],
       subtitle:
-        "Join engineering, MaaS telemetry, quality, product, and applied AI teams solving tangible reliability challenges across manufacturing, utilities, life sciences, and field logistics.",
-      ctaLabel: "View Open Positions",
-      stats: [
-        {
-          value: "Hyderabad",
-          label: "Primary Product & Engineering Hub (Hybrid)",
-        },
-        {
-          value: "US · India",
-          label: "Cross-border delivery & customer impact",
-        },
-      ],
+        "Join engineering teams in Hyderabad building telemetry, offline mobile apps, enterprise workflows, and process safety tools.",
+      ctaLabel: "View Open Roles",
     },
     culture: {
-      eyebrow: "Engineering Culture",
-      headline: ["Precision craft built for", "long-horizon reliability."],
-      body: "Every system we ship supports technicians on plant floors, operators inside remote command centers, and planners orchestrating critical inventory. We value clarity of engineering, verifiable contracts, and direct ownership.",
+      eyebrow: "Engineering Focus",
+      headline: ["Clarity of architecture", "and direct ownership."],
+      body: "Our systems serve plant technicians, operations managers, and laboratory teams. We focus on clear engineering contracts, resilient offline workflows, and direct customer collaboration.",
       points: [
-        "Direct collaboration with enterprise plant, safety, and operations leaders",
-        "High-ownership product and MaaS telemetry engineering squads",
-        "Direct executive review—send your application straight to hiring leads",
+        "Direct collaboration across engineering, product, and site teams",
+        "Focused ownership across GigaOps core, MaaS, and mobile tracks",
+        "Applications reviewed directly by engineering leads",
       ],
-      imageAlt: "Gigasys field and engineering teams collaborating",
+      imageAlt: "Gigasys engineering collaboration",
     },
     areas: CAREER_AREAS,
     openingsSection: {
-      eyebrow: "Open Roles",
-      headline: "Current opportunities in Hyderabad.",
+      eyebrow: "Open Positions",
+      headline: "Current roles in Hyderabad.",
       emailGeneralCv: "Email General CV",
       applyNow: "Apply Now",
-      bottomHeadline: "Looking for an engineering role outside these listings?",
-      bottomPrefix: "Share your resume directly with our hiring team at",
-      bottomCta: "Contact Hiring Team",
-      emailSubjectGeneral: "General Career Inquiry — Gigasys Technologies",
+      bottomHeadline: "Interested in another engineering track?",
+      bottomPrefix: "Send your background directly to",
+      bottomCta: "Contact Team",
+      emailSubjectGeneral: "Career Inquiry — Gigasys Technologies",
       applySubjectPrefix: "Application — ",
       applyBodyGreeting: "Hello Gigasys Hiring Team,",
     },
@@ -798,89 +638,78 @@ export const en: TranslationBundle = {
   },
   aboutPage: {
     hero: {
-      eyebrow: "About Gigasys Technologies",
-      headline: ["Engineering reliability", "across plants and fleets."],
+      eyebrow: "About Gigasys",
+      headline: ["Focused operational software", "from the US and India."],
       subtitle:
-        "Gigasys Technologies Inc in the United States and Gigasys Technologies Pvt Ltd in India build and deliver MaaS monitoring, GigaOps, offline frontline mobility, and SPEED process safety.",
-      ctaLabel: "Explore GigaOps & MaaS",
-      stats: [
-        { value: "US & India", label: "Dover, DE (USA) & Hyderabad (India) hubs" },
-        { value: "MaaS 24/7", label: "Continuous asset telemetry and SLA governance" },
-      ],
+        "Gigasys Technologies Inc (Dover, DE) and Gigasys Technologies Pvt Ltd (Hyderabad) build GigaOps, MaaS telemetry, frontline mobile, and SPEED safety.",
+      ctaLabel: "Explore Products",
     },
     principles: {
-      eyebrow: "How We Build & Deliver",
-      headline: ["Start with the record", "the site struggles to keep."],
-      body: "Industrial enterprises run maintenance, workforce rosters, spare parts, procurement, and laboratory safety across fragmented tools—so opening a second factory usually means standing up a second integration stack. Gigasys Technologies replaces isolated spreadsheets with configurable operational modules while integrating cleanly into the financial books your organization already trusts.",
+      eyebrow: "Approach",
+      headline: ["Start with the core record", "each site depends on."],
+      body: "Plants, depots, and labs often split maintenance, rosters, spares, procurement, and process safety across separate trackers. Gigasys consolidates execution cleanly on one platform while keeping trusted corporate accounting ledgers connected.",
     },
-    metrics: ABOUT_DELIVERY_METRICS,
     hubs: ABOUT_CAMPUS_HUBS.map((h) => ({
       title: h.title,
       location: h.location,
       focus: h.focus,
     })),
     charterChapter: {
-      chapterCode: "Operating Charter",
-      domainLabel: "US & India Product and Delivery Collaboration",
-      headline: ["Product rigor paired", "with operational execution."],
+      chapterCode: "Operating Model",
+      domainLabel: "United States & India Engineering",
+      headline: ["Configured per facility.", "Connected across sites."],
       summary:
-        "Every engagement begins with structured operational discovery alongside site leaders—simplifying redundant tools, connecting trusted financial systems, and configuring clean multi-site workflows.",
-      metrics: [
-        {
-          value: "99.99%",
-          label: "Platform availability target SLA for operational sites",
-        },
-        {
-          value: "Site Agile",
-          label: "Rapid multi-site rollouts through metadata configuration",
-        },
+        "Every implementation starts by simplifying fragmented trackers, connecting corporate accounting, and deploying mobile and telemetry capabilities cleanly.",
+      capabilities: [
+        "US corporate headquarters in Dover paired with engineering teams in Hyderabad",
+        "Metadata configuration scaling consistently as facilities come online",
       ],
-      ctaLabel: "Meet Our Engineering Teams",
+      ctaLabel: "Contact Our Team",
     },
     orgSection: {
-      eyebrow: "Our Engineering Organization",
-      headline: "Built around the operator, planner, and plant controller.",
-      engageTeam: "Engage Team",
+      eyebrow: "Engineering Teams",
+      headline: "Organized around operators, planners, and plant engineers.",
+      engageTeam: "Get in Touch",
     },
     teams: ABOUT_TEAMS,
   },
   contactPage: {
     hero: {
-      eyebrow: "Contact Gigasys Technologies",
-      headline: ["Bring a site, a process,", "and tools to simplify."],
+      eyebrow: "Contact",
+      headline: ["Share a workflow or site", "to simplify."],
       subtitle:
-        "Connect with Gigasys Technologies Inc in Dover, Delaware (USA) or Gigasys Technologies Pvt Ltd in HITEC City, Hyderabad (India). Reach us directly at connect@gigasystech.com or +91-6303162096.",
+        "Reach Gigasys Technologies in Dover, Delaware or HITEC City, Hyderabad at connect@gigasystech.com or +91-6303162096.",
     },
     form: {
-      eyebrow: "Direct Engagement Request",
-      headline: "Request a site walkthrough or demo.",
-      focusLabel: "Primary Focus Area",
+      eyebrow: "Technical Walkthrough",
+      headline: "Request a demo or scoping call.",
+      focusLabel: "Focus Area",
       practiceOptions: [
         "GigaOps Operations Platform",
         "Monitoring-as-a-Service (MaaS)",
         "Frontline Mobile Offline App",
-        "SPEED Process Safety Screening",
-        "Unified Core & Connector Integration",
+        "SPEED Process Safety",
+        "Core & ERP Integration",
         "Giga AI & Digital Suite",
       ],
-      nameLabel: "Your Name *",
+      nameLabel: "Name *",
       namePlaceholder: "Full Name",
-      orgLabel: "Company / Plant Name",
-      orgPlaceholder: "Organization",
+      orgLabel: "Organization",
+      orgPlaceholder: "Company / Facility",
       emailLabel: "Work Email *",
       emailPlaceholder: "you@company.com",
-      scopeLabel: "Sites, Equipment & Operational Goals",
+      scopeLabel: "Sites & Goals",
       scopePlaceholder:
-        "Share whether you are evaluating GigaOps Maintenance, MaaS remote telemetry, Frontline mobile execution, or SPEED process safety...",
-      submitBtn: "Prepare Inquiry & Email Routing",
+        "Note which capabilities or operational workflows you want to review...",
+      submitBtn: "Prepare Inquiry",
       submitted: {
-        badge: "Briefing Prepared",
+        badge: "Inquiry Ready",
         thankYouPrefix: "Thank you, ",
-        bodyPart1: "Your inquiry regarding ",
+        bodyPart1: "Your request covering ",
         bodyForOrgPrefix: "for ",
-        bodyPart2: "is ready. You can also email our engineering team directly at ",
+        bodyPart2: "is prepared. You can email our team directly at ",
         bodyPart3: "or call ",
-        resetBtn: "Prepare Another Inquiry",
+        resetBtn: "Prepare Another",
         emailSubjectPrefix: "Inquiry: ",
       },
     },

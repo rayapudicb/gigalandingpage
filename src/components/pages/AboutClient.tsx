@@ -28,44 +28,31 @@ export function AboutClient({
         subtitle={t.aboutPage.hero.subtitle}
         ctaHref="/products"
         ctaLabel={t.aboutPage.hero.ctaLabel}
-        rightStats={t.aboutPage.hero.stats}
       />
 
-      {/* Scale & Principles */}
+      {/* Operating Principles & Offices */}
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
             <div className="lg:col-span-5">
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.aboutPage.principles.eyebrow}
               </div>
               <KineticHeadline
                 as="h2"
                 lines={t.aboutPage.principles.headline}
-                className="mt-3 text-[clamp(2.2rem,4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+                className="type-section mt-3 text-[#1C2B33]"
               />
             </div>
 
             <div className="lg:col-span-7">
-              <p className="text-[18px] leading-[1.68] text-[#353E4A]">
+              <p className="type-body max-w-[56ch] text-[#353E4A]">
                 {t.aboutPage.principles.body}
               </p>
-
-              <div className="mt-10 grid grid-cols-2 gap-6 border-t border-[#0B0F15]/12 pt-8">
-                {t.aboutPage.metrics.map((m, idx) => (
-                  <div key={idx}>
-                    <div className="font-display tabular-metrics text-3xl font-semibold text-[#0F62FE] md:text-4xl">
-                      {m.value}
-                    </div>
-                    <p className="mt-1.5 text-sm text-[#525C6B]">{m.label}</p>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
 
-          {/* Two Real Operating Locations */}
-          <div className="mt-16 grid grid-cols-1 gap-7 md:grid-cols-2">
+          <div className="mt-14 grid grid-cols-1 gap-7 md:grid-cols-2">
             {ABOUT_CAMPUS_HUBS.map((hub, idx) => {
               const loc = t.aboutPage.hubs[idx] || hub;
               return (
@@ -81,13 +68,13 @@ export function AboutClient({
                     />
                   </div>
                   <div className="p-7 md:p-8">
-                    <div className="text-xs font-semibold text-[#0F62FE]">
+                    <div className="type-meta font-semibold text-[#0F62FE]">
                       {loc.location}
                     </div>
-                    <h3 className="font-display mt-2 text-2xl font-medium text-[#1C2B33]">
+                    <h3 className="type-title mt-2 text-[#1C2B33]">
                       {loc.title}
                     </h3>
-                    <p className="mt-3 text-[15.5px] leading-relaxed text-[#434D5B]">
+                    <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                       {loc.focus}
                     </p>
                   </div>
@@ -98,27 +85,27 @@ export function AboutClient({
         </div>
       </section>
 
-      {/* Full-bleed Operations Footprint Video */}
+      {/* Operating Charter Video */}
       <FullBleedVideoChapter
         videoSrc={charterVideoSrc}
         chapterCode={t.aboutPage.charterChapter.chapterCode}
         domainLabel={t.aboutPage.charterChapter.domainLabel}
         headline={t.aboutPage.charterChapter.headline}
         summary={t.aboutPage.charterChapter.summary}
-        metrics={t.aboutPage.charterChapter.metrics}
+        capabilities={t.aboutPage.charterChapter.capabilities}
         href="/contact"
         ctaLabel={t.aboutPage.charterChapter.ctaLabel}
       />
 
-      {/* Engineering & Delivery Practices */}
+      {/* Engineering Practices */}
       <section className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-col justify-between gap-6 border-b giga-border pb-10 md:flex-row md:items-end">
             <div>
-              <div className="text-sm font-medium giga-accent">
+              <div className="type-eyebrow giga-accent">
                 {t.aboutPage.orgSection.eyebrow}
               </div>
-              <h2 className="font-display mt-3 text-[clamp(2.2rem,4.1vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink">
+              <h2 className="type-section mt-3 max-w-[24ch] giga-ink">
                 {t.aboutPage.orgSection.headline}
               </h2>
             </div>
@@ -147,17 +134,17 @@ export function AboutClient({
                 className="giga-surface-card flex flex-col justify-between rounded-2xl border p-7"
               >
                 <div>
-                  <div className="text-xs font-semibold giga-accent">
+                  <div className="type-meta font-semibold giga-accent">
                     {team.role}
                   </div>
-                  <h3 className="font-display mt-3 text-2xl font-medium giga-ink">
+                  <h3 className="font-display mt-3 text-xl font-medium giga-ink">
                     {team.name}
                   </h3>
-                  <p className="mt-4 text-sm leading-relaxed giga-ink-secondary">
+                  <p className="mt-3 text-sm leading-relaxed giga-ink-secondary">
                     {team.focus}
                   </p>
                 </div>
-                <div className="mt-7 border-t giga-border pt-4">
+                <div className="mt-6 border-t giga-border pt-4">
                   <Link
                     href="/contact"
                     className="inline-flex items-center gap-1.5 text-sm font-medium giga-accent hover:underline"

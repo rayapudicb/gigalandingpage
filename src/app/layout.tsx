@@ -5,7 +5,6 @@ import { ThemeProvider } from "@/components/ThemeProvider";
 import { LanguageProvider } from "@/components/LanguageProvider";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
 import { Navbar } from "@/components/Navbar";
-import { GlobalClientsSection } from "@/components/GlobalClientsSection";
 import { Footer } from "@/components/Footer";
 import { ScrollProgressRail } from "@/components/ScrollProgressRail";
 
@@ -25,11 +24,11 @@ const dmSans = localFont({
 
 export const metadata: Metadata = {
   title: {
-    default: "Gigasys Technologies — GigaOps Platform, MaaS, Frontline Mobile & Enterprise Consulting",
+    default: "Gigasys Technologies — GigaOps Platform, MaaS & Enterprise Operations",
     template: "%s | Gigasys Technologies",
   },
   description:
-    "Enterprise operations software, hardware-agnostic Monitoring-as-a-Service (MaaS), offline-capable frontline mobile execution, pharma process safety, and systems integration from Gigasys Technologies.",
+    "Enterprise operations software, Monitoring-as-a-Service (MaaS), offline frontline mobile execution, and process safety screening from Gigasys Technologies.",
 };
 
 export default function RootLayout({
@@ -51,7 +50,6 @@ export default function RootLayout({
               <ScrollProgressRail />
               <Navbar />
               <main>{children}</main>
-              <GlobalClientsSection />
               <Footer />
             </SmoothScrollProvider>
           </LanguageProvider>

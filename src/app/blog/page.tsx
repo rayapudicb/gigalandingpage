@@ -35,17 +35,16 @@ export default function BlogPage() {
         subtitle={t.blogPage.hero.subtitle}
         ctaHref="/products#maas"
         ctaLabel={t.blogPage.hero.ctaLabel}
-        rightStats={t.blogPage.hero.stats}
       />
 
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-wrap items-center justify-between gap-6 border-b border-[#0B0F15]/12 pb-9">
             <div>
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.blogPage.eyebrow}
               </div>
-              <h2 className="font-display mt-2 text-3xl font-medium text-[#1C2B33] md:text-4xl">
+              <h2 className="type-section mt-2 text-[#1C2B33]">
                 {t.blogPage.headline}
               </h2>
             </div>
@@ -91,21 +90,17 @@ export default function BlogPage() {
                       alt={loc.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/80 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {catLabel}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7">
                     <div>
-                      <div className="flex items-center justify-between text-xs text-[#525C6B]">
-                        <span>{loc.publishedDate}</span>
-                        <span>{loc.readTime}</span>
-                      </div>
-                      <h3 className="font-display mt-3 text-xl font-medium leading-snug text-[#1C2B33]">
+                      <h3 className="font-display text-xl font-medium leading-snug text-[#1C2B33]">
                         {loc.title}
                       </h3>
-                      <p className="mt-3 text-[14.5px] leading-relaxed text-[#434D5B]">
+                      <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                         {loc.excerpt}
                       </p>
 
@@ -126,8 +121,7 @@ export default function BlogPage() {
                       )}
                     </div>
 
-                    <div className="mt-6 flex items-center justify-between border-t border-[#0B0F15]/10 pt-4">
-                      <span className="text-xs text-[#525C6B]">{loc.author}</span>
+                    <div className="mt-6 flex items-center justify-end border-t border-[#0B0F15]/10 pt-4">
                       <button
                         type="button"
                         onClick={() => setOpenSlug(isOpen ? "" : post.slug)}
@@ -149,12 +143,10 @@ export default function BlogPage() {
 
           <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-[#0B0F15]/12 bg-[#1C2B33] p-8 text-white md:flex-row md:items-center md:p-10">
             <div>
-              <div className="text-sm font-medium text-[#9CC2FF]">
+              <div className="type-eyebrow text-[#9CC2FF]">
                 {t.blogPage.bottomEyebrow}
               </div>
-              <h3 className="font-display mt-2 text-2xl font-medium">
-                {t.blogPage.bottomHeadline}
-              </h3>
+              <h3 className="type-title mt-2">{t.blogPage.bottomHeadline}</h3>
             </div>
             <Link
               href="/contact"

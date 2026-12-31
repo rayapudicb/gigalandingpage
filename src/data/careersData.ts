@@ -10,27 +10,27 @@ export interface JobOpening {
 export const CAREER_AREAS = [
   {
     name: "Platform Engineering",
-    detail: "Build scalable, auditable enterprise systems covering maintenance, inventory, workforce, and financial integrity.",
+    detail: "Build auditable software covering maintenance, stock control, workforce, and financial integrity.",
   },
   {
-    name: "MaaS & Edge Telemetry",
-    detail: "Engineer high-reliability sensor ingestion, fault correlation, and remote operations command workflows.",
+    name: "MaaS Telemetry",
+    detail: "Engineer resilient edge ingestion, condition rule evaluation, and remote operations workflows.",
   },
   {
     name: "Quality Engineering",
-    detail: "Validate mission-critical business invariants spanning stock accuracy, safety sign-offs, and compliance workflows.",
+    detail: "Automate verification of stock integrity, permit gates, offline queues, and mobile execution.",
   },
   {
     name: "Product & Analysis",
-    detail: "Translate real plant, depot, and laboratory bottlenecks into straightforward, high-adoption operational workflows.",
+    detail: "Turn real plant, utility, and lab bottlenecks into clear operational workflows.",
   },
   {
-    name: "Enterprise Solutions",
-    detail: "Partner directly with industrial operations leaders to modernize equipment reliability and site execution.",
+    name: "Customer Implementation",
+    detail: "Partner with site teams to configure GigaOps templates and connect corporate ledgers.",
   },
   {
     name: "Applied AI",
-    detail: "Deliver grounded voice agents, procedure retrieval, and bounded automation layered directly onto trusted records.",
+    detail: "Build grounded SOP retrieval and triage assistants layered cleanly over core records.",
   },
 ];
 
@@ -42,7 +42,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad · Hybrid",
     type: "Full-time",
     summary:
-      "Architect core operational modules spanning maintenance execution, scheduling, stock control, and verifiable audit trails.",
+      "Build core operations modules spanning maintenance execution, scheduling, stock control, and audit logs.",
   },
   {
     id: "qa",
@@ -51,7 +51,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad · Hybrid",
     type: "Full-time",
     summary:
-      "Automate end-to-end validation for inventory integrity, safety checklists, SLA workflows, and enterprise mobile reliability.",
+      "Validate inventory integrity, safety checklists, permission gates, and offline mobile synchronization.",
   },
   {
     id: "ba",
@@ -60,7 +60,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad · Hybrid",
     type: "Full-time",
     summary:
-      "Partner with operations leaders across manufacturing, utilities, and life sciences to structure clear digital workflows.",
+      "Work with operations teams across manufacturing, utilities, and pharma to configure site workflows.",
   },
   {
     id: "hr",
@@ -69,7 +69,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad",
     type: "Full-time",
     summary:
-      "Lead technical talent acquisition, onboarding, and organizational operations across our growing engineering hubs.",
+      "Coordinate recruiting, onboarding, and engineering hub operations in Hyderabad.",
   },
   {
     id: "sales",
@@ -78,7 +78,7 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad · Regional Travel",
     type: "Full-time",
     summary:
-      "Drive enterprise adoption across manufacturing, energy, and multi-site asset operations centered on measurable uptime outcomes.",
+      "Lead technical evaluations with plant and operations teams exploring GigaOps and MaaS.",
   },
   {
     id: "aiml",
@@ -87,6 +87,6 @@ export const JOB_OPENINGS: JobOpening[] = [
     location: "Hyderabad · Hybrid",
     type: "Full-time",
     summary:
-      "Build grounded enterprise retrieval, conversational voice triage, and fault-classification capabilities anchored in approved SOPs.",
+      "Build grounded procedure retrieval and intake classification grounded in approved documentation.",
   },
 ];

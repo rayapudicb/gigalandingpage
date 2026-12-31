@@ -26,7 +26,6 @@ export function ProductsClient({
 
   return (
     <div className="giga-surface">
-      {/* 1. Flagship Products Hero */}
       <PageHero
         videoSrc={heroVideoSrc}
         eyebrow={t.productsPage.hero.eyebrow}
@@ -34,20 +33,19 @@ export function ProductsClient({
         subtitle={t.productsPage.hero.subtitle}
         ctaHref="/contact"
         ctaLabel={t.productsPage.hero.ctaLabel}
-        rightStats={t.productsPage.hero.stats}
       />
 
-      {/* 2. Flagship & Companion Products Editorial Grid */}
+      {/* Core & Companion Products Editorial Grid */}
       <section id="gigaops" className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="border-b border-[#0B0F15]/12 pb-10">
-            <div className="text-sm font-medium text-[#0F62FE]">
+            <div className="type-eyebrow text-[#0F62FE]">
               {t.productsPage.portfolioSection.eyebrow}
             </div>
             <KineticHeadline
               as="h2"
               lines={t.productsPage.portfolioSection.headline}
-              className="mt-3 text-[clamp(2.2rem,4.2vw,4.1rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+              className="type-section mt-3 text-[#1C2B33]"
             />
           </div>
 
@@ -67,20 +65,18 @@ export function ProductsClient({
                       alt={loc.name}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/80 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {loc.tag}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7">
                     <div>
-                      <h3 className="font-display text-2xl font-medium text-[#1C2B33]">
-                        {loc.name}
-                      </h3>
+                      <h3 className="type-title text-[#1C2B33]">{loc.name}</h3>
                       <p className="mt-2 text-sm font-medium text-[#0F62FE]">
                         {loc.headline}
                       </p>
-                      <p className="mt-3 text-[15px] leading-relaxed text-[#434D5B]">
+                      <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                         {loc.summary}
                       </p>
 
@@ -97,7 +93,7 @@ export function ProductsClient({
                       </ul>
                     </div>
 
-                    <div className="mt-7 border-t border-[#0B0F15]/10 pt-5">
+                    <div className="mt-6 border-t border-[#0B0F15]/10 pt-4">
                       <Link
                         href={product.href}
                         className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1C2B33] hover:text-[#0F62FE]"
@@ -114,7 +110,7 @@ export function ProductsClient({
         </div>
       </section>
 
-      {/* 3. Full-Bleed Cinema Chapter: Monitoring-as-a-Service (MaaS) */}
+      {/* Monitoring-as-a-Service (MaaS) */}
       <div id="maas">
         <FullBleedVideoChapter
           videoSrc={maasVideoSrc}
@@ -122,28 +118,28 @@ export function ProductsClient({
           domainLabel={t.productsPage.maasChapter.domainLabel}
           headline={t.productsPage.maasChapter.headline}
           summary={t.productsPage.maasChapter.summary}
-          metrics={t.productsPage.maasChapter.metrics}
+          capabilities={t.productsPage.maasChapter.capabilities}
           href="/services/cloud-sovereign-infrastructure"
           ctaLabel={t.productsPage.maasChapter.ctaLabel}
         />
       </div>
 
-      {/* 4. MaaS Technical Capabilities Grid (Theme-Aware Dark/Light) */}
+      {/* MaaS Technical Architecture */}
       <section className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-col justify-between gap-6 border-b giga-border pb-10 md:flex-row md:items-end">
             <div>
-              <div className="inline-flex items-center gap-2 text-sm font-medium giga-accent">
+              <div className="inline-flex items-center gap-2 type-eyebrow giga-accent">
                 <Radio className="h-4 w-4" />
                 <span>{t.productsPage.maasSection.eyebrow}</span>
               </div>
               <KineticHeadline
                 as="h2"
                 lines={t.productsPage.maasSection.headline}
-                className="mt-3 text-[clamp(2.1rem,4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink"
+                className="type-section mt-3 giga-ink"
               />
             </div>
-            <p className="max-w-xl text-[15.5px] leading-relaxed giga-ink-secondary">
+            <p className="type-body max-w-[46ch] giga-ink-secondary">
               {t.productsPage.maasSection.subcopy}
             </p>
           </div>
@@ -155,24 +151,20 @@ export function ProductsClient({
                 className="giga-surface-card flex flex-col justify-between rounded-2xl border p-8"
               >
                 <div>
-                  <span className="text-xs font-semibold giga-accent">
-                    {cap.pillar}
-                  </span>
-                  <h3 className="font-display mt-3 text-2xl font-medium leading-snug giga-ink">
-                    {cap.title}
-                  </h3>
-                  <p className="mt-4 text-[15px] leading-relaxed giga-ink-secondary">
+                  <span className="type-eyebrow giga-accent">{cap.pillar}</span>
+                  <h3 className="type-title mt-3 giga-ink">{cap.title}</h3>
+                  <p className="mt-3 text-[15px] leading-[1.55] giga-ink-secondary">
                     {cap.description}
                   </p>
                 </div>
 
-                <ul className="mt-7 space-y-2.5 border-t giga-border pt-6">
+                <ul className="mt-6 space-y-2.5 border-t giga-border pt-5">
                   {cap.specs.map((spec, sIdx) => (
                     <li
                       key={sIdx}
                       className="flex items-start gap-2.5 text-sm giga-ink-secondary"
                     >
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F62FE]" />
+                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F62FE]" />
                       <span>{spec}</span>
                     </li>
                   ))}
@@ -183,7 +175,7 @@ export function ProductsClient({
         </div>
       </section>
 
-      {/* 5. Full-Bleed Cinema Chapter: Frontline Mobile Execution */}
+      {/* Frontline Mobile Execution */}
       <div id="mobile">
         <FullBleedVideoChapter
           videoSrc={mobileVideoSrc}
@@ -191,22 +183,22 @@ export function ProductsClient({
           domainLabel={t.productsPage.mobileChapter.domainLabel}
           headline={t.productsPage.mobileChapter.headline}
           summary={t.productsPage.mobileChapter.summary}
-          metrics={t.productsPage.mobileChapter.metrics}
+          capabilities={t.productsPage.mobileChapter.capabilities}
           href="/contact"
           ctaLabel={t.productsPage.mobileChapter.ctaLabel}
         />
       </div>
 
-      {/* 6. Frontline Mobile Workflows Grid */}
+      {/* Frontline Mobile Workflows Grid (Condensed 4-Pillar) */}
       <section className="giga-surface-alt border-t">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-col justify-between gap-6 border-b border-[#0B0F15]/12 pb-10 md:flex-row md:items-end">
             <div>
-              <div className="inline-flex items-center gap-2 text-sm font-medium text-[#0F62FE]">
+              <div className="inline-flex items-center gap-2 type-eyebrow text-[#0F62FE]">
                 <Smartphone className="h-4 w-4" />
                 <span>{t.productsPage.mobileSection.eyebrow}</span>
               </div>
-              <h2 className="font-display mt-3 text-[clamp(2.1rem,4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]">
+              <h2 className="type-section mt-3 text-[#1C2B33]">
                 {t.productsPage.mobileSection.headline}
               </h2>
             </div>
@@ -219,16 +211,14 @@ export function ProductsClient({
             </Link>
           </div>
 
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {t.productsPage.mobileSection.journeys.map((j, idx) => (
               <div
                 key={idx}
                 className="flex flex-col justify-between rounded-2xl border border-[#0B0F15]/12 bg-white p-6"
               >
                 <div>
-                  <span className="text-xs font-semibold text-[#0F62FE]">
-                    {j.step}
-                  </span>
+                  <span className="type-eyebrow text-[#0F62FE]">{j.step}</span>
                   <h3 className="font-display mt-2 text-xl font-medium text-[#1C2B33]">
                     {j.title}
                   </h3>
@@ -245,7 +235,7 @@ export function ProductsClient({
         </div>
       </section>
 
-      {/* 7. Full-Bleed Cinema Chapter: SPEED Process Safety */}
+      {/* SPEED Process Safety */}
       <div id="speed">
         <FullBleedVideoChapter
           videoSrc={speedVideoSrc}
@@ -253,7 +243,7 @@ export function ProductsClient({
           domainLabel={t.productsPage.speedChapter.domainLabel}
           headline={t.productsPage.speedChapter.headline}
           summary={t.productsPage.speedChapter.summary}
-          metrics={t.productsPage.speedChapter.metrics}
+          capabilities={t.productsPage.speedChapter.capabilities}
           href="/industries/life-sciences-clinical"
           ctaLabel={t.productsPage.speedChapter.ctaLabel}
         />

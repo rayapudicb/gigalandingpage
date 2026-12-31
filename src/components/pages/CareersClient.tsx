@@ -36,23 +36,22 @@ export function CareersClient({
         subtitle={t.careersPage.hero.subtitle}
         ctaHref="#openings"
         ctaLabel={t.careersPage.hero.ctaLabel}
-        rightStats={t.careersPage.hero.stats}
       />
 
-      {/* Career Disciplines */}
+      {/* Engineering Focus */}
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <div className="text-sm font-medium text-[#0F62FE]">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.careersPage.culture.eyebrow}
               </div>
               <KineticHeadline
                 as="h2"
                 lines={t.careersPage.culture.headline}
-                className="mt-3 text-[clamp(2.1rem,3.9vw,3.6rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+                className="type-section mt-3 text-[#1C2B33]"
               />
-              <p className="mt-5 text-[17px] leading-[1.65] text-[#434D5B]">
+              <p className="type-body mt-5 max-w-[50ch] text-[#434D5B]">
                 {t.careersPage.culture.body}
               </p>
 
@@ -80,7 +79,7 @@ export function CareersClient({
             </div>
           </div>
 
-          <div className="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {t.careersPage.areas.map((area, idx) => (
               <div
                 key={idx}
@@ -100,13 +99,13 @@ export function CareersClient({
 
       {/* Open Roles Section */}
       <section id="openings" className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-col justify-between gap-6 border-b giga-border pb-10 md:flex-row md:items-end">
             <div>
-              <div className="text-sm font-medium giga-accent">
+              <div className="type-eyebrow giga-accent">
                 {t.careersPage.openingsSection.eyebrow}
               </div>
-              <h2 className="font-display mt-3 text-[clamp(2rem,3.8vw,3.5rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink">
+              <h2 className="type-section mt-3 giga-ink">
                 {t.careersPage.openingsSection.headline}
               </h2>
             </div>
@@ -130,7 +129,7 @@ export function CareersClient({
                   key={job.id}
                   className="giga-surface-card flex flex-col justify-between gap-6 rounded-2xl border p-7 transition hover:border-[#0F62FE]/60 md:flex-row md:items-center"
                 >
-                  <div className="max-w-3xl">
+                  <div className="max-w-2xl">
                     <div className="flex flex-wrap items-center gap-3 text-xs font-medium giga-accent">
                       <span>{loc.team}</span>
                       <span className="opacity-40">·</span>
@@ -138,10 +137,8 @@ export function CareersClient({
                       <span className="opacity-40">·</span>
                       <span className="giga-ink-muted">{loc.type}</span>
                     </div>
-                    <h3 className="font-display mt-2 text-2xl font-medium giga-ink">
-                      {loc.title}
-                    </h3>
-                    <p className="mt-2 text-[15px] leading-relaxed giga-ink-secondary">
+                    <h3 className="type-title mt-2 giga-ink">{loc.title}</h3>
+                    <p className="mt-2 text-[15px] leading-[1.55] giga-ink-secondary">
                       {loc.summary}
                     </p>
                   </div>

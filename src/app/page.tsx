@@ -46,51 +46,49 @@ export default function HomePage() {
 
   return (
     <div className="giga-surface">
-      {/* FULL-BLEED 100VH HERO CINEMA (META + PALANTIR KINETIC TITLING) */}
+      {/* FULL-BLEED BRIGHT MULTI-INDUSTRY HERO */}
       <section className="relative flex min-h-[100svh] w-full flex-col justify-between overflow-hidden bg-[#05070A] pt-24 text-white">
         <video
           ref={heroVideoRef}
-          src="/media/videos/home-hero-ai.mp4"
+          src="/media/videos/home-hero-industries.mp4"
           autoPlay
           muted
           loop
           playsInline
           preload="auto"
-          className="absolute inset-0 h-full w-full object-cover brightness-[0.58] contrast-[1.08]"
+          className="absolute inset-0 h-full w-full object-cover brightness-[0.84] contrast-[1.04]"
         />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#05070A]/65 via-transparent to-[#05070A]" />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#05070A]/80 via-[#05070A]/30 to-transparent" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#05070A]/45 via-transparent to-[#05070A]/80" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#05070A]/65 via-[#05070A]/25 to-transparent" />
 
         {/* Top Operational Strip */}
-        <div className="relative z-10 mx-auto flex w-full max-w-[1920px] items-center justify-between px-4 pt-4 sm:px-6 lg:px-10">
-          <div className="text-xs font-medium text-white/75">
-            {t.home.topStrip}
-          </div>
+        <div className="giga-container relative z-10 flex items-center justify-between pt-4">
+          <div className="type-eyebrow text-white/85">{t.home.topStrip}</div>
           <button
             type="button"
             onClick={toggleHeroVideo}
             aria-label={heroPlaying ? t.heroControls.pauseHero : t.heroControls.playHero}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/25 bg-black/45 text-white backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#05070A]"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/30 bg-black/35 text-white backdrop-blur-md transition hover:border-white hover:bg-white hover:text-[#05070A]"
           >
             {heroPlaying ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}
           </button>
         </div>
 
-        {/* Center-Bottom Monumental Dynamic Titling */}
-        <div className="relative z-10 mx-auto my-auto w-full max-w-[1920px] px-4 py-12 sm:px-6 lg:px-10">
-          <DynamicTitleSwitcher phrases={t.home.heroPhrases} intervalMs={4800} />
+        {/* Center-Bottom Hero Statement */}
+        <div className="giga-container relative z-10 my-auto py-12">
+          <DynamicTitleSwitcher phrases={t.home.heroPhrases} intervalMs={4200} />
 
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <Link
               href="/products"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-white px-7 py-4 text-[15px] font-medium text-[#05070A] transition duration-300 hover:bg-[#0F62FE] hover:text-white"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-white px-7 py-3.5 text-[15px] font-medium text-[#05070A] transition duration-300 hover:bg-[#0F62FE] hover:text-white"
             >
               <span>{t.home.heroCtaPrimary}</span>
               <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center gap-2.5 rounded-full border border-white/30 bg-white/[0.04] px-7 py-4 text-[15px] font-medium text-white backdrop-blur-md transition hover:border-white hover:bg-white/12"
+              className="inline-flex items-center gap-2.5 rounded-full border border-white/35 bg-black/25 px-7 py-3.5 text-[15px] font-medium text-white backdrop-blur-md transition hover:border-white hover:bg-white/15"
             >
               <span>{t.home.heroCtaSecondary}</span>
             </Link>
@@ -98,28 +96,28 @@ export default function HomePage() {
         </div>
 
         {/* Hero Chapter Navigation Strip */}
-        <div className="relative z-10 border-t border-white/12 bg-[#05070A]/75 backdrop-blur-lg">
-          <div className="mx-auto flex w-full max-w-[1920px] flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-10">
+        <div className="relative z-10 border-t border-white/15 bg-[#05070A]/65 backdrop-blur-lg">
+          <div className="giga-container flex flex-wrap items-center justify-between gap-4 py-4">
             <div className="flex flex-wrap items-center gap-6 text-[13px] font-medium">
               <a href="#video-chapters" className="text-[#C7D8F8] hover:text-white">
                 {t.home.chapterNav.maas}
               </a>
-              <a href="#chapter-digital" className="text-white/75 hover:text-white">
+              <a href="#chapter-digital" className="text-white/80 hover:text-white">
                 {t.home.chapterNav.core}
               </a>
-              <a href="#chapter-robotics" className="text-white/75 hover:text-white">
+              <a href="#chapter-robotics" className="text-white/80 hover:text-white">
                 {t.home.chapterNav.mobile}
               </a>
-              <a href="#chapter-agriculture" className="text-white/75 hover:text-white">
+              <a href="#chapter-agriculture" className="text-white/80 hover:text-white">
                 {t.home.chapterNav.industries}
               </a>
-              <a href="#chapter-energy" className="text-white/75 hover:text-white">
+              <a href="#chapter-energy" className="text-white/80 hover:text-white">
                 {t.home.chapterNav.safetyAi}
               </a>
             </div>
             <a
               href="#mandate"
-              className="inline-flex items-center gap-2 text-xs font-medium text-white/75 hover:text-white"
+              className="inline-flex items-center gap-2 text-xs font-medium text-white/80 hover:text-white"
             >
               <span>{t.home.chapterNav.scrollToExplore}</span>
               <ArrowDown className="h-3.5 w-3.5" />
@@ -130,52 +128,37 @@ export default function HomePage() {
 
       <EnterpriseTicker />
 
-      {/* INSTITUTIONAL MANDATE BREATHER (ALABASTER EDITORIAL BAND) */}
+      {/* OPERATING THESIS — GOLDEN RATIO 38% / 62% SPLIT */}
       <section id="mandate" className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-4">
-              <div className="text-sm font-medium text-[#0F62FE]">
+            <div className="lg:col-span-5">
+              <div className="type-eyebrow text-[#0F62FE]">
                 {t.home.mandate.eyebrow}
               </div>
-              <p className="font-editorial mt-5 text-[22px] leading-snug text-[#1C2B33] md:text-2xl">
+              <p className="font-editorial type-lead mt-5 max-w-[34ch] text-[#1C2B33]">
                 {t.home.mandate.quote}
               </p>
-              <div className="mt-4 text-xs font-medium text-[#525C6B]">
+              <div className="type-meta mt-4 text-[#5A6472]">
                 {t.home.mandate.attribution}
               </div>
             </div>
 
-            <div className="lg:col-span-8">
+            <div className="lg:col-span-7">
               <KineticHeadline
                 as="h2"
                 lines={t.home.mandate.headlineLines}
-                className="text-[clamp(2.35rem,4.3vw,4.35rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+                className="type-section text-[#1C2B33]"
               />
-              <p className="mt-6 max-w-4xl text-[18px] leading-[1.68] text-[#434D5B]">
+              <p className="type-body mt-6 max-w-[54ch] text-[#434D5B]">
                 {t.home.mandate.body}
               </p>
-
-              <div className="mt-10 grid grid-cols-2 gap-8 border-t border-[#0B0F15]/15 pt-8 md:grid-cols-4">
-                {t.home.mandate.stats.map((stat, idx) => (
-                  <div key={idx}>
-                    <div
-                      className={`font-display text-2xl font-semibold text-[#1C2B33] md:text-3xl ${
-                        idx === 1 ? "tabular-metrics" : ""
-                      }`}
-                    >
-                      {stat.value}
-                    </div>
-                    <div className="mt-1.5 text-sm text-[#525C6B]">{stat.label}</div>
-                  </div>
-                ))}
-              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* FIVE FULL-BLEED MOTION CINEMA CHAPTERS */}
+      {/* FIVE FULL-BLEED CAPABILITY CHAPTERS */}
       <div id="video-chapters" className="bg-[#05070A]">
         {HOME_VIDEO_CHAPTERS.map((chapter, idx) => {
           const localized = t.home.videoChapters[idx] || chapter;
@@ -188,7 +171,7 @@ export default function HomePage() {
                 domainLabel={localized.domainLabel}
                 headline={localized.headline}
                 summary={localized.summary}
-                metrics={localized.metrics}
+                capabilities={localized.capabilities}
                 ctaLabel={localized.ctaLabel}
               />
             </div>
@@ -196,21 +179,21 @@ export default function HomePage() {
         })}
       </div>
 
-      {/* STICKY ARCHITECTURE & SERVICE DELIVERY MATRIX */}
+      {/* STICKY ARCHITECTURE & CAPABILITY MATRIX */}
       <StickyPracticeSection items={localizedStickyPractices} />
 
-      {/* CAPABILITY & WORKFLOW SNAPSHOTS (THEME-AWARE DARK/LIGHT) */}
+      {/* OPERATIONAL WORKFLOWS SNAPSHOT */}
       <section className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="flex flex-col justify-between gap-6 border-b giga-border pb-10 md:flex-row md:items-end">
             <div>
-              <div className="text-sm font-medium giga-accent">
+              <div className="type-eyebrow giga-accent">
                 {t.home.blueprintsSection.eyebrow}
               </div>
               <KineticHeadline
                 as="h2"
                 lines={t.home.blueprintsSection.headlineLines}
-                className="mt-3 text-[clamp(2.2rem,4.2vw,4rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink"
+                className="type-section mt-3 giga-ink"
               />
             </div>
             <Link
@@ -237,25 +220,23 @@ export default function HomePage() {
                       alt={localized.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0F15] via-transparent to-transparent opacity-60" />
-                    <span className="absolute left-5 top-5 rounded-full border border-white/20 bg-black/55 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-md">
+                    <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0F15] via-transparent to-transparent opacity-55" />
+                    <span className="absolute left-5 top-5 rounded-full border border-white/20 bg-black/50 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-md">
                       {localized.code}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7 md:p-8">
                     <div>
-                      <h3 className="font-display text-2xl font-medium leading-snug giga-ink md:text-[26px]">
-                        {localized.title}
-                      </h3>
-                      <p className="mt-3 text-[15.5px] leading-relaxed giga-ink-secondary">
+                      <h3 className="type-title giga-ink">{localized.title}</h3>
+                      <p className="type-body mt-3 max-w-[50ch] giga-ink-secondary">
                         {localized.summary}
                       </p>
                     </div>
 
-                    <div className="mt-7 flex items-center justify-between border-t giga-border pt-5">
-                      <span className="text-sm font-medium giga-accent">
-                        {localized.metric}
+                    <div className="mt-6 flex items-center justify-between border-t giga-border pt-5">
+                      <span className="type-meta font-medium giga-accent">
+                        {localized.flow}
                       </span>
                       <ArrowUpRight className="h-4 w-4 opacity-50 transition group-hover:opacity-100" />
                     </div>

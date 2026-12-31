@@ -15,8 +15,7 @@ export interface StickyPracticeItem {
   headline: string;
   description: string;
   deliverables: string[];
-  impactMetric: string;
-  impactLabel: string;
+  focusNote: string;
   href: string;
 }
 
@@ -56,31 +55,26 @@ export function StickyPracticeSection({
       ref={containerRef}
       className="giga-surface-alt relative border-t"
     >
-      <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+      <div className="giga-container giga-section">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
-          {/* Left Sticky Meta-styled Editorial Panel */}
+          {/* Left Sticky Golden Ratio Column (38%) */}
           <div className="lg:col-span-5">
             <div className="lg:sticky lg:top-28">
-              <div className="text-sm font-medium text-[#0F62FE]">
-                {current.code}
-              </div>
-              <h2 className="font-display mt-3 text-[clamp(2.2rem,4vw,3.75rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]">
+              <div className="type-eyebrow text-[#0F62FE]">{current.code}</div>
+              <h2 className="type-section mt-3 text-[#1C2B33]">
                 {current.pillar}
               </h2>
-              <p className="mt-5 text-[17px] leading-[1.6] text-[#434D5B]">
+              <p className="type-body mt-5 max-w-[44ch] text-[#434D5B]">
                 {t.home.stickySectionSubtitle}
               </p>
 
-              <div className="mt-8 border-t border-[#1C2B33]/15 pt-7">
-                <div className="font-display tabular-metrics text-[clamp(2.2rem,3.6vw,3.1rem)] font-semibold text-[#0F62FE]">
-                  {current.impactMetric}
-                </div>
-                <div className="mt-1.5 text-sm font-medium text-[#434D5B]">
-                  {current.impactLabel}
-                </div>
+              <div className="mt-8 border-t border-[#1C2B33]/12 pt-6">
+                <p className="type-meta max-w-[42ch] text-[#434D5B]">
+                  {current.focusNote}
+                </p>
               </div>
 
-              <div className="mt-9 flex flex-wrap gap-2">
+              <div className="mt-8 flex flex-wrap gap-2">
                 {items.map((it, idx) => (
                   <button
                     key={idx}
@@ -104,44 +98,44 @@ export function StickyPracticeSection({
             </div>
           </div>
 
-          {/* Right Scrolling Engineering Cards */}
-          <div className="space-y-8 lg:col-span-7">
+          {/* Right Scrolling Capability Cards (62%) */}
+          <div className="space-y-6 lg:col-span-7">
             {items.map((item, idx) => {
               const isActive = idx === activeIndex;
               return (
                 <article
                   key={idx}
-                  className={`practice-step-card rounded-2xl border p-8 transition-all duration-500 md:p-11 ${
+                  className={`practice-step-card rounded-2xl border p-8 transition-all duration-500 md:p-10 ${
                     isActive
                       ? "border-[#1C2B33] bg-white shadow-[0_24px_64px_-24px_rgba(28,43,51,0.12)]"
                       : "border-[#1C2B33]/12 bg-white/85 opacity-85"
                   }`}
                 >
-                  <div className="flex items-center justify-between border-b border-[#1C2B33]/10 pb-5">
-                    <span className="text-sm font-medium text-[#434D5B]">
+                  <div className="flex items-center justify-between border-b border-[#1C2B33]/10 pb-4">
+                    <span className="type-meta font-medium text-[#434D5B]">
                       {item.pillar}
                     </span>
                     <Link
                       href={item.href}
-                      className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#0F62FE] hover:text-[#1C2B33]"
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[#0F62FE] hover:text-[#1C2B33]"
                     >
                       <span>{t.home.stickyInspectCta}</span>
                       <ArrowUpRight className="h-4 w-4" />
                     </Link>
                   </div>
 
-                  <h3 className="font-display mt-6 text-[clamp(1.65rem,2.6vw,2.3rem)] font-medium leading-[1.15] text-[#1C2B33]">
+                  <h3 className="type-title mt-5 text-[#1C2B33]">
                     {item.headline}
                   </h3>
-                  <p className="mt-4 text-[16.5px] leading-[1.65] text-[#434D5B]">
+                  <p className="type-body mt-3 max-w-[54ch] text-[#434D5B]">
                     {item.description}
                   </p>
 
-                  <div className="mt-7 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {item.deliverables.map((d) => (
+                  <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    {item.deliverables.map((d, dIdx) => (
                       <div
-                        key={d}
-                        className="flex items-start gap-2.5 rounded-xl border border-[#1C2B33]/10 bg-[#F4F5F7] px-4 py-3 text-[14px] font-medium text-[#1C2B33]"
+                        key={dIdx}
+                        className="flex items-start gap-2.5 rounded-xl border border-[#1C2B33]/10 bg-[#F4F5F7] px-4 py-3 text-sm font-medium text-[#1C2B33]"
                       >
                         <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#0F62FE]" />
                         <span>{d}</span>

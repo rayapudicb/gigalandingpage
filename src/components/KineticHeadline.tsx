@@ -146,15 +146,15 @@ export function DynamicTitleSwitcher({
   const active = phrases[index] || phrases[0];
 
   return (
-    <div ref={blockRef} className="max-w-6xl">
+    <div ref={blockRef} className="max-w-4xl">
       <div className="mb-5 flex items-center gap-3">
-        <span className="inline-flex h-2 w-2 rounded-full bg-[#0064E0] shadow-[0_0_12px_#0064E0]" />
-        <span className="text-[14px] font-medium text-[#C7D8F8]">
+        <span className="inline-flex h-2 w-2 rounded-full bg-[#0F62FE] shadow-[0_0_10px_#0F62FE]" />
+        <span className="type-eyebrow text-[#C7D8F8]">
           {active.eyebrow}
         </span>
       </div>
 
-      <h1 className="font-display text-[clamp(3rem,6.6vw,6.4rem)] font-medium leading-[1.08] tracking-[-0.012em] text-white">
+      <h1 className="type-hero text-white">
         {active.headline.map((line, i) => (
           <span key={`${index}-${i}`} className="reveal-line-mask">
             <span className="dynamic-line-inner block">{line}</span>
@@ -162,7 +162,7 @@ export function DynamicTitleSwitcher({
         ))}
       </h1>
 
-      <p className="dynamic-meta-fade mt-6 max-w-4xl text-[17.5px] leading-[1.65] text-white/85 md:text-[19.5px]">
+      <p className="dynamic-meta-fade type-lead mt-6 max-w-[50ch] text-white/88">
         {active.descriptor}
       </p>
 
@@ -178,8 +178,8 @@ export function DynamicTitleSwitcher({
             <span
               className={`block h-[2.5px] rounded-full transition-all duration-500 ${
                 i === index
-                  ? "w-14 bg-white"
-                  : "w-7 bg-white/30 group-hover:bg-white/60"
+                  ? "w-12 bg-white"
+                  : "w-6 bg-white/35 group-hover:bg-white/70"
               }`}
             />
           </button>

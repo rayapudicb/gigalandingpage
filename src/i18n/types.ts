@@ -105,17 +105,6 @@ export interface TranslationBundle {
     };
   };
   ticker: string[];
-  clients: {
-    ariaLabel: string;
-    eyebrow: string;
-    headline: string;
-    subcopy: string;
-    regions: {
-      "United States": string;
-      Japan: string;
-      China: string;
-    };
-  };
   footer: {
     eyebrow: string;
     headline: string;
@@ -126,13 +115,11 @@ export interface TranslationBundle {
     usAddress: string;
     inEntity: string;
     inAddress: string;
-    followUs: string;
     columns: {
       heading: string;
       links: string[];
     }[];
     copyright: string;
-    slaBadge: string;
     securityBadge: string;
   };
   heroControls: {
@@ -160,7 +147,6 @@ export interface TranslationBundle {
       attribution: string;
       headlineLines: string[];
       body: string;
-      stats: { value: string; label: string }[];
     };
     stickySectionSubtitle: string;
     stickyInspectCta: string;
@@ -170,7 +156,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { label: string; value: string }[];
+      capabilities: string[];
       ctaLabel: string;
     }[];
     stickyPractices: {
@@ -179,8 +165,7 @@ export interface TranslationBundle {
       headline: string;
       description: string;
       deliverables: string[];
-      impactMetric: string;
-      impactLabel: string;
+      focusNote: string;
     }[];
     blueprintsSection: {
       eyebrow: string;
@@ -190,7 +175,7 @@ export interface TranslationBundle {
         code: string;
         title: string;
         summary: string;
-        metric: string;
+        flow: string;
       }[];
     };
   };
@@ -200,7 +185,6 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     portfolioSection: {
       eyebrow: string;
@@ -222,7 +206,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
     maasSection: {
@@ -241,7 +225,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
     mobileSection: {
@@ -260,7 +244,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
   };
@@ -270,12 +254,10 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     directory: {
       eyebrow: string;
       headline: string[];
-      benchmarkLabel: string;
       inspectLabel: string;
     };
     showcaseChapter: {
@@ -283,7 +265,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
     methodology: {
@@ -313,10 +295,7 @@ export interface TranslationBundle {
         heroHeadline: string[];
         heroSubtitle: string;
         overview: string;
-        architecturalApproach: string;
-        slaHighlight: string;
-        slaLabel: string;
-        engagementPhases: { phase: string; duration: string; summary: string }[];
+        engagementPhases: { phase: string; summary: string }[];
         capabilities: { name: string; detail: string }[];
         governanceStandards: string[];
       }
@@ -328,12 +307,10 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     grid: {
       eyebrow: string;
       headline: string[];
-      coreFocusLabel: string;
       explorePackLabel: string;
     };
     showcaseChapter: {
@@ -341,7 +318,7 @@ export interface TranslationBundle {
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
     detail: {
@@ -363,8 +340,6 @@ export interface TranslationBundle {
         heroHeadline: string[];
         heroSubtitle: string;
         sectorContext: string;
-        transformationThesis: string;
-        benchmarks: { value: string; label: string }[];
         fieldSolutions: { title: string; detail: string }[];
         regulatoryFocus: string[];
       }
@@ -376,7 +351,6 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     filterEyebrow: string;
     filterHeadline: string;
@@ -387,17 +361,14 @@ export interface TranslationBundle {
     bottomEyebrow: string;
     bottomHeadline: string;
     bottomCta: string;
-    caseStudies: Record<
+    workflows: Record<
       CaseStudyId,
       {
         code: string;
-        clientProfile: string;
         title: string;
-        duration: string;
-        region: string;
         challenge: string;
         execution: string;
-        outcomes: { value: string; label: string }[];
+        controls: string[];
       }
     >;
   };
@@ -407,7 +378,6 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     eyebrow: string;
     headline: string;
@@ -422,12 +392,9 @@ export interface TranslationBundle {
     posts: Record<
       BlogSlug,
       {
-        publishedDate: string;
-        readTime: string;
         title: string;
         excerpt: string;
         keyTakeaways: string[];
-        author: string;
       }
     >;
   };
@@ -437,7 +404,6 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     eyebrow: string;
     headline: string;
@@ -453,13 +419,10 @@ export interface TranslationBundle {
       ResearchPaperId,
       {
         issueCode: string;
-        publishedDate: string;
-        readTime: string;
         title: string;
         thesisQuote: string;
         abstract: string;
         keyFindings: string[];
-        authors: string;
       }
     >;
   };
@@ -469,7 +432,6 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     culture: {
       eyebrow: string;
@@ -508,21 +470,19 @@ export interface TranslationBundle {
       headline: string[];
       subtitle: string;
       ctaLabel: string;
-      stats: { value: string; label: string }[];
     };
     principles: {
       eyebrow: string;
       headline: string[];
       body: string;
     };
-    metrics: { value: string; label: string }[];
     hubs: { title: string; location: string; focus: string }[];
     charterChapter: {
       chapterCode: string;
       domainLabel: string;
       headline: string[];
       summary: string;
-      metrics: { value: string; label: string }[];
+      capabilities: string[];
       ctaLabel: string;
     };
     orgSection: {

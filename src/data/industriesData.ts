@@ -6,11 +6,9 @@ export interface IndustrySector {
   heroHeadline: string[];
   heroSubtitle: string;
   sectorContext: string;
-  transformationThesis: string;
   cardImage: string;
   detailVideo: string;
   detailImage: string;
-  benchmarks: { value: string; label: string }[];
   fieldSolutions: { title: string; detail: string }[];
   regulatoryFocus: string[];
 }
@@ -21,263 +19,197 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     code: "Manufacturing",
     title: "Discrete & Process Manufacturing",
     shortTitle: "Manufacturing",
-    heroHeadline: ["One plant operating record.", "Work, crew, spares & MRP."],
+    heroHeadline: ["One plant record for", "maintenance, spares & MRP."],
     heroSubtitle:
-      "Gigasys's flagship industry pack connecting asset maintenance, workforce qualification, MRO stores, production orders, and close-out evidence across multi-plant estates.",
+      "Unite asset reliability, worker qualification, MRO stores, production orders, and digital close-out across facilities.",
     sectorContext:
-      "Factories routinely operate asset reliability, spare parts cribs, shift staffing, and production planning as disconnected programs—creating delays whenever opening new plants.",
-    transformationThesis:
-      "Gigasys Technologies configures our manufacturing templates onto GigaOps—uniting equipment meters, breakdown dispatches, component ATP checks, and digital close-out signatures consistently.",
+      "GigaOps configures plant hierarchies, preventive meters, spare reservations, and shop-floor close-out onto one workflow connected cleanly to corporate accounting.",
     cardImage: "/media/images/industries-card-1.jpg",
     detailVideo: "/media/videos/industry-detail-manufacturing.mp4",
     detailImage: "/media/images/industry-detail-1.jpg",
-    benchmarks: [
-      { value: "MaaS Ready", label: "Live telemetry escalated automatically into maintenance work queues" },
-      { value: "Site Agile", label: "Configure terminology and site rules cleanly per factory" },
-      { value: "4-Eyes Close", label: "Formal digital inspection sign-off before equipment restarts" },
-    ],
     fieldSolutions: [
       {
-        title: "Planned PM & Meter-Triggered Work",
-        detail:
-          "Equipment counters, inspection rounds, and MaaS condition thresholds initiate work orders automatically with required spares.",
+        title: "Meter & Condition Maintenance",
+        detail: "Trigger preventive or corrective orders directly from runtime counters and MaaS alerts.",
       },
       {
-        title: "Cutter & Workcenter Conflict Check",
-        detail:
-          "Production and cut jobs verify machine maintenance status in real time before committing customer delivery dates.",
+        title: "Production & Asset Availability",
+        detail: "Check machine maintenance calendars before committing customer delivery dates.",
       },
       {
-        title: "MRO Reservation & Stores Crib Control",
-        detail:
-          "Separate on-hand warehouse counts from job reservations so technicians never walk up to an empty spare bin.",
+        title: "MRO Spare Reservations",
+        detail: "Separate physical storeroom balances from parts allocated to active repair jobs.",
       },
       {
-        title: "Shop-Floor Evidence & Shift Handover",
-        detail:
-          "Photos, LOTO safety checks, calibration records, and true maintenance labor/material cost stay on the job.",
+        title: "Permit & Dual Handback Control",
+        detail: "Record LOTO isolation, calibration checks, photos, and second-person close-out.",
       },
     ],
-    regulatoryFocus: ["LOTO Safety Isolation", "ISO Operational Quality", "Calibration Compliance", "Digital Audit Trail"],
+    regulatoryFocus: ["LOTO Safety Isolation", "ISO Operational Quality", "Calibration Control", "Digital Audit Trail"],
   },
   {
     slug: "precision-agriculture",
     code: "Agriculture",
     title: "Precision Agriculture & Agri-Tech",
     shortTitle: "Precision Agriculture",
-    heroHeadline: ["Keep narrow seasonal", "field windows moving."],
+    heroHeadline: ["Keep distributed fleets", "and irrigation online."],
     heroSubtitle:
-      "Coordinating heavy field equipment maintenance, irrigation telemetry, mobile crews, and depot supply readiness across non-contiguous acreage.",
+      "Coordinate equipment overhauls, remote pump monitoring, offline crews, and regional parts depots across acreage.",
     sectorContext:
-      "Commercial agricultural estates, processing co-ops, and regional irrigation districts face short seasonal planting and harvest windows where any delayed repair or missing part costs an entire crop cycle.",
-    transformationThesis:
-      "Gigasys configures Places & Geospatial zones, MaaS pump and cold-storage monitoring, mobile skill-gated maintenance, and mobile stock issuance so crews never arrive on site unprepared.",
+      "Seasonal planting and harvest windows leave no room for uncoordinated breakdowns. GigaOps pairs rural offline mobile execution with pump and cold-silo MaaS telemetry.",
     cardImage: "/media/images/industries-card-2.jpg",
     detailVideo: "/media/videos/industry-detail-agriculture.mp4",
     detailImage: "/media/images/industry-detail-2.jpg",
-    benchmarks: [
-      { value: "Offline App", label: "Field technicians capture rounds, defects & parts without rural signal" },
-      { value: "Geofenced", label: "GPS-verified time punch and checkpoint validation per farm parcel" },
-      { value: "MaaS Pumps", label: "Continuous monitoring for irrigation pressure, cold silos & generators" },
-    ],
     fieldSolutions: [
       {
-        title: "Field Fleet & Implement Maintenance",
-        detail:
-          "Pre-season inspection rounds, breakdown triage by QR code, and depot parts staging before crews roll out.",
+        title: "Fleet & Implement Readiness",
+        detail: "Run pre-season checklists, QR breakdown intake, and depot spare staging.",
       },
       {
-        title: "Remote Irrigation & Pump MaaS",
-        detail:
-          "Detect abnormal pressure drop, pump cavitation, or power trips remotely and dispatch mobile mechanics immediately.",
+        title: "Irrigation & Silo MaaS",
+        detail: "Monitor pump pressure, power drops, and cold storage temperatures remotely.",
       },
       {
-        title: "Distributed Crew Scheduling & Payroll",
-        detail:
-          "Manage seasonal certifications, geofenced time capture, and pay-ready export across dispersed estate locations.",
+        title: "Geofenced Field Attendance",
+        detail: "Verify seasonal qualifications and location-stamped hours across dispersed blocks.",
       },
       {
-        title: "Weighbridge & Silo Inventory Receipt",
-        detail:
-          "Grade incoming lots cleanly, record moisture checks, and maintain traceable cold-chain and chemical stores control.",
+        title: "Weighbridge & Lot Stores",
+        detail: "Record incoming harvest grading, moisture logs, and input chemical balances.",
       },
     ],
-    regulatoryFocus: ["Food Safety Traceability", "Heavy Fleet Readiness", "Water & Input Accounting"],
+    regulatoryFocus: ["Traceable Lot Custody", "Fleet Readiness", "Zone Timekeeping"],
   },
   {
     slug: "financial-core-banking",
     code: "Retail & Commerce",
     title: "E-Commerce, Retail & Multi-Site Stock",
     shortTitle: "Retail & Commerce",
-    heroHeadline: ["Promise what your stores", "and DCs can fulfil."],
+    heroHeadline: ["Promise what your stores", "and hubs can deliver."],
     heroSubtitle:
-      "Connecting GigaCommerce catalogues, real-time inventory ATP, store equipment uptime, regional crew rosters, and omnichannel customer engagement.",
+      "Connect catalogs, live warehouse ATP checks, facility refrigeration maintenance, and omnichannel order fulfillment.",
     sectorContext:
-      "Retail chains and distribution centers juggle online order promises against regional stock transfers, cold-case maintenance failures, cut-size orders, and distributed store teams.",
-    transformationThesis:
-      "Gigasys unites whole-unit and custom-dimension ordering, real-time warehouse ATP checks, RMA returns inspection, and facility maintenance on a shared core paired with MyPint loyalty tools.",
+      "Retailers balance online orders, store transfers, cold-case reliability, and returned inventory. GigaOps aligns fulfillment commitments with real warehouse and equipment capacity.",
     cardImage: "/media/images/industries-card-3.jpg",
     detailVideo: "/media/videos/industry-detail-banking.mp4",
     detailImage: "/media/images/industry-detail-3.jpg",
-    benchmarks: [
-      { value: "Real-Time ATP", label: "Instant available-to-promise checks across stores and distribution hubs" },
-      { value: "Cut & Unit", label: "Native support for whole-item SKUs alongside custom cut dimensions" },
-      { value: "Unified RMA", label: "Structured reverse returns grading directly back into saleable or scrap bins" },
-    ],
     fieldSolutions: [
       {
-        title: "Multi-Warehouse ATP & Stock Transfers",
-        detail:
-          "Reserve stock dynamically per sales order and balance inventory cleanly across store backrooms and regional depots.",
+        title: "Live Multi-Site ATP",
+        detail: "Reserve stock dynamically across regional distribution hubs and store backrooms.",
       },
       {
-        title: "Store HVAC, Refrigeration & DC Conveyors",
-        detail:
-          "Prevent perishables spoilage via automated MaaS thermal alerts escalating straight to store facility contractors.",
+        title: "Cold-Case & Facility Uptime",
+        detail: "Route refrigeration thermal excursions straight to store maintenance contractors.",
       },
       {
-        title: "Digital Commerce & Loyalty Stack",
-        detail:
-          "Power catalog pricing rules, order fulfillment, automated customer communications, and merchant rewards workflows.",
+        title: "GigaCommerce & Custom Sizing",
+        detail: "Support whole-item SKUs alongside cut-to-order fulfillment and invoicing.",
       },
       {
-        title: "Crew Rosters & Compliance Checks",
-        detail:
-          "Ensure licensed forklift and store handling staff are rostered cleanly across multi-shift warehouse peaks.",
+        title: "Inspected Reverse RMA",
+        detail: "Grade returned goods straight back into saleable inventory or write-off bins.",
       },
     ],
-    regulatoryFocus: ["Cold-Chain Integrity", "Tax & Multi-Currency Accuracy", "Three-Way Vendor AP Control"],
+    regulatoryFocus: ["Cold-Chain Integrity", "Inventory Accuracy", "Three-Way Vendor Match"],
   },
   {
     slug: "autonomous-logistics",
     code: "Logistics",
-    title: "Transport, Ports & Cold-Chain Warehousing",
+    title: "Transport, Ports & Cold-Chain",
     shortTitle: "Logistics & Fleet",
-    heroHeadline: ["Keep every depot vehicle", "and run ready to dispatch."],
+    heroHeadline: ["Keep every depot unit", "inspected and dispatch ready."],
     heroSubtitle:
-      "Bringing daily vehicle defect checks, depot maintenance bays, tire/part cribs, driver shifts, and proof-of-delivery together.",
+      "Unite daily vehicle pre-trip checks, maintenance bays, tire and parts cribs, driver shifts, and delivery proof.",
     sectorContext:
-      "Fleet depots and port terminals lose utilization whenever driver pre-trip inspection defects sit unnoticed in paper folders or maintenance delays miss dispatch windows.",
-    transformationThesis:
-      "Gigasys connects driver defect intake, bay technician scheduling, mobile barcode parts issue, and customer delivery proof inside one continuous operational timeline.",
+      "Fleet terminals stall when driver defect cards sit unlogged on clipboards. GigaOps routes walk-around inspections directly into workshop schedules and mobile stores.",
     cardImage: "/media/images/industries-card-4.jpg",
     detailVideo: "/media/videos/industry-detail-logistics.mp4",
     detailImage: "/media/images/industry-detail-4.jpg",
-    benchmarks: [
-      { value: "Pre-Trip Digital", label: "Walk-around vehicle inspections feeding instant bay corrective work" },
-      { value: "Depot-to-POD", label: "Dispatch readiness, warehouse cross-dock pick & verified delivery evidence" },
-      { value: "Yard Geofence", label: "Zone-level tracking for trailers, containers, cranes & mobile equipment" },
-    ],
     fieldSolutions: [
       {
-        title: "Pre-Trip Checks & Fleet PM Bays",
-        detail:
-          "Turn failed daily safety checks into scheduled workshop bays aligned cleanly with vehicle odometer triggers.",
+        title: "Pre-Trip Defect Intake",
+        detail: "Convert failed walk-around vehicle checks into prioritized workshop bay tickets.",
       },
       {
-        title: "Cold-Chain Excursion MaaS Alerts",
-        detail:
-          "Monitor reefer container temperatures in transit and trigger depot containment immediately on threshold drift.",
+        title: "Cold-Chain Excursion Alerts",
+        detail: "Track refrigerated trailer stability and escalate temperature drifts early.",
       },
       {
-        title: "Depot Parts Crib & Procurement",
-        detail:
-          "Track consumables, spare kits, and min-max vendor replenishments with formal three-way invoice matching.",
+        title: "Depot Parts & Procurement",
+        detail: "Manage spare kits, tires, and min-max restocking with three-way bill verification.",
       },
       {
-        title: "Cross-Dock Crew & Permit Dispatch",
-        detail:
-          "Match certified operators cleanly to crane and terminal equipment shifts while logging gate contractor entries.",
+        title: "Yard Zone & Equipment Gates",
+        detail: "Match certified operators cleanly to terminal cranes and depot equipment.",
       },
     ],
-    regulatoryFocus: ["Roadworthiness & Pre-Trip Logs", "GDP Cold-Chain Monitoring", "Contractor Gate Safety"],
+    regulatoryFocus: ["Pre-Trip Inspection Logs", "Cold-Chain Monitoring", "Contractor Gate Safety"],
   },
   {
     slug: "clean-energy-utilities",
     code: "Energy & Utilities",
-    title: "Energy, Grid & Distributed Utilities",
+    title: "Energy, Grid & Utilities",
     shortTitle: "Energy & Utilities",
-    heroHeadline: ["Route qualified crews to", "distributed network faults."],
+    heroHeadline: ["Dispatch certified crews", "to verified network faults."],
     heroSubtitle:
-      "Linking remote substation and renewable site telemetry, geospatial network zones, high-voltage credentials, and verified field restoration.",
+      "Combine remote substation and turbine MaaS telemetry with switching permits, credentials, and offline restoration.",
     sectorContext:
-      "Grid operators, solar portfolios, and utility field contractors manage vast networks where sending an uncertified crew or arriving without isolating permits wastes hours during critical outages.",
-    transformationThesis:
-      "Gigasys pairs hardware-agnostic MaaS network telemetry with Geospatial corridor mapping, strict skill-gating on mobile work orders, and offline field restoration evidence.",
+      "Distributed utilities require strict safety authorization before work starts. GigaOps validates high-voltage credentials, isolates permits, and buffers field close-out offline.",
     cardImage: "/media/images/industries-card-5.jpg",
     detailVideo: "/media/videos/industry-detail-energy.mp4",
     detailImage: "/media/images/industry-detail-5.jpg",
-    benchmarks: [
-      { value: "Skill-Gated", label: "High-voltage permits strictly enforce current operator certifications" },
-      { value: "MaaS ROC", label: "Separates real feeder faults from temporary gateway telemetry blackouts" },
-      { value: "Offline Sync", label: "Field crews record pole photos, switching logs & close-out offline" },
-    ],
     fieldSolutions: [
       {
-        title: "Substation, Wind & Solar MaaS Monitoring",
-        detail:
-          "Aggregate multi-site operational status, correlate feeder alarms, and escalate breaches under SLA clocks.",
+        title: "Substation & Asset MaaS",
+        detail: "Aggregate remote operational status while separating link drops from real faults.",
       },
       {
-        title: "Permits, LOTO & High-Voltage Safety",
-        detail:
-          "Enforce step-by-step isolation checklists and four-eyes authorization before energized asset return.",
+        title: "Switching & LOTO Permits",
+        detail: "Enforce isolation checklists and dual handback verification before re-energizing.",
       },
       {
-        title: "Geospatial Network & Crew Routing",
-        detail:
-          "Tie assets, fault corridors, and crew dispatch directly to verified regional service zones and access permits.",
+        title: "Geospatial Corridor Routing",
+        detail: "Tie asset locations and access rules cleanly to regional dispatch zones.",
       },
       {
-        title: "Spares Staging & Vehicle Checks",
-        detail:
-          "Verify transformer kits and truck inventory ahead of storm dispatch with full field cost attribution.",
+        title: "Spares & Truck Staging",
+        detail: "Verify transformer kits and crew vehicle stock ahead of field deployment.",
       },
     ],
-    regulatoryFocus: ["High-Voltage Switching Permits", "Critical Infrastructure Isolation", "Outage Audit Trails"],
+    regulatoryFocus: ["Switching Permits", "Asset Isolation Rules", "Restoration Audit Logs"],
   },
   {
     slug: "life-sciences-clinical",
     code: "Life Sciences",
-    title: "Pharmaceuticals, Chemistry & Healthcare",
+    title: "Pharmaceuticals & Healthcare",
     shortTitle: "Life Sciences",
     heroHeadline: ["Screen route hazards early.", "Validate every plant round."],
     heroSubtitle:
-      "SPEED chemistry process-safety screening alongside calibration management, cleanroom operator rounds, batch evidence, and four-eyes release.",
+      "SPEED synthesis hazard screening paired with instrument calibration, cleanroom rounds, and dual QA release.",
     sectorContext:
-      "Pharmaceutical plants, contract manufacturing sites, and clinical facilities require unbreakable audit custody—yet early synthesis route hazards often surface late during scale-up.",
-    transformationThesis:
-      "Gigasys unifies early desk process-safety screening in SPEED with calibrated GMP asset schedules, role-scoped signatures, and tamper-evident cleanroom inspection logs in GigaOps.",
+      "Life sciences teams discover hazards too late when safety checks sit in offline spreadsheets. SPEED brings route evaluation to the desk alongside governed GMP maintenance records.",
     cardImage: "/media/images/industries-card-6.jpg",
     detailVideo: "/media/videos/industry-detail-lifesciences.mp4",
     detailImage: "/media/images/industry-detail-6.jpg",
-    benchmarks: [
-      { value: "SPEED Core", label: "Desk-stage energetic, thermal & synthesis hazard screening before scale-up" },
-      { value: "4-Eyes QA", label: "Mandatory dual electronic verification on calibration & work close-out" },
-      { value: "Audit Trail", label: "Immutable timestamped trail linking people, certificates, lots & tools" },
-    ],
     fieldSolutions: [
       {
-        title: "SPEED Chemical Process Safety Screening",
-        detail:
-          "Evaluate reaction hazards, oxygen balance, and route thermochemistry before transferring processes into plant reactors.",
+        title: "SPEED Chemical Hazard Screening",
+        detail: "Calculate thermal runaway risk, oxygen balance, and reaction criticality before pilot transfer.",
       },
       {
-        title: "GMP Asset Calibration & Cleanroom Rounds",
-        detail:
-          "Enforce scheduled instrument calibration, differential pressure checkpoints, and automatic deviation CAPA triggers.",
+        title: "Instrument Calibration & Cleanrooms",
+        detail: "Track scheduled calibration due dates, room differentials, and follow-up deviations.",
       },
       {
-        title: "Quarantined Materials & Review Releases",
-        detail:
-          "Hold received excipients and spare components in quarantine queues until Quality Assurance signs release approval.",
+        title: "Quarantine & QA Hold Queues",
+        detail: "Restrict received batches until formal Quality Assurance release approval clears.",
       },
       {
-        title: "Healthcare & Sterile Facility Uptime",
-        detail:
-          "Monitor cold pharmacies, negative-pressure rooms, and medical gas infrastructure under 24/7 MaaS SLA visibility.",
+        title: "Clinical Utility Monitoring",
+        detail: "Monitor cold pharmacies, negative-pressure rooms, and medical gas infrastructure.",
       },
     ],
-    regulatoryFocus: ["Electronic Record Integrity", "Dual-Sign Quality Review", "Calibration Traceability", "Process Safety Governance"],
+    regulatoryFocus: ["Record Integrity", "Dual QA Release", "Calibration Traceability", "Process Safety"],
   },
 ];

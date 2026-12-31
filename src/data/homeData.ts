@@ -1,21 +1,21 @@
 export const HOME_HERO_PHRASES = [
   {
-    eyebrow: "Monitoring-as-a-Service (MaaS)",
-    headline: ["Continuous telemetry.", "Verified operational action."],
-    descriptor:
-      "Deploy hardware-agnostic asset monitoring standalone or wired directly into maintenance dispatch, spare parts readiness, and SLA escalation across distributed facilities.",
-  },
-  {
     eyebrow: "GigaOps Operations Platform",
-    headline: ["One operating record", "for plants and fleets."],
+    headline: ["One operating system", "for physical industry."],
     descriptor:
-      "Gigasys Technologies unites maintenance, workforce scheduling, inventory control, manufacturing, process safety, and finance on one platform configured for each facility.",
+      "Maintenance, workforce readiness, inventory control, safety, and operations on a single core.",
   },
   {
-    eyebrow: "Frontline Mobile & Applied AI",
-    headline: ["Built for the crew", "on the plant floor."],
+    eyebrow: "Monitoring-as-a-Service (MaaS)",
+    headline: ["Continuous telemetry.", "Verified dispatch."],
     descriptor:
-      "Online and offline mobile execution, grounded operational assistance, and four-eyes digital sign-offs ensuring every field job closes with verified accountability.",
+      "Hardware-agnostic edge monitoring that separates connectivity noise from real equipment faults.",
+  },
+  {
+    eyebrow: "Frontline Mobile & Safety",
+    headline: ["Built for the crew", "on the floor."],
+    descriptor:
+      "Online and offline field execution backed by permit gates, chemistry safety, and digital sign-off.",
   },
 ];
 
@@ -23,69 +23,69 @@ export const HOME_VIDEO_CHAPTERS = [
   {
     videoSrc: "/media/videos/home-chapter-manufacturing.mp4",
     chapterCode: "MaaS Monitoring",
-    domainLabel: "Monitoring-as-a-Service (MaaS)",
-    headline: ["Continuous telemetry.", "Decisive root cause."],
+    domainLabel: "Remote Asset Telemetry",
+    headline: ["See equipment clearly.", "Act only on real faults."],
     summary:
-      "Monitor plant equipment health, utilities, and cold-chain corridors without replacing existing local safety controls. Correlated anomalies route straight into technician queues and SLA tracking.",
-    metrics: [
-      { value: "Store & Forward", label: "Resilient buffering preserving telemetry through outages" },
-      { value: "24/7 ROC", label: "Portfolio oversight separating condition from connectivity health" },
+      "Capture read-only equipment signals across plants while keeping emergency stops inside local site hardware.",
+    capabilities: [
+      "Store-and-forward edge buffering preserves data through WAN outages",
+      "Multi-signal rules route verified incidents straight to maintenance queues",
     ],
     href: "/products#maas",
-    ctaLabel: "Explore MaaS Capabilities",
+    ctaLabel: "Explore MaaS",
   },
   {
     videoSrc: "/media/videos/home-chapter-digital.mp4",
     chapterCode: "Operations Core",
-    domainLabel: "GigaOps Platform & Enterprise Integration",
-    headline: ["Unify execution.", "Keep trusted ledgers synced."],
+    domainLabel: "GigaOps Platform",
+    headline: ["Unify plant execution.", "Keep corporate books synced."],
     summary:
-      "Give distributed plants and service depots one operational workspace for maintenance, stores, and crew scheduling—connected cleanly into existing corporate financial systems.",
-    metrics: [
-      { value: "Single Record", label: "Assets, crews, parts, and finance aligned per job" },
-      { value: "99.99% SLA", label: "High-availability enterprise cloud with strict tenant isolation" },
+      "Manage work orders, spares, rosters, and production in one workspace connected cleanly to existing ERPs.",
+    capabilities: [
+      "Single operational ledger shared by engineering, stores, and finance",
+      "Configurable site hierarchies without duplicating software stacks",
     ],
     href: "/services/digital-core-modernization",
-    ctaLabel: "Explore Enterprise Core",
+    ctaLabel: "Explore Operations Core",
   },
   {
     videoSrc: "/media/videos/home-chapter-robotics.mp4",
-    chapterCode: "Field Execution",
-    domainLabel: "Maintenance, EAM & Frontline Mobile",
-    headline: ["Zero paper gaps between", "alarm and sign-off."],
+    chapterCode: "Frontline Mobile",
+    domainLabel: "Point-of-Work Execution",
+    headline: ["Zero paper gaps from", "fault to handback."],
     summary:
-      "Equip technicians with mobile inspection rounds, permit gates, QR spare picking, and four-eyes digital sign-offs that operate reliably inside zero-connectivity plant zones.",
-    metrics: [
-      { value: "Offline Ready", label: "Durable on-device execution with verified core sync" },
-      { value: "Four-Eyes Proof", label: "Digital close-out photos, meters, and supervisor handback" },
+      "Inspect, issue parts, verify permits, and sign off jobs reliably inside dead zones and remote facilities.",
+    capabilities: [
+      "Deterministic local queue syncing cleanly once connectivity returns",
+      "Photos, meter baselines, and dual electronic close-out signatures",
     ],
     href: "/products#mobile",
-    ctaLabel: "Explore Frontline Mobile",
+    ctaLabel: "Explore Mobile Execution",
   },
   {
     videoSrc: "/media/videos/home-chapter-agriculture.mp4",
-    chapterCode: "Industry Solutions",
-    domainLabel: "Tailored Sector Configurations",
-    headline: ["Configured per sector.", "Standardized across sites."],
+    chapterCode: "Industry Packs",
+    domainLabel: "Sector Configurations",
+    headline: ["Adapted per sector.", "Consistent across sites."],
     summary:
-      "Adapt asset hierarchies, quality hold gates, and scheduling rules for manufacturing plants, agricultural fleets, pharmaceutical labs, and logistics hubs without multi-site fragmentation.",
-    metrics: [
-      { value: "Rapid Rollout", label: "Onboard new plants through metadata configuration" },
-      { value: "Multi-Site Control", label: "Consistent KPIs and audit trails across regions" },
+      "Configure asset trees, compliance rules, and dispatch workflows for plants, fields, utilities, and labs.",
+    capabilities: [
+      "Manufacturing, pharma, agriculture, energy, retail, and fleet templates",
+      "Consistent audit governance across every new facility",
     ],
     href: "/industries/smart-manufacturing",
-    ctaLabel: "Explore Industry Solutions",
+    ctaLabel: "Explore Industries",
   },
   {
     videoSrc: "/media/videos/home-chapter-energy.mp4",
-    chapterCode: "Safety & AI",
-    domainLabel: "SPEED Process Safety & Giga AI",
-    headline: ["Early hazard screening", "and grounded AI assistance."],
+    chapterCode: "SPEED & Giga AI",
+    domainLabel: "Process Safety & Assisted Triage",
+    headline: ["Screen risk early.", "Assist crews safely."],
     summary:
-      "SPEED evaluates synthesis thermal hazards before plant scale-up, while real-time AI voice and workflow tools retrieve verified procedures under supervisor oversight.",
-    metrics: [
-      { value: "SPEED Safety", label: "Desk-stage energetic and thermal synthesis risk screening" },
-      { value: "< 500 ms", label: "Real-time voice streaming grounded in enterprise SOPs" },
+      "Evaluate chemical reaction hazards in SPEED before scale-up, and surface approved SOPs under human sign-off.",
+    capabilities: [
+      "Desk-stage thermal and stoichiometric route screening in SPEED",
+      "Grounded procedure retrieval and triage gated by supervisor review",
     ],
     href: "/products#speed",
     ctaLabel: "Explore Safety & AI",
@@ -94,106 +94,102 @@ export const HOME_VIDEO_CHAPTERS = [
 
 export const HOME_STICKY_PRACTICES = [
   {
-    code: "MaaS Monitoring",
+    code: "MaaS",
     pillar: "Monitoring-as-a-Service",
-    headline: "Turn continuous equipment signals into faster resolution and lower downtime.",
+    headline: "Distinguish genuine machine degradation from transient network noise.",
     description:
-      "Connect industrial sensors, meters, and gateways across facilities. Our MaaS layer filters noisy alerts, distinguishes connectivity drops from machine faults, and escalates verified incidents against contractual SLA clocks.",
+      "Connect meters, sensors, and gateways cleanly with read-only edge adapters that trigger maintenance only when physical rules confirm.",
     deliverables: [
-      "Read-only edge acquisition with store-and-forward replay",
-      "Duration, rate-of-change & multi-signal fault rules",
-      "Incident correlation eliminating alarm floods",
-      "Multi-site SLA monitoring & automated dispatch",
+      "Read-only edge collection with local buffering",
+      "Duration and multi-signal condition rules",
+      "Incident correlation reducing alert storms",
+      "Standalone monitoring or direct ticket dispatch",
     ],
-    impactMetric: "MaaS 24/7",
-    impactLabel: "Standalone monitoring or native integration into GigaOps maintenance",
+    focusNote: "Hardware-agnostic edge telemetry preserving local safety controller autonomy.",
     href: "/products#maas",
   },
   {
     code: "Operations Core",
     pillar: "GigaOps Unified Core",
-    headline: "One operational workspace linking maintenance, workforce, inventory, and finance.",
+    headline: "Connect assets, crews, inventory, and financial controls per site.",
     description:
-      "Replace disconnected spreadsheets and site trackers with one governed workspace. Every inspection, spare part reservation, labor punch, and vendor invoice stays traceable to a single source of truth.",
+      "Replace disconnected spreadsheets with a shared workspace where every task, spare reservation, and vendor bill ties back to one record.",
     deliverables: [
-      "Preventive maintenance, LOTO permits & calibration",
-      "Skill-verified crew scheduling & geofenced timekeeping",
-      "Real-time spares ATP, reservations & cycle counts",
-      "Bi-directional sync with corporate ERP & payroll",
+      "Preventive schedules, LOTO permits & calibration",
+      "Qualification-gated crew dispatch & attendance",
+      "Real-time spares ATP reservations & bin counts",
+      "Governed ERP and accounting system sync",
     ],
-    impactMetric: "Single Core",
-    impactLabel: "Configured for each site without fragmenting corporate governance",
+    focusNote: "One platform foundation configured cleanly for each site and division.",
     href: "/products#gigaops",
   },
   {
     code: "Frontline Mobile",
-    pillar: "Offline Crew Execution",
-    headline: "Practical mobile workflows built for technicians and operators in the field.",
+    pillar: "Online & Offline App",
+    headline: "Keep technicians moving across basement rooms and remote yards.",
     description:
-      "Technicians scan asset tags, complete guided checklists, issue spare parts, and capture e-signatures directly on mobile or tablet—staying productive across subterranean rooms and remote yards.",
+      "Execute guided rounds, scan machine barcodes, issue spares, and record digital sign-offs online or offline on one device.",
     deliverables: [
-      "QR fault reporting & barcode asset verification",
-      "Skill & safety certification checks prior to start",
-      "Pre/post photos, meter logs & digital handback",
-      "Deterministic local queue with server receipt confirmation",
+      "QR defect intake & barcode tag confirmation",
+      "Active certification checks prior to start",
+      "Pre/post repair photos & meter readings",
+      "Pending-sync status visible until confirmed",
     ],
-    impactMetric: "Offline Ready",
-    impactLabel: "Uninterrupted execution inside dead zones and remote depots",
+    focusNote: "Built for real field connectivity conditions with transparent local state.",
     href: "/products#mobile",
   },
   {
-    code: "Safety & AI",
-    pillar: "SPEED & Giga AI",
-    headline: "Prevent synthesis hazards early and guide live operations with grounded AI.",
+    code: "SPEED & AI",
+    pillar: "Process Safety & Giga AI",
+    headline: "Surface chemistry hazards before pilot trials and retrieve verified SOPs.",
     description:
-      "Laboratory teams assess thermal risks prior to batch commitments, while Giga AI assistants provide sub-500ms voice retrieval of verified procedures with instant human escalation.",
+      "Run reaction safety checks in SPEED alongside operational triage assistants anchored strictly to internal documentation.",
     deliverables: [
-      "SPEED chemical thermal & energetic risk scoring",
-      "Sub-500ms streaming voice & telephony agents",
-      "Live supervisor whisper & full interaction transcripts",
-      "GigaCommerce, GigaCRM & TextFly enterprise extensions",
+      "Thermal and energetic route hazard scoring",
+      "Grounded voice & procedure lookup assistants",
+      "Live call monitoring & human approval gates",
+      "B2B ordering, CRM & auditable messaging extensions",
     ],
-    impactMetric: "Verified Value",
-    impactLabel: "Faster triage, safer chemistry, and strict human accountability",
+    focusNote: "Human operators always approve production and regulatory state changes.",
     href: "/services/ai-cognitive-engineering",
   },
 ];
 
 export const HOME_FIELD_DISPATCHES = [
   {
-    code: "MaaS Monitoring",
-    title: "Separating Equipment Health From Network Dropouts Across Plants",
+    code: "Telemetry",
+    title: "Separating Equipment Faults From Network Dropouts",
     summary:
-      "How correlated state rules reserve spare parts and dispatch qualified technicians before minor anomalies become unplanned stoppages.",
+      "Multi-signal rules confirm true machine drift and reserve required parts before dispatch.",
     image: "/media/images/home-dispatch-1.jpg",
     href: "/products#maas",
-    metric: "Telemetry → Triage → Action",
+    flow: "Signal → Rule → Action",
   },
   {
-    code: "Frontline Mobile",
-    title: "Digital Rounds, Spare Issues, and Verified Handbacks on One App",
+    code: "Mobility",
+    title: "Guided Rounds, Spares Issue & Dual Handback",
     summary:
-      "Eliminate paper travelers and informal chat updates with barcode scans, skill verification, photo proof, and formal digital sign-offs.",
+      "Replace paper job cards with barcode scanning, safety gate checks, and signed digital close-out.",
     image: "/media/images/home-dispatch-2.jpg",
     href: "/products#mobile",
-    metric: "Online & Offline Execution",
+    flow: "Online & Offline Sync",
   },
   {
-    code: "Manufacturing & Supply",
-    title: "Connecting Customer Commitments Directly to Plant Floor Capacity",
+    code: "Manufacturing",
+    title: "Aligning Customer Orders With Line Readiness",
     summary:
-      "Unite real-time material availability, cut-shop scheduling, quality holds, and proof of delivery inside a single transparent workflow.",
+      "Validate raw stock reservations and live cutter maintenance windows before confirming delivery.",
     image: "/media/images/home-dispatch-3.jpg",
     href: "/services/supply-chain-digital-twins",
-    metric: "Order → Production → Delivery",
+    flow: "Order → Schedule → Delivery",
   },
   {
-    code: "Distributed Operations",
-    title: "Keeping Seasonal Field Fleets and Pump Stations Running on Schedule",
+    code: "Field Estates",
+    title: "Operating Pump Stations & Agricultural Fleets",
     summary:
-      "Coordinate maintenance hours, equipment calibration, and regional spares depots across non-contiguous agricultural and utility sites.",
+      "Coordinate geofenced field crews, seasonal overhauls, and rural depot inventory cleanly.",
     image: "/media/images/home-dispatch-4.jpg",
     href: "/industries/precision-agriculture",
-    metric: "Multi-Site Field Reliability",
+    flow: "Distributed Fleet Ops",
   },
 ];

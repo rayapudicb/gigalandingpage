@@ -34,15 +34,15 @@ export default function ContactPage() {
       />
 
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
             {/* Interactive Scoping Brief Form */}
             <div className="lg:col-span-7">
               <div className="rounded-2xl border border-[#0B0F15]/12 bg-white p-8 md:p-10">
-                <div className="text-sm font-medium text-[#0F62FE]">
+                <div className="type-eyebrow text-[#0F62FE]">
                   {t.contactPage.form.eyebrow}
                 </div>
-                <h2 className="font-display mt-3 text-3xl font-medium text-[#1C2B33] md:text-4xl">
+                <h2 className="type-section mt-3 text-[#1C2B33]">
                   {t.contactPage.form.headline}
                 </h2>
 
@@ -213,13 +213,13 @@ export default function ContactPage() {
                         />
                       </div>
                       <div className="p-6 sm:col-span-7">
-                        <div className="text-xs font-semibold text-[#0F62FE]">
+                        <div className="type-meta font-semibold text-[#0F62FE]">
                           {loc.region}
                         </div>
-                        <h3 className="font-display mt-1 text-2xl font-medium text-[#1C2B33]">
+                        <h3 className="type-title mt-1 text-[#1C2B33]">
                           {loc.city}
                         </h3>
-                        <div className="mt-1 text-xs font-medium text-[#525C6B]">
+                        <div className="type-meta mt-1 font-medium text-[#5A6472]">
                           {loc.entity}
                         </div>
                         <div className="mt-4 space-y-2.5 text-xs text-[#434D5B]">

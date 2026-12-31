@@ -29,20 +29,19 @@ export function ServicesClient({
         subtitle={t.servicesPage.hero.subtitle}
         ctaHref="/contact"
         ctaLabel={t.servicesPage.hero.ctaLabel}
-        rightStats={t.servicesPage.hero.stats}
       />
 
-      {/* Editorial Grid of All 6 Practices */}
+      {/* Practice Directory Grid */}
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="border-b border-[#0B0F15]/12 pb-10">
-            <div className="text-sm font-medium text-[#0F62FE]">
+            <div className="type-eyebrow text-[#0F62FE]">
               {t.servicesPage.directory.eyebrow}
             </div>
             <KineticHeadline
               as="h2"
               lines={t.servicesPage.directory.headline}
-              className="mt-3 text-[clamp(2.2rem,4.2vw,4.1rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+              className="type-section mt-3 text-[#1C2B33]"
             />
           </div>
 
@@ -62,30 +61,23 @@ export function ServicesClient({
                       alt={loc.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/80 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {loc.code}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7">
                     <div>
-                      <h3 className="font-display text-2xl font-medium leading-snug text-[#1C2B33]">
-                        {loc.title}
-                      </h3>
-                      <p className="mt-3 text-[15px] leading-relaxed text-[#434D5B]">
+                      <h3 className="type-title text-[#1C2B33]">{loc.title}</h3>
+                      <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                         {loc.heroSubtitle}
                       </p>
                     </div>
 
-                    <div className="mt-7 flex items-center justify-between border-t border-[#0B0F15]/10 pt-5">
-                      <div>
-                        <div className="font-display tabular-metrics text-lg font-semibold text-[#0F62FE]">
-                          {loc.slaHighlight}
-                        </div>
-                        <div className="text-xs text-[#525C6B]">
-                          {t.servicesPage.directory.benchmarkLabel}
-                        </div>
-                      </div>
+                    <div className="mt-6 flex items-center justify-between border-t border-[#0B0F15]/10 pt-4">
+                      <span className="type-meta text-[#5A6472]">
+                        {loc.shortTitle}
+                      </span>
                       <span className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1C2B33] group-hover:text-[#0F62FE]">
                         <span>{t.servicesPage.directory.inspectLabel}</span>
                         <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -99,25 +91,25 @@ export function ServicesClient({
         </div>
       </section>
 
-      {/* Mid-Page Full-Bleed Showcase Video */}
+      {/* Mid-Page Showcase Video */}
       <FullBleedVideoChapter
         videoSrc={showcaseVideoSrc}
         chapterCode={t.servicesPage.showcaseChapter.chapterCode}
         domainLabel={t.servicesPage.showcaseChapter.domainLabel}
         headline={t.servicesPage.showcaseChapter.headline}
         summary={t.servicesPage.showcaseChapter.summary}
-        metrics={t.servicesPage.showcaseChapter.metrics}
+        capabilities={t.servicesPage.showcaseChapter.capabilities}
         href="/work"
         ctaLabel={t.servicesPage.showcaseChapter.ctaLabel}
       />
 
-      {/* Operating Model Matrix (Theme-Aware Dark / Light) */}
+      {/* Delivery Stages */}
       <section className="giga-surface border-t giga-border">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
-          <div className="text-sm font-medium giga-accent">
+        <div className="giga-container giga-section">
+          <div className="type-eyebrow giga-accent">
             {t.servicesPage.methodology.eyebrow}
           </div>
-          <h2 className="font-display mt-3 text-[clamp(2.1rem,4vw,3.85rem)] font-medium leading-[1.08] tracking-[-0.012em] giga-ink">
+          <h2 className="type-section mt-3 giga-ink">
             {t.servicesPage.methodology.headline}
           </h2>
 
@@ -128,13 +120,13 @@ export function ServicesClient({
                 className="giga-surface-card flex flex-col justify-between rounded-2xl border p-7 md:p-8"
               >
                 <div>
-                  <span className="text-xs font-semibold giga-accent">
+                  <span className="type-eyebrow giga-accent">
                     {t.servicesPage.methodology.phasePrefix} {stage.step}
                   </span>
-                  <h3 className="font-display mt-4 text-2xl font-medium giga-ink">
+                  <h3 className="font-display mt-3 text-xl font-medium giga-ink">
                     {stage.title}
                   </h3>
-                  <p className="mt-4 text-[15px] leading-relaxed giga-ink-secondary">
+                  <p className="mt-3 text-sm leading-relaxed giga-ink-secondary">
                     {stage.detail}
                   </p>
                 </div>

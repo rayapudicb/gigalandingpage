@@ -29,20 +29,19 @@ export function IndustriesClient({
         subtitle={t.industriesPage.hero.subtitle}
         ctaHref="/work"
         ctaLabel={t.industriesPage.hero.ctaLabel}
-        rightStats={t.industriesPage.hero.stats}
       />
 
-      {/* Industry Matrix Grid */}
+      {/* Sector Matrix Grid */}
       <section className="giga-surface-alt border-b">
-        <div className="mx-auto w-full max-w-[1920px] px-4 py-16 sm:px-6 md:py-24 lg:px-10">
+        <div className="giga-container giga-section">
           <div className="border-b border-[#0B0F15]/12 pb-10">
-            <div className="text-sm font-medium text-[#0F62FE]">
+            <div className="type-eyebrow text-[#0F62FE]">
               {t.industriesPage.grid.eyebrow}
             </div>
             <KineticHeadline
               as="h2"
               lines={t.industriesPage.grid.headline}
-              className="mt-3 text-[clamp(2.2rem,4.2vw,4.1rem)] font-medium leading-[1.08] tracking-[-0.012em] text-[#1C2B33]"
+              className="type-section mt-3 text-[#1C2B33]"
             />
           </div>
 
@@ -62,30 +61,23 @@ export function IndustriesClient({
                       alt={loc.title}
                       className="editorial-photo h-full w-full object-cover"
                     />
-                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/80 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
+                    <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/75 px-3.5 py-1 text-xs font-medium text-white backdrop-blur-sm">
                       {loc.code}
                     </span>
                   </div>
 
                   <div className="flex flex-1 flex-col justify-between p-7">
                     <div>
-                      <h3 className="font-display text-2xl font-medium leading-snug text-[#1C2B33]">
-                        {loc.title}
-                      </h3>
-                      <p className="mt-3 text-[15px] leading-relaxed text-[#434D5B]">
+                      <h3 className="type-title text-[#1C2B33]">{loc.title}</h3>
+                      <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
                         {loc.heroSubtitle}
                       </p>
                     </div>
 
-                    <div className="mt-7 flex items-center justify-between border-t border-[#0B0F15]/10 pt-5">
-                      <div>
-                        <div className="font-display tabular-metrics text-lg font-semibold text-[#0F62FE]">
-                          {loc.benchmarks[0].value}
-                        </div>
-                        <div className="text-xs text-[#525C6B]">
-                          {t.industriesPage.grid.coreFocusLabel}
-                        </div>
-                      </div>
+                    <div className="mt-6 flex items-center justify-between border-t border-[#0B0F15]/10 pt-4">
+                      <span className="type-meta text-[#5A6472]">
+                        {loc.shortTitle}
+                      </span>
                       <span className="inline-flex items-center gap-1.5 text-sm font-medium text-[#1C2B33] group-hover:text-[#0F62FE]">
                         <span>{t.industriesPage.grid.explorePackLabel}</span>
                         <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
@@ -106,7 +98,7 @@ export function IndustriesClient({
         domainLabel={t.industriesPage.showcaseChapter.domainLabel}
         headline={t.industriesPage.showcaseChapter.headline}
         summary={t.industriesPage.showcaseChapter.summary}
-        metrics={t.industriesPage.showcaseChapter.metrics}
+        capabilities={t.industriesPage.showcaseChapter.capabilities}
         href="/products"
         ctaLabel={t.industriesPage.showcaseChapter.ctaLabel}
       />

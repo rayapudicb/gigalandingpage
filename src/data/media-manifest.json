@@ -1,10 +1,10 @@
 {
   "videos": {
-    "home-hero-ai": {
-      "src": "/media/videos/home-hero-ai.mp4",
-      "sourceUrl": "https://assets.mixkit.co/videos/23218/23218-720.mp4",
-      "slug": "information technology specialist in data center",
-      "sha256": "be159a307cbc15231125647364d83a809e1be061e0bf7c7db740a685e4259d1a"
+    "home-hero-industries": {
+      "src": "/media/videos/home-hero-industries.mp4",
+      "sourceUrl": "gigalivesite:multi-industry-hero-reel",
+      "slug": "multi-industry bright 3.5s sector reel for GigaOps",
+      "sha256": "32ab822f48162a2613cbd4000a714c57b98d5473afcae0084e62950024e4c070"
     },
     "home-chapter-digital": {
       "src": "/media/videos/home-chapter-digital.mp4",
