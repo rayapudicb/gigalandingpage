@@ -1343,7 +1343,7 @@ export const zh: TranslationBundle = {
       eyebrow: "精选动态",
       headline: "实体行业正在发生什么。",
       subcopy:
-        "直接链接至原始发布机构的报告、标准与公开演讲，并客观说明 GigaOps、MaaS、Frontline 移动应用、SPEED 与 Giga AI 的切入点（外部来源为英文）。",
+        "精选外部报告、标准与公开演讲，并直接链接至原始发布机构（外部来源为英文）。",
       allSectorsLabel: "全部行业",
       sectorLabels: {
         Manufacturing: "制造业",
@@ -1361,12 +1361,9 @@ export const zh: TranslationBundle = {
         video: "演讲与视频",
         standard: "标准与计划",
       },
-      whyItMattersLabel: "核心影响",
-      gigaopsAngleLabel: "GigaOps 视角",
       openSourceLabel: "查看原文",
       watchInlineLabel: "观看演讲",
       hideVideoLabel: "收起视频",
-      relatedPrefix: "相关能力:",
       emptyLabel: "当前筛选条件下暂无内容。",
       disclaimer:
         "外部条目均直接跳转至原始来源或公开演讲视频，Gigasys 仅提供简明运营解读，不转载第三方全文。",

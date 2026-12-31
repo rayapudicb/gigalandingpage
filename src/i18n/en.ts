@@ -539,7 +539,7 @@ export const en: TranslationBundle = {
       eyebrow: "Industry Radar & Engineering Notes",
       headline: ["Live industry signals.", "Operational perspective."],
       subtitle:
-        "Curated articles, public talks, and standards across manufacturing, AI, energy, telecom, aerospace, pharma, food, agriculture, and venues—mapped honestly to GigaOps.",
+        "Curated reports, articles, public talks, and standards across manufacturing, AI, energy, telecom, aerospace, pharma, food, agriculture, and venues.",
       ctaLabel: "Explore MaaS",
     },
     eyebrow: "Perspectives",
@@ -572,7 +572,7 @@ export const en: TranslationBundle = {
       eyebrow: "Curated Signals",
       headline: "What's happening across physical industries.",
       subcopy:
-        "External reports, standards, and public talks linked directly to their original sources—paired with an honest note on where GigaOps, MaaS, Frontline Mobile, SPEED, or Giga AI fits.",
+        "Curated external reports, standards, and public talks linked directly to their original publishers.",
       allSectorsLabel: "All Sectors",
       sectorLabels: {
         Manufacturing: "Manufacturing",
@@ -590,12 +590,9 @@ export const en: TranslationBundle = {
         video: "Talks & Video",
         standard: "Standards & Programs",
       },
-      whyItMattersLabel: "Why it matters",
-      gigaopsAngleLabel: "GigaOps angle",
-      openSourceLabel: "Open Source",
+      openSourceLabel: "Read Source",
       watchInlineLabel: "Watch Talk",
       hideVideoLabel: "Hide Video",
-      relatedPrefix: "Related:",
       emptyLabel: "No items match this sector and format filter yet.",
       disclaimer:
         "External items link out to original publishers and public talks. Gigasys shares brief operational commentary only and does not republish third-party content.",

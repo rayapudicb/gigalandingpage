@@ -528,6 +528,78 @@
       "sourceUrl": "gigalivesite:evidence-signoff.jpg",
       "slug": "gigalivesite: enterprise governance & sign-off",
       "sha256": "fa1c8175d0091012dfe49098e284f2450906b42e69dfcb75024c5ebfef2ed7a0"
+    },
+    "radar-wef-ops": {
+      "src": "/media/images/radar-wef-ops.jpg",
+      "sourceUrl": "generated:radar_wef_ops_1798704843170.jpg",
+      "slug": "radar: automated smart manufacturing plant floor",
+      "sha256": "a93d5490642651b218b7e2444c96f0f72cc2f6e89045acd2060d4bb700e777d0"
+    },
+    "radar-mit-factory": {
+      "src": "/media/images/radar-mit-factory.jpg",
+      "sourceUrl": "generated:radar_mit_factory_1798704832963.jpg",
+      "slug": "radar: precision manufacturing CNC & metrology lab",
+      "sha256": "4b111ccdacc36b7f0e29f290e7bfb0e7f5d47f701e2eb14f99c3f4e1f789ea4a"
+    },
+    "radar-tedx-supply": {
+      "src": "/media/images/radar-tedx-supply.jpg",
+      "sourceUrl": "https://i.ytimg.com/vi/p_70O0TdJLM/maxresdefault.jpg",
+      "slug": "radar: TEDx Ecole Polytechnique supply chains talk thumbnail",
+      "sha256": "cb87755cdd87418ec69d8b62f81ba7fa481f78ec6581baeb0141363a27b1a173"
+    },
+    "radar-who-coldchain": {
+      "src": "/media/images/radar-who-coldchain.jpg",
+      "sourceUrl": "generated:radar_who_coldchain_v2_1798704859429.jpg",
+      "slug": "radar: pharmaceutical cold-chain storage room",
+      "sha256": "eda190345aa19af5f29fe785532faaa653eb83506c91a408f689cf2140e7a385"
+    },
+    "radar-fda-part11": {
+      "src": "/media/images/radar-fda-part11.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Generic_Drug_Research_(5895)_(8492617625).jpg",
+      "slug": "radar: FDA public domain pharmaceutical QA testing lab",
+      "sha256": "24f28555ccd8b2c9aec5ee398cc53fec9f0eeb53cc8c5721a26706ed0f653269"
+    },
+    "radar-fda-fsma": {
+      "src": "/media/images/radar-fda-fsma.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Limassolorange.jpg",
+      "slug": "radar: citrus food processing plant (CC BY-SA 3.0)",
+      "sha256": "b03bd9b567105f94fe300943eeb1fe0d573893b04949928c4ede6776908fb219"
+    },
+    "radar-doe-grid": {
+      "src": "/media/images/radar-doe-grid.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BYU_PPE2.jpg",
+      "slug": "radar: electric power substation (CC BY-SA 3.0)",
+      "sha256": "9fe3dd88e27fc27f219694a4c2232ccde9ae96bd0cffac8d1ce1080ea2f70ddf"
+    },
+    "radar-itu-telecom": {
+      "src": "/media/images/radar-itu-telecom.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2014_Nadajnik_sieci_kom%C3%B3rkowych_i_GOPR_w_Ziele%C5%84cu.jpg",
+      "slug": "radar: cellular base station tower (CC BY-SA 4.0)",
+      "sha256": "463ac371162f6ea34f7929011a25737e2baaeeba265b27492ec65dc5169cb67a"
+    },
+    "radar-nasa-egs": {
+      "src": "/media/images/radar-nasa-egs.jpg",
+      "sourceUrl": "https://images-assets.nasa.gov/image/KSC-06pd1983/KSC-06pd1983~medium.jpg",
+      "slug": "radar: NASA Kennedy Space Center crawler & pad gantry (Public domain)",
+      "sha256": "30888d472f2143a2a0e9fbc37f02045f9a2ba4a262f7c7f7bbffe1775ea0a3fc"
+    },
+    "radar-esa-spacecraft": {
+      "src": "/media/images/radar-esa-spacecraft.jpg",
+      "sourceUrl": "generated:radar_esa_spacecraft_1798704855222.jpg",
+      "slug": "radar: satellite integration cleanroom",
+      "sha256": "184774bc9a42e0395a5ba1a0bdb96a407e04e9cb4307ef679e39b0a95d701023"
+    },
+    "radar-fao-agri": {
+      "src": "/media/images/radar-fao-agri.jpg",
+      "sourceUrl": "generated:radar_fao_agri_1798704845335.jpg",
+      "slug": "radar: precision agriculture drip irrigation sensor field",
+      "sha256": "a4f13799c22912c3b60117e822ea4d340f2589c4becfd0a4a97af2ab7afda913"
+    },
+    "radar-pwc-stadium": {
+      "src": "/media/images/radar-pwc-stadium.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allianz_Arena_(Bayern_Munich).jpg",
+      "slug": "radar: modern stadium interior (CC BY 2.0)",
+      "sha256": "6da86f606770b8d98b13d7f3b2315ff5286fb88cdcac37dc0c7e18df832342cc"
     }
   }
 }

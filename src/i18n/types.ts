@@ -420,12 +420,9 @@ export interface TranslationBundle {
         video: string;
         standard: string;
       };
-      whyItMattersLabel: string;
-      gigaopsAngleLabel: string;
       openSourceLabel: string;
       watchInlineLabel: string;
       hideVideoLabel: string;
-      relatedPrefix: string;
       emptyLabel: string;
       disclaimer: string;
       pipelineHint: string;

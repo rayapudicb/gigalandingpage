@@ -1356,7 +1356,7 @@ export const es: TranslationBundle = {
       eyebrow: "Señales Curadas",
       headline: "Qué ocurre en las industrias físicas hoy.",
       subcopy:
-        "Informes externos, estándares y charlas públicas enlazados a sus fuentes originales, junto con una nota honesta sobre cómo encajan GigaOps, MaaS, Frontline Mobile, SPEED o Giga AI. Las fuentes originales están en inglés.",
+        "Informes externos, estándares y charlas públicas enlazados directamente a sus fuentes originales. Las fuentes originales están en inglés.",
       allSectorsLabel: "Todos los Sectores",
       sectorLabels: {
         Manufacturing: "Manufactura",
@@ -1374,12 +1374,9 @@ export const es: TranslationBundle = {
         video: "Charlas y Video",
         standard: "Normas y Programas",
       },
-      whyItMattersLabel: "Por qué importa",
-      gigaopsAngleLabel: "Enfoque GigaOps",
       openSourceLabel: "Abrir fuente",
       watchInlineLabel: "Ver charla",
       hideVideoLabel: "Ocultar video",
-      relatedPrefix: "Relacionado:",
       emptyLabel: "No hay elementos para este filtro de sector y formato.",
       disclaimer:
         "Los enlaces externos dirigen a las publicaciones y charlas originales. Gigasys comparte únicamente comentarios operativos breves.",

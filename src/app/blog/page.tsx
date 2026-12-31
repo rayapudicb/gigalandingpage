@@ -63,9 +63,9 @@ export default function BlogPage() {
       : BLOG_POSTS.filter((p) => p.category === category);
 
   const formatIcon = (group: RadarFormatGroup) => {
-    if (group === "video") return <Play className="h-3.5 w-3.5" />;
-    if (group === "standard") return <ShieldCheck className="h-3.5 w-3.5" />;
-    return <FileText className="h-3.5 w-3.5" />;
+    if (group === "video") return <Play className="h-3 w-3" />;
+    if (group === "standard") return <ShieldCheck className="h-3 w-3" />;
+    return <FileText className="h-3 w-3" />;
   };
 
   return (
@@ -214,13 +214,13 @@ export default function BlogPage() {
                 ))}
               </div>
 
-              {/* Radar cards */}
+              {/* Pure editorial blog cards */}
               {visibleRadar.length === 0 ? (
                 <div className="mt-10 rounded-2xl border border-[#0B0F15]/12 bg-white p-10 text-center text-sm text-[#5A6472]">
                   {t.blogPage.radar.emptyLabel}
                 </div>
               ) : (
-                <div className="mt-10 grid grid-cols-1 gap-7 lg:grid-cols-2">
+                <div className="mt-10 grid grid-cols-1 gap-7 md:grid-cols-2 lg:grid-cols-3">
                   {visibleRadar.map((item) => {
                     const isPlaying =
                       Boolean(item.youtubeId) && playingVideoId === item.id;
@@ -230,117 +230,106 @@ export default function BlogPage() {
                     return (
                       <article
                         key={item.id}
-                        className="flex flex-col justify-between rounded-2xl border border-[#0B0F15]/12 bg-white p-7 transition hover:border-[#0F62FE] md:p-8"
+                        className="group flex flex-col overflow-hidden rounded-2xl border border-[#0B0F15]/12 bg-white transition hover:border-[#0F62FE]"
                       >
-                        <div>
-                          <div className="flex flex-wrap items-center justify-between gap-2">
-                            <div className="flex flex-wrap items-center gap-2">
-                              <span className="rounded-full bg-[#1C2B33] px-3 py-1 text-xs font-medium text-white">
+                        <div className="relative aspect-[16/10] overflow-hidden bg-[#E6E8EC]">
+                          {isPlaying && item.youtubeId ? (
+                            <iframe
+                              src={`https://www.youtube-nocookie.com/embed/${item.youtubeId}?rel=0&autoplay=1`}
+                              title={item.title}
+                              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                              allowFullScreen
+                              className="h-full w-full"
+                            />
+                          ) : (
+                            <>
+                              <img
+                                src={item.image}
+                                alt={item.title}
+                                className="editorial-photo h-full w-full object-cover"
+                              />
+                              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#05070A]/45 via-transparent to-transparent" />
+                              <span className="absolute left-4 top-4 rounded-full bg-[#05070A]/75 px-3 py-1 text-xs font-medium text-white backdrop-blur-sm">
                                 {sectorLabel}
                               </span>
-                              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#0B0F15]/12 bg-[#F4F5F7] px-3 py-1 text-xs font-medium text-[#353E4A]">
+                              <span className="absolute right-4 top-4 inline-flex items-center gap-1 rounded-full bg-white/90 px-2.5 py-1 text-[11px] font-medium text-[#1C2B33] backdrop-blur-sm">
                                 {formatIcon(item.formatGroup)}
                                 <span>{item.formatLabel}</span>
                               </span>
-                            </div>
-                            <span className="type-meta tabular-nums text-[#5A6472]">
-                              {item.curatedDate}
-                            </span>
-                          </div>
-
-                          <div className="mt-4 text-xs font-semibold uppercase tracking-[0.04em] text-[#5A6472]">
-                            {item.source}
-                          </div>
-
-                          <h3 className="font-display mt-1.5 text-xl font-medium leading-snug text-[#1C2B33]">
-                            <a
-                              href={item.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="transition hover:text-[#0F62FE]"
-                            >
-                              {item.title}
-                            </a>
-                          </h3>
-
-                          {isPlaying && item.youtubeId && (
-                            <div className="mt-5 overflow-hidden rounded-xl border border-[#0B0F15]/12 bg-[#05070A]">
-                              <div className="aspect-video w-full">
-                                <iframe
-                                  src={`https://www.youtube-nocookie.com/embed/${item.youtubeId}?rel=0`}
-                                  title={item.title}
-                                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                  allowFullScreen
-                                  className="h-full w-full"
-                                />
-                              </div>
-                            </div>
+                              {item.youtubeId && (
+                                <button
+                                  type="button"
+                                  onClick={() => setPlayingVideoId(item.id)}
+                                  aria-label={t.blogPage.radar.watchInlineLabel}
+                                  className="absolute inset-0 flex items-center justify-center"
+                                >
+                                  <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-white/95 text-[#1C2B33] shadow-lg transition group-hover:scale-105 group-hover:bg-[#0F62FE] group-hover:text-white">
+                                    <Play className="ml-0.5 h-5 w-5 fill-current" />
+                                  </span>
+                                </button>
+                              )}
+                            </>
                           )}
-
-                          <div className="mt-5">
-                            <div className="text-xs font-semibold text-[#5A6472]">
-                              {t.blogPage.radar.whyItMattersLabel}
-                            </div>
-                            <p className="mt-1.5 text-[15px] leading-[1.55] text-[#353E4A]">
-                              {item.whyItMatters}
-                            </p>
-                          </div>
-
-                          <div className="mt-4 rounded-xl border border-[#0F62FE]/18 bg-[#F4F8FE] p-4">
-                            <div className="text-xs font-semibold text-[#0F62FE]">
-                              {t.blogPage.radar.gigaopsAngleLabel}
-                            </div>
-                            <p className="mt-1.5 text-sm leading-relaxed text-[#1C2B33]">
-                              {item.gigaopsAngle}
-                            </p>
-                          </div>
                         </div>
 
-                        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-[#0B0F15]/10 pt-4">
-                          <div className="flex flex-wrap items-center gap-4">
-                            <a
-                              href={item.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F62FE] hover:text-[#1C2B33]"
-                            >
-                              <span>{t.blogPage.radar.openSourceLabel}</span>
-                              <ExternalLink className="h-3.5 w-3.5" />
-                            </a>
+                        <div className="flex flex-1 flex-col justify-between p-7">
+                          <div>
+                            <div className="flex items-center justify-between gap-2 text-xs text-[#5A6472]">
+                              <span className="font-semibold text-[#434D5B]">
+                                {item.source}
+                              </span>
+                              <span className="shrink-0 tabular-nums">
+                                {item.curatedDate}
+                              </span>
+                            </div>
 
-                            {item.youtubeId && (
-                              <button
-                                type="button"
-                                onClick={() =>
-                                  setPlayingVideoId(isPlaying ? "" : item.id)
-                                }
-                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1C2B33] hover:text-[#0F62FE]"
+                            <h3 className="font-display mt-2.5 text-xl font-medium leading-snug text-[#1C2B33]">
+                              <a
+                                href={item.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="transition hover:text-[#0F62FE]"
                               >
-                                {isPlaying ? (
-                                  <>
-                                    <X className="h-3.5 w-3.5" />
-                                    <span>{t.blogPage.radar.hideVideoLabel}</span>
-                                  </>
-                                ) : (
-                                  <>
-                                    <Play className="h-3.5 w-3.5" />
-                                    <span>{t.blogPage.radar.watchInlineLabel}</span>
-                                  </>
-                                )}
-                              </button>
-                            )}
+                                {item.title}
+                              </a>
+                            </h3>
+
+                            <p className="mt-3 text-[15px] leading-[1.55] text-[#434D5B]">
+                              {item.summary}
+                            </p>
                           </div>
 
-                          <Link
-                            href={item.relatedHref}
-                            className="inline-flex items-center gap-1 text-xs font-medium text-[#434D5B] hover:text-[#0F62FE]"
-                          >
-                            <span className="text-[#5A6472]">
-                              {t.blogPage.radar.relatedPrefix}
-                            </span>
-                            <span>{item.relatedLabel}</span>
-                            <ArrowUpRight className="h-3.5 w-3.5" />
-                          </Link>
+                          <div className="mt-6 flex items-center justify-between gap-3 border-t border-[#0B0F15]/10 pt-4">
+                            <div className="flex items-center gap-4">
+                              <a
+                                href={item.url}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F62FE] hover:text-[#1C2B33]"
+                              >
+                                <span>{t.blogPage.radar.openSourceLabel}</span>
+                                <ExternalLink className="h-3.5 w-3.5" />
+                              </a>
+                              {isPlaying && (
+                                <button
+                                  type="button"
+                                  onClick={() => setPlayingVideoId("")}
+                                  className="inline-flex items-center gap-1 text-xs font-medium text-[#5A6472] hover:text-[#1C2B33]"
+                                >
+                                  <X className="h-3.5 w-3.5" />
+                                  <span>{t.blogPage.radar.hideVideoLabel}</span>
+                                </button>
+                              )}
+                            </div>
+
+                            <Link
+                              href={item.relatedHref}
+                              className="inline-flex items-center gap-1 text-xs font-medium text-[#5A6472] hover:text-[#0F62FE]"
+                            >
+                              <span>{item.relatedLabel}</span>
+                              <ArrowUpRight className="h-3.5 w-3.5" />
+                            </Link>
+                          </div>
                         </div>
                       </article>
                     );

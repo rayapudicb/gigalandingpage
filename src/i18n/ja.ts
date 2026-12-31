@@ -1343,7 +1343,7 @@ export const ja: TranslationBundle = {
       eyebrow: "厳選シグナル",
       headline: "現場産業の最新動向。",
       subcopy:
-        "外部レポート・規格・公開講演を一次ソースへ直接リンクし、GigaOps・MaaS・Frontline モバイル・SPEED・Giga AI との接点を整理しています（外部ソースは英語）。",
+        "外部レポート・規格・公開講演を一次ソースへ直接リンクしてまとめています（外部ソースは英語）。",
       allSectorsLabel: "すべての分野",
       sectorLabels: {
         Manufacturing: "製造業",
@@ -1361,12 +1361,9 @@ export const ja: TranslationBundle = {
         video: "講演・動画",
         standard: "規格・施策",
       },
-      whyItMattersLabel: "注目ポイント",
-      gigaopsAngleLabel: "GigaOps の視点",
       openSourceLabel: "元記事を開く",
       watchInlineLabel: "講演を見る",
       hideVideoLabel: "動画を閉じる",
-      relatedPrefix: "関連:",
       emptyLabel: "この条件に一致する項目はまだありません。",
       disclaimer:
         "外部項目は一次ソースおよび公開動画へリンクしています。Gigasys は短い実務解説のみを掲載し、第三者コンテンツの転載は行いません。",
